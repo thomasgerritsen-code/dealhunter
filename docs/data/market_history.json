@@ -933,10 +933,10 @@
       "asking_high": 650.0
     },
     {
-      "at": "2026-11-29T01:58:26.551845+00:00",
-      "sample_count": 52,
-      "median_asking": 568.5,
-      "estimated_resale": 523.02,
+      "at": "2026-11-29T09:59:42.179487+00:00",
+      "sample_count": 51,
+      "median_asking": 570.0,
+      "estimated_resale": 524.4,
       "asking_low": 450.0,
       "asking_high": 650.0
     }
@@ -8917,12 +8917,12 @@
       "asking_high": 697.0
     },
     {
-      "at": "2026-11-29T01:58:26.551845+00:00",
-      "sample_count": 9,
-      "median_asking": 495.0,
-      "estimated_resale": 440.55,
+      "at": "2026-11-29T09:59:42.179487+00:00",
+      "sample_count": 10,
+      "median_asking": 422.5,
+      "estimated_resale": 376.02,
       "asking_low": 300.0,
-      "asking_high": 697.0
+      "asking_high": 696.0
     }
   ],
   "JBL LANCER 77": [
@@ -86295,6 +86295,16 @@
       "estimated_resale": 351.55,
       "asking_low": 395.0,
       "asking_high": 395.0
+    }
+  ],
+  "Tannoy MERCURY V4 EN": [
+    {
+      "at": "2026-11-29T09:59:42.179487+00:00",
+      "sample_count": 1,
+      "median_asking": 140.0,
+      "estimated_resale": 124.6,
+      "asking_low": 140.0,
+      "asking_high": 140.0
     }
   ]
 }
