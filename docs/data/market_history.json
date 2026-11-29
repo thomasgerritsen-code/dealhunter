@@ -1817,11 +1817,11 @@
       "asking_high": 333.99
     },
     {
-      "at": "2026-11-29T01:58:26.551845+00:00",
+      "at": "2026-11-29T18:35:53.295659+00:00",
       "sample_count": 27,
-      "median_asking": 275.0,
-      "estimated_resale": 253.0,
-      "asking_low": 234.0,
+      "median_asking": 250.0,
+      "estimated_resale": 230.0,
+      "asking_low": 222.0,
       "asking_high": 336.98
     }
   ],
@@ -5037,12 +5037,12 @@
       "asking_high": 690.0
     },
     {
-      "at": "2026-11-29T01:58:26.551845+00:00",
-      "sample_count": 4,
-      "median_asking": 612.5,
-      "estimated_resale": 563.5,
-      "asking_low": 473.0,
-      "asking_high": 690.0
+      "at": "2026-11-29T18:35:53.295659+00:00",
+      "sample_count": 3,
+      "median_asking": 650.0,
+      "estimated_resale": 598.0,
+      "asking_low": 605.0,
+      "asking_high": 710.0
     }
   ],
   "Valve Steam Deck OLED": [
@@ -60322,6 +60322,14 @@
     },
     {
       "at": "2026-11-17T03:11:30.577207+00:00",
+      "sample_count": 1,
+      "median_asking": 69.99,
+      "estimated_resale": 62.29,
+      "asking_low": 69.99,
+      "asking_high": 69.99
+    },
+    {
+      "at": "2026-11-29T18:35:53.295659+00:00",
       "sample_count": 1,
       "median_asking": 69.99,
       "estimated_resale": 62.29,
