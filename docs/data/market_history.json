@@ -8997,12 +8997,12 @@
       "asking_high": 696.0
     },
     {
-      "at": "2026-11-30T00:46:42.630300+00:00",
-      "sample_count": 10,
-      "median_asking": 422.5,
-      "estimated_resale": 376.02,
+      "at": "2026-11-30T22:28:22.989122+00:00",
+      "sample_count": 11,
+      "median_asking": 350.0,
+      "estimated_resale": 311.5,
       "asking_low": 300.0,
-      "asking_high": 696.0
+      "asking_high": 695.0
     }
   ],
   "JBL LANCER 77": [
@@ -87651,12 +87651,12 @@
       "asking_high": 500.0
     },
     {
-      "at": "2026-11-30T00:46:42.630300+00:00",
+      "at": "2026-11-30T22:28:22.989122+00:00",
       "sample_count": 1,
-      "median_asking": 500.0,
-      "estimated_resale": 445.0,
-      "asking_low": 500.0,
-      "asking_high": 500.0
+      "median_asking": 450.0,
+      "estimated_resale": 400.5,
+      "asking_low": 450.0,
+      "asking_high": 450.0
     }
   ],
   "Sennheiser MKH 415T RICHTMICROFOON": [
@@ -88001,6 +88001,26 @@
       "estimated_resale": 124.6,
       "asking_low": 140.0,
       "asking_high": 140.0
+    }
+  ],
+  "Sennheiser MKH 815 SHOTGUN": [
+    {
+      "at": "2026-11-30T22:28:22.989122+00:00",
+      "sample_count": 1,
+      "median_asking": 400.0,
+      "estimated_resale": 356.0,
+      "asking_low": 400.0,
+      "asking_high": 400.0
+    }
+  ],
+  "KEF MISSION HEPTA": [
+    {
+      "at": "2026-11-30T22:28:22.989122+00:00",
+      "sample_count": 1,
+      "median_asking": 150.0,
+      "estimated_resale": 133.5,
+      "asking_low": 150.0,
+      "asking_high": 150.0
     }
   ]
 }

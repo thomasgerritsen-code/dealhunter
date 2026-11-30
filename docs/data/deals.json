@@ -2356,12 +2356,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 32,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 100.0,
       "expected_resale": 250.47,
-      "market_low": 202.04,
+      "market_low": 201.79,
       "market_high": 290.22,
       "fees": 0.0,
       "risk_reserve": 19.81,
@@ -2392,7 +2392,7 @@
         "risk_penalty": 4.8
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 202.04,
+      "quick_sale_value": 201.79,
       "realistic_market_value": 250.47,
       "optimistic_value": 290.22,
       "source_agreement_percent": null,
@@ -2400,9 +2400,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 177.46,
           "high": 310.61,
-          "samples": 32,
+          "samples": 33,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -2420,7 +2420,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 32,
+      "sample_count": 33,
       "median_asking": 299.0
     },
     "repair": {
@@ -2582,12 +2582,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 32,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 164.99,
       "expected_resale": 288.17,
-      "market_low": 232.46,
+      "market_low": 232.17,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -2616,7 +2616,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 232.46,
+      "quick_sale_value": 232.17,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -2624,9 +2624,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 177.46,
           "high": 310.61,
-          "samples": 32,
+          "samples": 33,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -2644,7 +2644,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 32,
+      "sample_count": 33,
       "median_asking": 299.0
     },
     "repair": {
@@ -2672,12 +2672,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 32,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 164.99,
       "expected_resale": 274.71,
-      "market_low": 221.59,
+      "market_low": 221.32,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -2706,7 +2706,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.59,
+      "quick_sale_value": 221.32,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -2714,9 +2714,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 177.46,
           "high": 310.61,
-          "samples": 32,
+          "samples": 33,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -2734,7 +2734,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 32,
+      "sample_count": 33,
       "median_asking": 299.0
     },
     "repair": {
@@ -2762,12 +2762,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 32,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 164.99,
       "expected_resale": 274.71,
-      "market_low": 221.59,
+      "market_low": 221.32,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -2796,7 +2796,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.59,
+      "quick_sale_value": 221.32,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -2804,9 +2804,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 177.46,
           "high": 310.61,
-          "samples": 32,
+          "samples": 33,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -2824,7 +2824,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 32,
+      "sample_count": 33,
       "median_asking": 299.0
     },
     "repair": {
@@ -2986,12 +2986,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 32,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 150.0,
       "expected_resale": 250.47,
-      "market_low": 202.04,
+      "market_low": 201.79,
       "market_high": 290.22,
       "fees": 0.0,
       "risk_reserve": 4.81,
@@ -3020,7 +3020,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 202.04,
+      "quick_sale_value": 201.79,
       "realistic_market_value": 250.47,
       "optimistic_value": 290.22,
       "source_agreement_percent": null,
@@ -3028,9 +3028,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 177.46,
           "high": 310.61,
-          "samples": 32,
+          "samples": 33,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -3048,7 +3048,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 32,
+      "sample_count": 33,
       "median_asking": 299.0
     },
     "repair": {
@@ -3143,12 +3143,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 32,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 175.0,
       "expected_resale": 274.71,
-      "market_low": 221.59,
+      "market_low": 221.32,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -3177,7 +3177,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.59,
+      "quick_sale_value": 221.32,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -3185,9 +3185,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 177.46,
           "high": 310.61,
-          "samples": 32,
+          "samples": 33,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -3205,7 +3205,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 32,
+      "sample_count": 33,
       "median_asking": 299.0
     },
     "repair": {
