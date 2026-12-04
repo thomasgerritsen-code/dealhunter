@@ -973,10 +973,10 @@
       "asking_high": 650.0
     },
     {
-      "at": "2026-12-04T16:06:15.899349+00:00",
-      "sample_count": 51,
-      "median_asking": 566.99,
-      "estimated_resale": 521.63,
+      "at": "2026-12-04T23:12:28.910052+00:00",
+      "sample_count": 50,
+      "median_asking": 568.5,
+      "estimated_resale": 523.02,
       "asking_low": 450.0,
       "asking_high": 650.0
     }
@@ -94727,6 +94727,16 @@
       "estimated_resale": 44.5,
       "asking_low": 50.0,
       "asking_high": 50.0
+    }
+  ],
+  "Tektronix 2465B 400 MHZ": [
+    {
+      "at": "2026-12-04T23:12:28.910052+00:00",
+      "sample_count": 1,
+      "median_asking": 650.0,
+      "estimated_resale": 585.0,
+      "asking_low": 650.0,
+      "asking_high": 650.0
     }
   ]
 }
