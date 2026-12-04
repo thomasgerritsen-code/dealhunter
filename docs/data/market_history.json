@@ -973,10 +973,10 @@
       "asking_high": 650.0
     },
     {
-      "at": "2026-12-04T07:20:07.625471+00:00",
-      "sample_count": 52,
-      "median_asking": 568.5,
-      "estimated_resale": 523.02,
+      "at": "2026-12-04T16:06:15.899349+00:00",
+      "sample_count": 51,
+      "median_asking": 566.99,
+      "estimated_resale": 521.63,
       "asking_low": 450.0,
       "asking_high": 650.0
     }
@@ -94717,6 +94717,16 @@
       "estimated_resale": 178.0,
       "asking_low": 200.0,
       "asking_high": 200.0
+    }
+  ],
+  "KEF CHORALE III LUIDSPREKERS": [
+    {
+      "at": "2026-12-04T16:06:15.899349+00:00",
+      "sample_count": 1,
+      "median_asking": 50.0,
+      "estimated_resale": 44.5,
+      "asking_low": 50.0,
+      "asking_high": 50.0
     }
   ]
 }
