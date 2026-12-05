@@ -96378,5 +96378,25 @@
       "asking_low": 650.0,
       "asking_high": 650.0
     }
+  ],
+  "KEF SPEAKERSET ONDERDELEN": [
+    {
+      "at": "2026-12-05T13:30:40.144073+00:00",
+      "sample_count": 1,
+      "median_asking": 10.0,
+      "estimated_resale": 8.9,
+      "asking_low": 10.0,
+      "asking_high": 10.0
+    }
+  ],
+  "Tannoy MERCURY MXC CHERRY": [
+    {
+      "at": "2026-12-05T13:30:40.144073+00:00",
+      "sample_count": 1,
+      "median_asking": 50.0,
+      "estimated_resale": 44.5,
+      "asking_low": 50.0,
+      "asking_high": 50.0
+    }
   ]
 }
