@@ -140,7 +140,7 @@
   {
     "id": "marktplaats-html:a1534730732",
     "found_at": "2026-12-01T11:06:46.456514+00:00",
-    "last_seen_at": "2026-12-05T13:29:55.003568+00:00",
+    "last_seen_at": "2026-12-05T21:26:03.598848+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -414,7 +414,7 @@
   {
     "id": "marktplaats-html:a1534323885",
     "found_at": "2026-11-21T09:42:13.007641+00:00",
-    "last_seen_at": "2026-12-05T13:29:55.004224+00:00",
+    "last_seen_at": "2026-12-05T21:26:03.599489+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -2542,75 +2542,6 @@
     "is_repair_deal": false
   },
   {
-    "id": "marktplaats-html:a1535093220",
-    "found_at": "2026-12-04T16:05:25.443019+00:00",
-    "last_seen_at": "2026-12-05T13:29:48.482786+00:00",
-    "source": "marktplaats-html",
-    "query": "nintendo switch oled",
-    "category_hint": "Spelcomputers",
-    "title": "Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet &",
-    "description": "Bewaren in Mijn Favorieten Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet & De nieuwe nintendo switch oled model pokémon scarlet & violet edition is een console in speciale editie uit 2022, geleverd in de originele doos. Beschrijving productnaam nintendo switch oled-model Nieuw € 100,00 Vandaag Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet & € 100,00 De nieuwe nintendo switch oled model pokémon scarlet & violet edition is een console in speciale editie uit 2022, geleverd in de originele doos. Beschrijving productnaam nintendo switch oled-model Nieuw Catawiki Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet & € 100,00 Details Nieuw De nieuwe nintendo switch oled model pokémon scarlet & violet edition is een console in speciale editie ",
-    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-overige-accessoires/a1535093220-nintendo-nintendo-switch-oled-model-pokemon-scarlet",
-    "asking_price": 100.0,
-    "previous_asking_price": 3.0,
-    "price_drop_percent": 0.0,
-    "promoted": true,
-    "matched_product": "Nintendo Switch OLED",
-    "recognition_confidence": 93,
-    "condition": "nieuw",
-    "analysis": {
-      "matched_product": "Nintendo Switch OLED",
-      "category": "Spelcomputers",
-      "source": "Marktplaats profiel (4 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (4 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 4,
-      "asking_price": 100.0,
-      "expected_resale": 249.26,
-      "market_low": 230.09,
-      "market_high": 271.9,
-      "fees": 0.0,
-      "risk_reserve": 19.79,
-      "travel_cost": 0.0,
-      "expected_profit": 129.47,
-      "roi_percent": 129.5,
-      "discount_percent": 59.9,
-      "opening_bid": 92.0,
-      "target_buy_price": 100.0,
-      "max_buy_price": 169.47,
-      "deal_score": 97,
-      "risk_score": 24,
-      "liquidity_score": 94,
-      "confidence_percent": 78,
-      "recognition_confidence_percent": 93,
-      "market_confidence_percent": 63,
-      "verdict": "TOPDEAL",
-      "recommendation": "ZEER INTERESSANT",
-      "risk_reasons": [
-        "Vraagprijs is <45% van geschatte waarde: extra fraude-/defectcheck"
-      ],
-      "score_breakdown": {
-        "discount": 28,
-        "profit": 12.4,
-        "roi": 18,
-        "liquidity": 11.3,
-        "confidence": 14.0,
-        "risk_penalty": 4.8
-      },
-      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen."
-    },
-    "result_status": "deal",
-    "is_deal": true,
-    "exclusion_reason": null,
-    "market_profile": {
-      "sample_count": 4,
-      "median_asking": 252.48
-    },
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
     "id": "marktplaats-html:m2471263213",
     "found_at": "2026-11-28T21:03:11.369637+00:00",
     "last_seen_at": "2026-11-28T21:03:11.369637+00:00",
@@ -2630,12 +2561,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 100.0,
       "expected_resale": 250.47,
-      "market_low": 201.63,
+      "market_low": 201.71,
       "market_high": 290.22,
       "fees": 0.0,
       "risk_reserve": 19.81,
@@ -2666,7 +2597,7 @@
         "risk_penalty": 4.8
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 201.63,
+      "quick_sale_value": 201.71,
       "realistic_market_value": 250.47,
       "optimistic_value": 290.22,
       "source_agreement_percent": null,
@@ -2674,9 +2605,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -2694,8 +2625,77 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
+    },
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
+    "id": "marktplaats-html:a1535093220",
+    "found_at": "2026-12-04T16:05:25.443019+00:00",
+    "last_seen_at": "2026-12-05T21:25:57.571717+00:00",
+    "source": "marktplaats-html",
+    "query": "nintendo switch oled",
+    "category_hint": "Spelcomputers",
+    "title": "Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet &",
+    "description": "Bewaren in Mijn Favorieten Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet & De nieuwe nintendo switch oled model pokémon scarlet & violet edition is een console in speciale editie uit 2022, geleverd in de originele doos. Beschrijving productnaam nintendo switch oled-model Nieuw € 110,00 Vandaag Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet & € 110,00 De nieuwe nintendo switch oled model pokémon scarlet & violet edition is een console in speciale editie uit 2022, geleverd in de originele doos. Beschrijving productnaam nintendo switch oled-model Nieuw Catawiki Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet & € 110,00 Details Nieuw De nieuwe nintendo switch oled model pokémon scarlet & violet edition is een console in speciale editie ",
+    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-overige-accessoires/a1535093220-nintendo-nintendo-switch-oled-model-pokemon-scarlet",
+    "asking_price": 110.0,
+    "previous_asking_price": 100.0,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": "Nintendo Switch OLED",
+    "recognition_confidence": 93,
+    "condition": "nieuw",
+    "analysis": {
+      "matched_product": "Nintendo Switch OLED",
+      "category": "Spelcomputers",
+      "source": "Marktplaats profiel (4 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (4 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 4,
+      "asking_price": 110.0,
+      "expected_resale": 249.26,
+      "market_low": 230.09,
+      "market_high": 271.9,
+      "fees": 0.0,
+      "risk_reserve": 19.79,
+      "travel_cost": 0.0,
+      "expected_profit": 119.47,
+      "roi_percent": 108.6,
+      "discount_percent": 55.9,
+      "opening_bid": 101.2,
+      "target_buy_price": 110.0,
+      "max_buy_price": 169.47,
+      "deal_score": 96,
+      "risk_score": 24,
+      "liquidity_score": 94,
+      "confidence_percent": 78,
+      "recognition_confidence_percent": 93,
+      "market_confidence_percent": 63,
+      "verdict": "TOPDEAL",
+      "recommendation": "ZEER INTERESSANT",
+      "risk_reasons": [
+        "Vraagprijs is <45% van geschatte waarde: extra fraude-/defectcheck"
+      ],
+      "score_breakdown": {
+        "discount": 28,
+        "profit": 11.5,
+        "roi": 18,
+        "liquidity": 11.3,
+        "confidence": 14.0,
+        "risk_penalty": 4.8
+      },
+      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen."
+    },
+    "result_status": "deal",
+    "is_deal": true,
+    "exclusion_reason": null,
+    "market_profile": {
+      "sample_count": 4,
+      "median_asking": 252.48
     },
     "repair": {
       "detected": false
@@ -2789,12 +2789,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 164.99,
       "expected_resale": 288.17,
-      "market_low": 231.99,
+      "market_low": 232.07,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -2823,7 +2823,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 231.99,
+      "quick_sale_value": 232.07,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -2831,9 +2831,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -2851,7 +2851,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -2879,12 +2879,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 164.99,
       "expected_resale": 274.71,
-      "market_low": 221.15,
+      "market_low": 221.23,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -2913,7 +2913,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.15,
+      "quick_sale_value": 221.23,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -2921,9 +2921,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -2941,7 +2941,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -2969,12 +2969,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 164.99,
       "expected_resale": 274.71,
-      "market_low": 221.15,
+      "market_low": 221.23,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -3003,7 +3003,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.15,
+      "quick_sale_value": 221.23,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -3011,9 +3011,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -3031,7 +3031,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -3193,12 +3193,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 150.0,
       "expected_resale": 250.47,
-      "market_low": 201.63,
+      "market_low": 201.71,
       "market_high": 290.22,
       "fees": 0.0,
       "risk_reserve": 4.81,
@@ -3227,7 +3227,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 201.63,
+      "quick_sale_value": 201.71,
       "realistic_market_value": 250.47,
       "optimistic_value": 290.22,
       "source_agreement_percent": null,
@@ -3235,9 +3235,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -3255,7 +3255,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -3350,12 +3350,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 175.0,
       "expected_resale": 274.71,
-      "market_low": 221.15,
+      "market_low": 221.23,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -3384,7 +3384,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.15,
+      "quick_sale_value": 221.23,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -3392,9 +3392,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -3412,7 +3412,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {

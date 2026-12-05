@@ -19,12 +19,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 69.99,
       "expected_resale": 121.19,
-      "market_low": 97.56,
+      "market_low": 97.6,
       "market_high": 140.43,
       "fees": 0.0,
       "risk_reserve": 2.33,
@@ -53,7 +53,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 97.56,
+      "quick_sale_value": 97.6,
       "realistic_market_value": 121.19,
       "optimistic_value": 140.43,
       "source_agreement_percent": null,
@@ -61,9 +61,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -81,7 +81,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {

@@ -1,8 +1,228 @@
 [
   {
+    "id": "marktplaats-html:a1535140444",
+    "found_at": "2026-12-05T21:26:22.154464+00:00",
+    "last_seen_at": "2026-12-05T21:26:22.154464+00:00",
+    "source": "marktplaats-html",
+    "query": "sennheiser mkh",
+    "category_hint": "Audio",
+    "title": "Johannes Brahms",
+    "description": "Bewaren in Mijn Favorieten Johannes Brahms, Sir Simon Rattle, Berliner Philharmoniker - Johannes brahms, sir simon rattle, berliner philharmoniker – symfonieën 1-4 – gelimiteerde editie #791/1200 – 6 x lp’s – diverse titels – lp-box – 2016 let op: het originele hardcoverboekje van 72 pag Nieuw in verpakking € 50,00 30 nov 26 Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Johannes Brahms, Sir Simon Rattle, Berliner Philharmoniker - € 50,00 Johannes brahms, sir simon rattle, berliner philharmoniker – symfonieën 1-4 – gelimiteerde editie #791/1200 – 6 x lp’s – diverse titels – lp-box – 2016 let op: het originele hardcoverboekje van 72 pag Nieuw in verpakking Catawiki Heel Nederland 30 nov 26 Topadvertentie Bewaren in Mijn Favorieten Johannes Brahms, Sir Simon Rattle, Berliner Philharmoniker - € 50,00 Details Nieuw in verpakking Johannes brahms, sir simon rattle, berliner ",
+    "url": "https://www.marktplaats.nl/v/cd-s-en-dvd-s/vinyl-singles/a1535140444-johannes-brahms-sir-simon-rattle-berliner-philharmoniker",
+    "asking_price": 50.0,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": null,
+    "recognition_confidence": 0,
+    "condition": "nieuw",
+    "analysis": null,
+    "result_status": "unrecognized",
+    "is_deal": false,
+    "exclusion_reason": null,
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
+    "id": "marktplaats-html:m2472869463",
+    "found_at": "2026-12-05T21:26:19.097775+00:00",
+    "last_seen_at": "2026-12-05T21:26:19.097775+00:00",
+    "source": "marktplaats-html",
+    "query": "shure sm7b",
+    "category_hint": "Audio",
+    "title": "Shure SM7B",
+    "description": "Bewaren in Mijn Favorieten Shure SM7B Te koop aangeboden: een gloednieuwe en ongebruikte shure sm7b dynamische studiomicrofoon. Dit is de ultieme microfoon voor zang, podcasts, streaming en voice-overs, bekend om zijn warme en professione Nieuw Ophalen of Verzenden € 199,99 2 dec 26 Ryan Hengelo Bewaren in Mijn Favorieten Shure SM7B € 199,99 Te koop aangeboden: een gloednieuwe en ongebruikte shure sm7b dynamische studiomicrofoon. Dit is de ultieme microfoon voor zang, podcasts, streaming en voice-overs, bekend om zijn warme en professione Nieuw Ophalen of Verzenden Ryan Hengelo 2 dec 26 Bewaren in Mijn Favorieten Shure SM7B € 199,99 Details Ophalen of Verzenden Nieuw Studiomicrofoon Te koop aangeboden: een gloednieuwe en ongebruikte shure sm7b dynamische studiomicrofoon. Dit is de ultieme microfoon voor zang, podcasts, streaming en voice-overs, bekend om zijn warme en professionele gelui",
+    "url": "https://www.marktplaats.nl/v/muziek-en-instrumenten/microfoons/m2472869463-shure-sm7b",
+    "asking_price": 199.99,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": false,
+    "matched_product": "Shure SM7B",
+    "recognition_confidence": 86,
+    "condition": "nieuw",
+    "analysis": {
+      "matched_product": "Shure SM7B",
+      "category": "Audio",
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
+      "asking_price": 199.99,
+      "expected_resale": 288.17,
+      "market_low": 232.07,
+      "market_high": 333.9,
+      "fees": 0.0,
+      "risk_reserve": 5.53,
+      "travel_cost": 0.0,
+      "expected_profit": 82.65,
+      "roi_percent": 41.3,
+      "discount_percent": 30.6,
+      "opening_bid": 163.67,
+      "target_buy_price": 185.99,
+      "max_buy_price": 222.64,
+      "deal_score": 76,
+      "risk_score": 16,
+      "liquidity_score": 88,
+      "confidence_percent": 81,
+      "recognition_confidence_percent": 86,
+      "market_confidence_percent": 77,
+      "verdict": "INTERESSANT",
+      "recommendation": "INTERESSANT",
+      "risk_reasons": [],
+      "score_breakdown": {
+        "discount": 19.0,
+        "profit": 7.9,
+        "roi": 9.3,
+        "liquidity": 10.6,
+        "confidence": 14.6,
+        "risk_penalty": 3.2
+      },
+      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
+      "quick_sale_value": 232.07,
+      "realistic_market_value": 288.17,
+      "optimistic_value": 333.9,
+      "source_agreement_percent": null,
+      "valuation_sources": [
+        {
+          "source": "Marktplaats",
+          "value": 266.11,
+          "low": 177.29,
+          "high": 310.61,
+          "samples": 32,
+          "kind": "actieve vraagprijzen"
+        },
+        {
+          "source": "Referentiecatalogus",
+          "value": 285.0,
+          "low": 256.5,
+          "high": 313.5,
+          "samples": 0,
+          "kind": "lokale handmatige referentie"
+        }
+      ],
+      "multi_source": true
+    },
+    "result_status": "scored",
+    "is_deal": false,
+    "exclusion_reason": null,
+    "market_profile": {
+      "sample_count": 32,
+      "median_asking": 299.0
+    },
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
+    "id": "marktplaats-html:a1534490982",
+    "found_at": "2026-12-05T21:26:12.849074+00:00",
+    "last_seen_at": "2026-12-05T21:26:12.849074+00:00",
+    "source": "marktplaats-html",
+    "query": "fluke",
+    "category_hint": "Meetapparatuur",
+    "title": "Peach Cobbler Murder - Fluke",
+    "description": "Bewaren in Mijn Favorieten Bundelkortingen Peach Cobbler Murder - Fluke Peach cobbler murder is een boek van joanne fluke, uit de categorie vrouwelijke detectives. Engelstalige detective van joanne fluke met bakkerijeigenaar hannah swensen. Als de eigenares van een concur Gelezen Verzenden € 23,95 Vandaag Topadvertentie Hebbes Tweedehands Heel Nederland Bewaren in Mijn Favorieten Bundelkortingen Peach Cobbler Murder - Fluke € 23,95 Peach cobbler murder is een boek van joanne fluke, uit de categorie vrouwelijke detectives. Engelstalige detective van joanne fluke met bakkerijeigenaar hannah swensen. Als de eigenares van een concur Gelezen Verzenden Hebbes Tweedehands Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Bundelkortingen Peach Cobbler Murder - Fluke € 23,95 Details Verzenden Gelezen Peach cobbler murder is een boek van joanne fluke, uit de categorie vrouwelijke de",
+    "url": "https://www.marktplaats.nl/v/boeken/thrillers/a1534490982-peach-cobbler-murder-fluke",
+    "asking_price": 23.95,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": null,
+    "recognition_confidence": 33,
+    "condition": "goed",
+    "analysis": null,
+    "result_status": "unrecognized",
+    "is_deal": false,
+    "exclusion_reason": null,
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
+    "id": "marktplaats-html:a1496156816",
+    "found_at": "2026-12-05T21:26:12.848844+00:00",
+    "last_seen_at": "2026-12-05T21:26:12.848844+00:00",
+    "source": "marktplaats-html",
+    "query": "fluke",
+    "category_hint": "Meetapparatuur",
+    "title": "cd - Love On Drugs - Fluke",
+    "description": "Bewaren in Mijn Favorieten cd - Love On Drugs - Fluke Staat van het item : nieuw artiest : love on drugs titel : fluke produktspecificatie nummers 1. Through the dark 2. Stranger danger 3. You got away with words 4. Where the water flows 5. Tears must fa Nieuw in verpakking Verzenden € 4,99 Vandaag Topadvertentie Collectorsheaven.nl Westervoort Bewaren in Mijn Favorieten cd - Love On Drugs - Fluke € 4,99 Staat van het item : nieuw artiest : love on drugs titel : fluke produktspecificatie nummers 1. Through the dark 2. Stranger danger 3. You got away with words 4. Where the water flows 5. Tears must fa Nieuw in verpakking Verzenden Collectorsheaven.nl Westervoort Vandaag Topadvertentie Bewaren in Mijn Favorieten cd - Love On Drugs - Fluke € 4,99 Details Verzenden Nieuw in verpakking Staat van het item : nieuw artiest : love on drugs titel : fluke produktspecificatie nummers 1. Through the",
+    "url": "https://www.marktplaats.nl/v/cd-s-en-dvd-s/cd-s-country-en-western/a1496156816-cd-love-on-drugs-fluke",
+    "asking_price": 4.99,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": null,
+    "recognition_confidence": 33,
+    "condition": "nieuw",
+    "analysis": null,
+    "result_status": "unrecognized",
+    "is_deal": false,
+    "exclusion_reason": null,
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
+    "id": "marktplaats-html:a1535112535",
+    "found_at": "2026-12-05T21:26:09.996475+00:00",
+    "last_seen_at": "2026-12-05T21:26:09.996475+00:00",
+    "source": "marktplaats-html",
+    "query": "makita",
+    "category_hint": "Gereedschap",
+    "title": "Makita HS7601",
+    "description": "Bewaren in Mijn Favorieten Moet nu weg Makita HS7601 Internetprijs: €149.05 Nu voor €123.00 . Koop hier de makita cirkelzaag. Als u veel plaatmateriaal moet zagen, is het verstandig om een goede zaag aan te schaffen. Wanneer u namelijk ooit ge Zo goed als nieuw Ophalen of Verzenden € 123,00 Vandaag Topadvertentie Retourkoop.nl Utrecht Bewaren in Mijn Favorieten Moet nu weg Makita HS7601 € 123,00 Internetprijs: €149.05 Nu voor €123.00 . Koop hier de makita cirkelzaag. Als u veel plaatmateriaal moet zagen, is het verstandig om een goede zaag aan te schaffen. Wanneer u namelijk ooit ge Zo goed als nieuw Ophalen of Verzenden Retourkoop.nl Utrecht Vandaag Topadvertentie Bewaren in Mijn Favorieten Moet nu weg Makita HS7601 € 123,00 Details Ophalen of Verzenden Zo goed als nieuw Internetprijs: €149.05 Nu voor €123.00 . Koop hier de makita cirkelzaag. Als u veel plaatmateriaal moet zagen, is het",
+    "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/gereedschap-handgereedschap/a1535112535-makita-hs7601",
+    "asking_price": 123.0,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": "Makita HS7601",
+    "recognition_confidence": 88,
+    "condition": "zo goed als nieuw",
+    "analysis": null,
+    "result_status": "recognized_unvalued",
+    "is_deal": false,
+    "exclusion_reason": null,
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
+    "id": "marktplaats-html:a1535127135",
+    "found_at": "2026-12-05T21:25:57.572350+00:00",
+    "last_seen_at": "2026-12-05T21:25:57.572350+00:00",
+    "source": "marktplaats-html",
+    "query": "nintendo switch oled",
+    "category_hint": "Spelcomputers",
+    "title": "Switch controller draadloos Smartify retour v.a. €14",
+    "description": "Bewaren in Mijn Favorieten Switch controller draadloos Smartify retour v.a. €14,40 Gecontroleerd en getest 365 dagen garantie werkdagen voor 15:00 besteld, dezelfde dag verzonden smartify draadloze controller, geschikt voor nintendo switch en switch 2. Retourexemplaren met flinke ko Zo goed als nieuw Ophalen of Verzenden € 14,40 Vandaag Topadvertentie Retourkoop-nl Utrecht Bewaren in Mijn Favorieten Switch controller draadloos Smartify retour v.a. €14,40 € 14,40 Gecontroleerd en getest 365 dagen garantie werkdagen voor 15:00 besteld, dezelfde dag verzonden smartify draadloze controller, geschikt voor nintendo switch en switch 2. Retourexemplaren met flinke ko Zo goed als nieuw Ophalen of Verzenden Retourkoop-nl Utrecht Vandaag Topadvertentie Bewaren in Mijn Favorieten Switch controller draadloos Smartify retour v.a. €14,40 € 14,40 Details Ophalen of Verzenden Zo goed als nieuw 365 dagen ",
+    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-nintendo-switch/a1535127135-switch-controller-draadloos-smartify-retour-v-a-14-40",
+    "asking_price": 14.4,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": "Nintendo Switch (variant onbekend)",
+    "recognition_confidence": 88,
+    "condition": "zo goed als nieuw",
+    "analysis": null,
+    "result_status": "excluded",
+    "is_deal": false,
+    "exclusion_reason": "Controller/accessoire in plaats van console",
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
     "id": "marktplaats-html:m2472580465",
     "found_at": "2026-12-05T13:30:24.304829+00:00",
-    "last_seen_at": "2026-12-05T13:30:24.304829+00:00",
+    "last_seen_at": "2026-12-05T21:26:34.752488+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
@@ -28,7 +248,7 @@
   {
     "id": "marktplaats-html:m2473746105",
     "found_at": "2026-12-05T13:30:21.507795+00:00",
-    "last_seen_at": "2026-12-05T13:30:21.507795+00:00",
+    "last_seen_at": "2026-12-05T21:26:31.481872+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -54,12 +274,12 @@
   {
     "id": "marktplaats-html:a1535093257",
     "found_at": "2026-12-05T13:30:18.518523+00:00",
-    "last_seen_at": "2026-12-05T13:30:18.518523+00:00",
+    "last_seen_at": "2026-12-05T21:26:28.773288+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
     "title": "Bang & Olufsen - BeoSound 9000 Mk2 Cd-speler - Diverse",
-    "description": "Bewaren in Mijn Favorieten Bang & Olufsen - BeoSound 9000 Mk2 Cd-speler - Diverse De bang & olufsen beosound 9000 mk2 uit 1998 verkeert in uitstekende fysieke staat en is getest en werkend. Beschrijving bang & olufsen beosound 9000 mk2 bang & olufsen beolab 3500 bang &a Nieuw € 1.000,00 Vandaag Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Bang & Olufsen - BeoSound 9000 Mk2 Cd-speler - Diverse € 1.000,00 De bang & olufsen beosound 9000 mk2 uit 1998 verkeert in uitstekende fysieke staat en is getest en werkend. Beschrijving bang & olufsen beosound 9000 mk2 bang & olufsen beolab 3500 bang &a Nieuw Catawiki Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Bang & Olufsen - BeoSound 9000 Mk2 Cd-speler - Diverse € 1.000,00 Details Nieuw De bang & olufsen beosound 9000 mk2 uit 1998 verkeert in uitstekende fysieke staat en is getest en werkend. Beschrijving ba",
+    "description": "Bewaren in Mijn Favorieten Bang & Olufsen - BeoSound 9000 Mk2 Cd-speler - Diverse De bang & olufsen beosound 9000 mk2 uit 1998 verkeert in uitstekende fysieke staat en is getest en werkend. Beschrijving bang & olufsen beosound 9000 mk2 bang & olufsen beolab 3500 bang &a Nieuw € 1.000,00 Gisteren Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Bang & Olufsen - BeoSound 9000 Mk2 Cd-speler - Diverse € 1.000,00 De bang & olufsen beosound 9000 mk2 uit 1998 verkeert in uitstekende fysieke staat en is getest en werkend. Beschrijving bang & olufsen beosound 9000 mk2 bang & olufsen beolab 3500 bang &a Nieuw Catawiki Heel Nederland Gisteren Topadvertentie Bewaren in Mijn Favorieten Bang & Olufsen - BeoSound 9000 Mk2 Cd-speler - Diverse € 1.000,00 Details Nieuw De bang & olufsen beosound 9000 mk2 uit 1998 verkeert in uitstekende fysieke staat en is getest en werkend. Beschrijving ",
     "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/stereo-sets/a1535093257-bang-olufsen-beosound-9000-mk2-cd-speler-diverse",
     "asking_price": 1000.0,
     "previous_asking_price": null,
@@ -80,7 +300,7 @@
   {
     "id": "marktplaats-html:m2473429527",
     "found_at": "2026-12-05T13:30:15.414091+00:00",
-    "last_seen_at": "2026-12-05T13:30:15.414091+00:00",
+    "last_seen_at": "2026-12-05T21:26:25.695709+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -106,7 +326,7 @@
   {
     "id": "marktplaats-html:a1534955058",
     "found_at": "2026-12-05T13:29:58.051436+00:00",
-    "last_seen_at": "2026-12-05T13:29:58.051436+00:00",
+    "last_seen_at": "2026-12-05T21:26:06.547541+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -132,7 +352,7 @@
   {
     "id": "marktplaats-html:a1535106788",
     "found_at": "2026-12-05T13:29:55.004886+00:00",
-    "last_seen_at": "2026-12-05T13:29:55.004886+00:00",
+    "last_seen_at": "2026-12-05T21:26:03.600148+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -158,7 +378,7 @@
   {
     "id": "marktplaats-html:a1009380153",
     "found_at": "2026-12-05T13:29:45.632943+00:00",
-    "last_seen_at": "2026-12-05T13:29:45.632943+00:00",
+    "last_seen_at": "2026-12-05T21:25:54.644218+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -184,7 +404,7 @@
   {
     "id": "marktplaats-html:a1533457691",
     "found_at": "2026-12-05T13:29:45.632037+00:00",
-    "last_seen_at": "2026-12-05T13:29:45.632037+00:00",
+    "last_seen_at": "2026-12-05T21:25:54.643350+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -210,15 +430,15 @@
   {
     "id": "marktplaats-html:a1535095665",
     "found_at": "2026-12-05T13:29:45.629355+00:00",
-    "last_seen_at": "2026-12-05T13:29:45.629355+00:00",
+    "last_seen_at": "2026-12-05T21:25:54.640690+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
     "title": "Sony - 2 x PS5 Controllers - 1 GTA",
-    "description": "Bewaren in Mijn Favorieten Sony - 2 x PS5 Controllers - 1 GTA, 1 Spiderman - Videogame De kavel bevat twee ongebruikte ps5-controllers in hun originele hoesjes: één limited edition spider-man 2-controller en één gta-controller. Beschrijving de kavel bevat 2 ps5-controllers die nooit zij Nieuw € 180,00 Vandaag Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Sony - 2 x PS5 Controllers - 1 GTA, 1 Spiderman - Videogame € 180,00 De kavel bevat twee ongebruikte ps5-controllers in hun originele hoesjes: één limited edition spider-man 2-controller en één gta-controller. Beschrijving de kavel bevat 2 ps5-controllers die nooit zij Nieuw Catawiki Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Sony - 2 x PS5 Controllers - 1 GTA, 1 Spiderman - Videogame € 180,00 Details Nieuw De kavel bevat twee ongebruikte ps5-controllers in hun originele hoesjes: één limited edit",
+    "description": "Bewaren in Mijn Favorieten Sony - 2 x PS5 Controllers - 1 GTA, 1 Spiderman - Videogame De kavel bevat twee ongebruikte ps5-controllers in hun originele hoesjes: één limited edition spider-man 2-controller en één gta-controller. Beschrijving de kavel bevat 2 ps5-controllers die nooit zij Nieuw € 200,00 Vandaag Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Sony - 2 x PS5 Controllers - 1 GTA, 1 Spiderman - Videogame € 200,00 De kavel bevat twee ongebruikte ps5-controllers in hun originele hoesjes: één limited edition spider-man 2-controller en één gta-controller. Beschrijving de kavel bevat 2 ps5-controllers die nooit zij Nieuw Catawiki Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Sony - 2 x PS5 Controllers - 1 GTA, 1 Spiderman - Videogame € 200,00 Details Nieuw De kavel bevat twee ongebruikte ps5-controllers in hun originele hoesjes: één limited edit",
     "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-overige-accessoires/a1535095665-sony-2-x-ps5-controllers-1-gta-1-spiderman-videogame",
-    "asking_price": 180.0,
-    "previous_asking_price": null,
+    "asking_price": 200.0,
+    "previous_asking_price": 180.0,
     "price_drop_percent": 0.0,
     "promoted": true,
     "matched_product": "Sony PlayStation 5 (variant onbekend)",
@@ -262,7 +482,7 @@
   {
     "id": "marktplaats-html:a1520640334",
     "found_at": "2026-12-04T23:12:28.076376+00:00",
-    "last_seen_at": "2026-12-05T13:30:39.274934+00:00",
+    "last_seen_at": "2026-12-05T21:26:50.570591+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -314,7 +534,7 @@
   {
     "id": "marktplaats-html:a1535103574",
     "found_at": "2026-12-04T23:12:16.488674+00:00",
-    "last_seen_at": "2026-12-05T13:30:27.426012+00:00",
+    "last_seen_at": "2026-12-05T21:26:37.888769+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -357,12 +577,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 200.0,
       "expected_resale": 274.71,
-      "market_low": 221.15,
+      "market_low": 221.23,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -391,7 +611,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.15,
+      "quick_sale_value": 221.23,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -399,9 +619,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -419,7 +639,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -430,7 +650,7 @@
   {
     "id": "marktplaats-html:m2473549423",
     "found_at": "2026-12-04T23:11:58.255862+00:00",
-    "last_seen_at": "2026-12-05T13:30:06.444866+00:00",
+    "last_seen_at": "2026-12-05T21:26:16.246934+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
@@ -482,7 +702,7 @@
   {
     "id": "marktplaats-html:m2473410492",
     "found_at": "2026-12-04T16:05:57.323811+00:00",
-    "last_seen_at": "2026-12-05T13:30:21.508436+00:00",
+    "last_seen_at": "2026-12-05T21:26:31.482518+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -534,7 +754,7 @@
   {
     "id": "marktplaats-html:m2473437916",
     "found_at": "2026-12-04T16:05:43.268195+00:00",
-    "last_seen_at": "2026-12-05T13:30:06.445822+00:00",
+    "last_seen_at": "2026-12-05T21:26:16.248199+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
@@ -586,7 +806,7 @@
   {
     "id": "marktplaats-html:a1535097140",
     "found_at": "2026-12-04T16:05:37.771968+00:00",
-    "last_seen_at": "2026-12-05T13:30:01.050389+00:00",
+    "last_seen_at": "2026-12-05T21:26:09.995262+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -638,16 +858,16 @@
   {
     "id": "marktplaats-html:a1535094102",
     "found_at": "2026-12-04T16:05:28.444270+00:00",
-    "last_seen_at": "2026-12-05T13:29:51.578318+00:00",
+    "last_seen_at": "2026-12-05T21:26:00.518170+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
     "title": "Viture - Viture Pro XR Glasses - Videogame - In originele",
-    "description": "Bewaren in Mijn Favorieten Viture - Viture Pro XR Glasses - Videogame - In originele De viture pro xr-bril uit 2024 verkeert in zeer goede, werkende staat en wordt geleverd in de originele doos, met een virtueel scherm van 135 inch en een vernieuwingsfrequentie tot 120 hz. Beschrijvin Nieuw € 4,00 Vandaag Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Viture - Viture Pro XR Glasses - Videogame - In originele € 4,00 De viture pro xr-bril uit 2024 verkeert in zeer goede, werkende staat en wordt geleverd in de originele doos, met een virtueel scherm van 135 inch en een vernieuwingsfrequentie tot 120 hz. Beschrijvin Nieuw Catawiki Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Viture - Viture Pro XR Glasses - Videogame - In originele € 4,00 Details Nieuw De viture pro xr-bril uit 2024 verkeert in zeer goede, werkende staat en wordt geleverd in de originel",
+    "description": "Bewaren in Mijn Favorieten Viture - Viture Pro XR Glasses - Videogame - In originele De viture pro xr-bril uit 2024 verkeert in zeer goede, werkende staat en wordt geleverd in de originele doos, met een virtueel scherm van 135 inch en een vernieuwingsfrequentie tot 120 hz. Beschrijvin Nieuw € 7,00 Vandaag Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Viture - Viture Pro XR Glasses - Videogame - In originele € 7,00 De viture pro xr-bril uit 2024 verkeert in zeer goede, werkende staat en wordt geleverd in de originele doos, met een virtueel scherm van 135 inch en een vernieuwingsfrequentie tot 120 hz. Beschrijvin Nieuw Catawiki Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Viture - Viture Pro XR Glasses - Videogame - In originele € 7,00 Details Nieuw De viture pro xr-bril uit 2024 verkeert in zeer goede, werkende staat en wordt geleverd in de originel",
     "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-overige-accessoires/a1535094102-viture-viture-pro-xr-glasses-videogame-in-originele",
-    "asking_price": 4.0,
-    "previous_asking_price": 8.0,
-    "price_drop_percent": 50.0,
+    "asking_price": 7.0,
+    "previous_asking_price": 4.0,
+    "price_drop_percent": 0.0,
     "promoted": true,
     "matched_product": null,
     "recognition_confidence": 33,
@@ -664,15 +884,15 @@
   {
     "id": "marktplaats-html:a1535093220",
     "found_at": "2026-12-04T16:05:25.443019+00:00",
-    "last_seen_at": "2026-12-05T13:29:48.482786+00:00",
+    "last_seen_at": "2026-12-05T21:25:57.571717+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
     "title": "Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet &",
-    "description": "Bewaren in Mijn Favorieten Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet & De nieuwe nintendo switch oled model pokémon scarlet & violet edition is een console in speciale editie uit 2022, geleverd in de originele doos. Beschrijving productnaam nintendo switch oled-model Nieuw € 100,00 Vandaag Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet & € 100,00 De nieuwe nintendo switch oled model pokémon scarlet & violet edition is een console in speciale editie uit 2022, geleverd in de originele doos. Beschrijving productnaam nintendo switch oled-model Nieuw Catawiki Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet & € 100,00 Details Nieuw De nieuwe nintendo switch oled model pokémon scarlet & violet edition is een console in speciale editie ",
+    "description": "Bewaren in Mijn Favorieten Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet & De nieuwe nintendo switch oled model pokémon scarlet & violet edition is een console in speciale editie uit 2022, geleverd in de originele doos. Beschrijving productnaam nintendo switch oled-model Nieuw € 110,00 Vandaag Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet & € 110,00 De nieuwe nintendo switch oled model pokémon scarlet & violet edition is een console in speciale editie uit 2022, geleverd in de originele doos. Beschrijving productnaam nintendo switch oled-model Nieuw Catawiki Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet & € 110,00 Details Nieuw De nieuwe nintendo switch oled model pokémon scarlet & violet edition is een console in speciale editie ",
     "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-overige-accessoires/a1535093220-nintendo-nintendo-switch-oled-model-pokemon-scarlet",
-    "asking_price": 100.0,
-    "previous_asking_price": 3.0,
+    "asking_price": 110.0,
+    "previous_asking_price": 100.0,
     "price_drop_percent": 0.0,
     "promoted": true,
     "matched_product": "Nintendo Switch OLED",
@@ -684,20 +904,20 @@
       "source": "Marktplaats profiel (4 niet-gepromote advertenties) + lokale referentiecatalogus",
       "valuation_basis": "Marktplaats profiel (4 niet-gepromote advertenties) + lokale referentiecatalogus",
       "valuation_samples": 4,
-      "asking_price": 100.0,
+      "asking_price": 110.0,
       "expected_resale": 249.26,
       "market_low": 230.09,
       "market_high": 271.9,
       "fees": 0.0,
       "risk_reserve": 19.79,
       "travel_cost": 0.0,
-      "expected_profit": 129.47,
-      "roi_percent": 129.5,
-      "discount_percent": 59.9,
-      "opening_bid": 92.0,
-      "target_buy_price": 100.0,
+      "expected_profit": 119.47,
+      "roi_percent": 108.6,
+      "discount_percent": 55.9,
+      "opening_bid": 101.2,
+      "target_buy_price": 110.0,
       "max_buy_price": 169.47,
-      "deal_score": 97,
+      "deal_score": 96,
       "risk_score": 24,
       "liquidity_score": 94,
       "confidence_percent": 78,
@@ -710,7 +930,7 @@
       ],
       "score_breakdown": {
         "discount": 28,
-        "profit": 12.4,
+        "profit": 11.5,
         "roi": 18,
         "liquidity": 11.3,
         "confidence": 14.0,
@@ -897,7 +1117,7 @@
   {
     "id": "marktplaats-html:m2473141603",
     "found_at": "2026-12-04T07:19:50.859790+00:00",
-    "last_seen_at": "2026-12-05T13:30:21.508733+00:00",
+    "last_seen_at": "2026-12-05T21:26:31.482814+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -1053,7 +1273,7 @@
   {
     "id": "marktplaats-html:a1429366865",
     "found_at": "2026-12-03T11:05:23.229239+00:00",
-    "last_seen_at": "2026-12-05T13:30:36.439565+00:00",
+    "last_seen_at": "2026-12-05T21:26:47.794931+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
@@ -1079,12 +1299,12 @@
   {
     "id": "marktplaats-html:a1534952790",
     "found_at": "2026-12-03T11:05:20.480575+00:00",
-    "last_seen_at": "2026-12-05T13:30:33.303567+00:00",
+    "last_seen_at": "2026-12-05T21:26:44.124809+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
     "title": "Fluke 179 Digitale Multimeter True RMS | Nette Staat",
-    "description": "Bewaren in Mijn Favorieten Fluke 179 Digitale Multimeter True RMS | Nette Staat Fluke 179 digitale multimeter true rms | nette staat - nette staat - kalibratiedatum 02-02-2026 - incl. Kabels - 1 klein scheurtje in de kabel - 3 maanden garantie - let op! Achteraf betalen via river Nieuw Ophalen of Verzenden € 199,99 30 nov 26 Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Fluke 179 Digitale Multimeter True RMS | Nette Staat € 199,99 Fluke 179 digitale multimeter true rms | nette staat - nette staat - kalibratiedatum 02-02-2026 - incl. Kabels - 1 klein scheurtje in de kabel - 3 maanden garantie - let op! Achteraf betalen via river Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen 30 nov 26 Topadvertentie Bewaren in Mijn Favorieten Fluke 179 Digitale Multimeter True RMS | Nette Staat € 199,99 Details Ophalen of Verzenden Nieuw Fluke 179 digitale multimete",
+    "description": "Bewaren in Mijn Favorieten Fluke 179 Digitale Multimeter True RMS | Nette Staat Fluke 179 digitale multimeter true rms | nette staat - nette staat - kalibratiedatum 02-02-2026 - incl. Kabels - 1 klein scheurtje in de kabel - 3 maanden garantie - let op! Achteraf betalen via river Nieuw Ophalen of Verzenden € 199,99 1 dec 26 Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Fluke 179 Digitale Multimeter True RMS | Nette Staat € 199,99 Fluke 179 digitale multimeter true rms | nette staat - nette staat - kalibratiedatum 02-02-2026 - incl. Kabels - 1 klein scheurtje in de kabel - 3 maanden garantie - let op! Achteraf betalen via river Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen 1 dec 26 Topadvertentie Bewaren in Mijn Favorieten Fluke 179 Digitale Multimeter True RMS | Nette Staat € 199,99 Details Ophalen of Verzenden Nieuw Fluke 179 digitale multimeter ",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/meetapparatuur/a1534952790-fluke-179-digitale-multimeter-true-rms-nette-staat",
     "asking_price": 199.99,
     "previous_asking_price": null,
@@ -1131,7 +1351,7 @@
   {
     "id": "marktplaats-html:a1534951959",
     "found_at": "2026-12-03T11:05:17.713120+00:00",
-    "last_seen_at": "2026-12-05T13:30:30.615020+00:00",
+    "last_seen_at": "2026-12-05T21:26:41.524115+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
@@ -1157,7 +1377,7 @@
   {
     "id": "marktplaats-html:a1522759373",
     "found_at": "2026-12-03T11:05:12.056518+00:00",
-    "last_seen_at": "2026-12-05T13:30:24.303897+00:00",
+    "last_seen_at": "2026-12-05T21:26:34.751555+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
@@ -1183,12 +1403,12 @@
   {
     "id": "marktplaats-html:a1523844941",
     "found_at": "2026-12-03T11:05:06.846787+00:00",
-    "last_seen_at": "2026-12-05T13:30:18.519456+00:00",
+    "last_seen_at": "2026-12-05T21:26:28.774187+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
     "title": "Bang & Olufsen BeoSound 1 (2nd Gen) Draadloze WiFi / Bluetoo",
-    "description": "Bewaren in Mijn Favorieten Bang & Olufsen BeoSound 1 (2nd Gen) Draadloze WiFi / Bluetoo De bang & olufsen beosound 1 (2nd gen) in brass tone is een premium draadloze speaker voor thuisgebruik en flexibel plaatsen in verschillende ruimtes. Dit model combineert wifi, bluetooth en 360 g Zo goed als nieuw Verzenden € 1.399,95 Vandaag Topadvertentie Reway Heel Nederland Bewaren in Mijn Favorieten Bang & Olufsen BeoSound 1 (2nd Gen) Draadloze WiFi / Bluetoo € 1.399,95 De bang & olufsen beosound 1 (2nd gen) in brass tone is een premium draadloze speaker voor thuisgebruik en flexibel plaatsen in verschillende ruimtes. Dit model combineert wifi, bluetooth en 360 g Zo goed als nieuw Verzenden Reway Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Bang & Olufsen BeoSound 1 (2nd Gen) Draadloze WiFi / Bluetoo € 1.399,95 Details Verzenden Zo goed als nieuw De bang & olufsen beosound 1 ",
+    "description": "Bewaren in Mijn Favorieten Bang & Olufsen BeoSound 1 (2nd Gen) Draadloze WiFi / Bluetoo De bang & olufsen beosound 1 (2nd gen) in brass tone is een premium draadloze speaker voor thuisgebruik en flexibel plaatsen in verschillende ruimtes. Dit model combineert wifi, bluetooth en 360 g Zo goed als nieuw Verzenden € 1.399,95 Gisteren Topadvertentie Reway Heel Nederland Bewaren in Mijn Favorieten Bang & Olufsen BeoSound 1 (2nd Gen) Draadloze WiFi / Bluetoo € 1.399,95 De bang & olufsen beosound 1 (2nd gen) in brass tone is een premium draadloze speaker voor thuisgebruik en flexibel plaatsen in verschillende ruimtes. Dit model combineert wifi, bluetooth en 360 g Zo goed als nieuw Verzenden Reway Heel Nederland Gisteren Topadvertentie Bewaren in Mijn Favorieten Bang & Olufsen BeoSound 1 (2nd Gen) Draadloze WiFi / Bluetoo € 1.399,95 Details Verzenden Zo goed als nieuw De bang & olufsen beosound ",
     "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/overige-audio-tv-en-foto/a1523844941-bang-olufsen-beosound-1-2nd-gen-draadloze-wifi-bluetoo",
     "asking_price": 1399.95,
     "previous_asking_price": null,
@@ -1209,7 +1429,7 @@
   {
     "id": "marktplaats-html:m2472842550",
     "found_at": "2026-12-03T11:05:03.516319+00:00",
-    "last_seen_at": "2026-12-05T13:30:15.414417+00:00",
+    "last_seen_at": "2026-12-05T21:26:25.696024+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -1235,12 +1455,12 @@
   {
     "id": "marktplaats-html:a1497828093",
     "found_at": "2026-12-03T11:05:03.516025+00:00",
-    "last_seen_at": "2026-12-05T13:30:15.413804+00:00",
+    "last_seen_at": "2026-12-05T21:26:25.695438+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
     "title": "Muziekinstrumenten reparatie én onderhoud!",
-    "description": "Bewaren in Mijn Favorieten Muziekinstrumenten reparatie én onderhoud! (gitaar, piano & audio) reparaties & onderhoud wij zijn als winkel voornamelijk gitaar 'minded' maar kunnen veel meer dan alleen dat! Instrumenten afstellen, onderhouden en repareren d Zie omschrijving Vandaag Topadvertentie Sound City Music Grootegast Grootegast Bewaren in Mijn Favorieten Muziekinstrumenten reparatie én onderhoud! Zie omschrijving (gitaar, piano & audio) reparaties & onderhoud wij zijn als winkel voornamelijk gitaar 'minded' maar kunnen veel meer dan alleen dat! Instrumenten afstellen, onderhouden en repareren d Sound City Music Grootegast Grootegast Vandaag Topadvertentie Bewaren in Mijn Favorieten Muziekinstrumenten reparatie én onderhoud! Zie omschrijving Details Komt aan huis Snaarinstrumenten (gitaar, piano & audio) reparaties & onderhoud wij zijn als winkel voornamelijk gitaar 'minded' maar kunn",
+    "description": "Bewaren in Mijn Favorieten Muziekinstrumenten reparatie én onderhoud! (gitaar, piano & audio) reparaties & onderhoud wij zijn als winkel voornamelijk gitaar 'minded' maar kunnen veel meer dan alleen dat! Instrumenten afstellen, onderhouden en repareren d Zie omschrijving Vandaag Topadvertentie Sound City Music Grootegast Grootegast Bewaren in Mijn Favorieten Muziekinstrumenten reparatie én onderhoud! Zie omschrijving (gitaar, piano & audio) reparaties & onderhoud wij zijn als winkel voornamelijk gitaar 'minded' maar kunnen veel meer dan alleen dat! Instrumenten afstellen, onderhouden en repareren d Sound City Music Grootegast Grootegast Vandaag Topadvertentie Bewaren in Mijn Favorieten Muziekinstrumenten reparatie én onderhoud! Zie omschrijving Details Komt aan huis Elektrische instrumenten (gitaar, piano & audio) reparaties & onderhoud wij zijn als winkel voornamelijk gitaar 'minded' ma",
     "url": "https://www.marktplaats.nl/v/diensten-en-vakmensen/reparatie-en-onderhoud-muziekinstrumenten/a1497828093-muziekinstrumenten-reparatie-en-onderhoud",
     "asking_price": null,
     "previous_asking_price": null,
@@ -1275,7 +1495,7 @@
   {
     "id": "marktplaats-html:a1535022770",
     "found_at": "2026-12-03T11:05:03.515324+00:00",
-    "last_seen_at": "2026-12-05T13:30:15.413187+00:00",
+    "last_seen_at": "2026-12-05T21:26:25.694806+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -1353,7 +1573,7 @@
   {
     "id": "marktplaats-html:a1534951998",
     "found_at": "2026-12-03T11:04:46.425141+00:00",
-    "last_seen_at": "2026-12-05T13:30:30.613819+00:00",
+    "last_seen_at": "2026-12-05T21:26:41.522902+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
@@ -1431,7 +1651,7 @@
   {
     "id": "marktplaats-html:a1512732795",
     "found_at": "2026-12-03T11:04:40.603493+00:00",
-    "last_seen_at": "2026-12-05T13:29:51.581374+00:00",
+    "last_seen_at": "2026-12-05T21:26:00.521183+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -1483,7 +1703,7 @@
   {
     "id": "marktplaats-html:a1534906405",
     "found_at": "2026-12-03T11:04:37.711740+00:00",
-    "last_seen_at": "2026-12-05T13:29:48.483973+00:00",
+    "last_seen_at": "2026-12-05T21:25:57.572978+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -1668,7 +1888,7 @@
   {
     "id": "marktplaats-html:a1534952132",
     "found_at": "2026-12-02T08:56:10.316337+00:00",
-    "last_seen_at": "2026-12-05T13:30:36.439858+00:00",
+    "last_seen_at": "2026-12-05T21:26:47.795238+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
@@ -1694,7 +1914,7 @@
   {
     "id": "marktplaats-html:a1534952210",
     "found_at": "2026-12-02T08:56:10.316008+00:00",
-    "last_seen_at": "2026-12-05T13:30:36.439004+00:00",
+    "last_seen_at": "2026-12-05T21:26:47.794402+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
@@ -1746,12 +1966,12 @@
   {
     "id": "marktplaats-html:a1534952096",
     "found_at": "2026-12-02T08:56:07.044630+00:00",
-    "last_seen_at": "2026-12-05T13:30:33.303300+00:00",
+    "last_seen_at": "2026-12-05T21:26:44.124537+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
     "title": "Digitale Thermometer PCE-T312N + Fluke 80PK-22 Dompelsensor",
-    "description": "Bewaren in Mijn Favorieten Digitale Thermometer PCE-T312N + Fluke 80PK-22 Dompelsensor Digitale thermometer pce-t312n + fluke 80pk-22 dompelsensor - nette gebruikte staat - incl. Opbergtas - -40 tot +1090 °c sensortype k - dual input - 3 maanden garantie - let op! Achteraf betalen via r Nieuw Ophalen of Verzenden € 149,99 30 nov 26 Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Digitale Thermometer PCE-T312N + Fluke 80PK-22 Dompelsensor € 149,99 Digitale thermometer pce-t312n + fluke 80pk-22 dompelsensor - nette gebruikte staat - incl. Opbergtas - -40 tot +1090 °c sensortype k - dual input - 3 maanden garantie - let op! Achteraf betalen via r Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen 30 nov 26 Topadvertentie Bewaren in Mijn Favorieten Digitale Thermometer PCE-T312N + Fluke 80PK-22 Dompelsensor € 149,99 Details Ophalen of Verzenden Nieuw Digital",
+    "description": "Bewaren in Mijn Favorieten Digitale Thermometer PCE-T312N + Fluke 80PK-22 Dompelsensor Digitale thermometer pce-t312n + fluke 80pk-22 dompelsensor - nette gebruikte staat - incl. Opbergtas - -40 tot +1090 °c sensortype k - dual input - 3 maanden garantie - let op! Achteraf betalen via r Nieuw Ophalen of Verzenden € 149,99 1 dec 26 Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Digitale Thermometer PCE-T312N + Fluke 80PK-22 Dompelsensor € 149,99 Digitale thermometer pce-t312n + fluke 80pk-22 dompelsensor - nette gebruikte staat - incl. Opbergtas - -40 tot +1090 °c sensortype k - dual input - 3 maanden garantie - let op! Achteraf betalen via r Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen 1 dec 26 Topadvertentie Bewaren in Mijn Favorieten Digitale Thermometer PCE-T312N + Fluke 80PK-22 Dompelsensor € 149,99 Details Ophalen of Verzenden Nieuw Digitale ",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/meetapparatuur/a1534952096-digitale-thermometer-pce-t312n-fluke-80pk-22-dompelsensor",
     "asking_price": 149.99,
     "previous_asking_price": null,
@@ -1772,12 +1992,12 @@
   {
     "id": "marktplaats-html:a1534952105",
     "found_at": "2026-12-02T08:56:07.044392+00:00",
-    "last_seen_at": "2026-12-05T13:30:33.303004+00:00",
+    "last_seen_at": "2026-12-05T21:26:44.124261+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
     "title": "Fluke 28IIEX TRMS EX Multimeter met Meetsnoeren |Nette Staat",
-    "description": "Bewaren in Mijn Favorieten Fluke 28IIEX TRMS EX Multimeter met Meetsnoeren |Nette Staat Fluke 28iiex ex multimeter met meetsnoeren |nette staat - nette staat - incl. Meetsnoeren - incl. Hoes - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland Nieuw Ophalen of Verzenden € 949,99 30 nov 26 Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Fluke 28IIEX TRMS EX Multimeter met Meetsnoeren |Nette Staat € 949,99 Fluke 28iiex ex multimeter met meetsnoeren |nette staat - nette staat - incl. Meetsnoeren - incl. Hoes - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen 30 nov 26 Topadvertentie Bewaren in Mijn Favorieten Fluke 28IIEX TRMS EX Multimeter met Meetsnoeren |Nette Staat € 949,99 Details Ophalen of Verzenden Nieuw Fluke ",
+    "description": "Bewaren in Mijn Favorieten Fluke 28IIEX TRMS EX Multimeter met Meetsnoeren |Nette Staat Fluke 28iiex ex multimeter met meetsnoeren |nette staat - nette staat - incl. Meetsnoeren - incl. Hoes - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland Nieuw Ophalen of Verzenden € 949,99 1 dec 26 Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Fluke 28IIEX TRMS EX Multimeter met Meetsnoeren |Nette Staat € 949,99 Fluke 28iiex ex multimeter met meetsnoeren |nette staat - nette staat - incl. Meetsnoeren - incl. Hoes - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen 1 dec 26 Topadvertentie Bewaren in Mijn Favorieten Fluke 28IIEX TRMS EX Multimeter met Meetsnoeren |Nette Staat € 949,99 Details Ophalen of Verzenden Nieuw Fluke 28",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/meetapparatuur/a1534952105-fluke-28iiex-trms-ex-multimeter-met-meetsnoeren-nette-staat",
     "asking_price": 949.99,
     "previous_asking_price": null,
@@ -1798,12 +2018,12 @@
   {
     "id": "marktplaats-html:a1534952117",
     "found_at": "2026-12-02T08:56:07.044140+00:00",
-    "last_seen_at": "2026-12-05T13:30:33.302718+00:00",
+    "last_seen_at": "2026-12-05T21:26:44.123952+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
     "title": "Fluke 27 II TRMS Multimeter | Nette Staat",
-    "description": "Bewaren in Mijn Favorieten Fluke 27 II TRMS Multimeter | Nette Staat Fluke 27 ii trms multimeter | nette staat - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie op al onze producten geven wij 3 maanden garantie, tenzij ande Nieuw Ophalen of Verzenden € 399,99 30 nov 26 Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Fluke 27 II TRMS Multimeter | Nette Staat € 399,99 Fluke 27 ii trms multimeter | nette staat - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie op al onze producten geven wij 3 maanden garantie, tenzij ande Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen 30 nov 26 Topadvertentie Bewaren in Mijn Favorieten Fluke 27 II TRMS Multimeter | Nette Staat € 399,99 Details Ophalen of Verzenden Nieuw Fluke 27 ii trms multimeter | nette staat - let op! Achteraf ",
+    "description": "Bewaren in Mijn Favorieten Fluke 27 II TRMS Multimeter | Nette Staat Fluke 27 ii trms multimeter | nette staat - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie op al onze producten geven wij 3 maanden garantie, tenzij ande Nieuw Ophalen of Verzenden € 399,99 1 dec 26 Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Fluke 27 II TRMS Multimeter | Nette Staat € 399,99 Fluke 27 ii trms multimeter | nette staat - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie op al onze producten geven wij 3 maanden garantie, tenzij ande Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen 1 dec 26 Topadvertentie Bewaren in Mijn Favorieten Fluke 27 II TRMS Multimeter | Nette Staat € 399,99 Details Ophalen of Verzenden Nieuw Fluke 27 ii trms multimeter | nette staat - let op! Achteraf be",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/meetapparatuur/a1534952117-fluke-27-ii-trms-multimeter-nette-staat",
     "asking_price": 399.99,
     "previous_asking_price": null,
@@ -1824,12 +2044,12 @@
   {
     "id": "marktplaats-html:a1534951873",
     "found_at": "2026-12-02T08:56:07.043814+00:00",
-    "last_seen_at": "2026-12-05T13:30:33.302363+00:00",
+    "last_seen_at": "2026-12-05T21:26:44.123614+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
     "title": "Fluke 805FC Vibration Meter with Fluke Connect | Nieuw in...",
-    "description": "Bewaren in Mijn Favorieten Fluke 805FC Vibration Meter with Fluke Connect | Nieuw in... Fluke 805fc vibration meter with fluke connect | nieuw in doos - nieuw in originele doos - metingen van trillingen 10 tot 1.000 Hz - ean: 0095969726863 - incl. Batterijen - incl. Usb kabel - incl. Opb Nieuw Ophalen of Verzenden € 1.599,99 30 nov 26 Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Fluke 805FC Vibration Meter with Fluke Connect | Nieuw in... € 1.599,99 Fluke 805fc vibration meter with fluke connect | nieuw in doos - nieuw in originele doos - metingen van trillingen 10 tot 1.000 Hz - ean: 0095969726863 - incl. Batterijen - incl. Usb kabel - incl. Opb Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen 30 nov 26 Topadvertentie Bewaren in Mijn Favorieten Fluke 805FC Vibration Meter with Fluke Connect | Nieuw in... € 1.599,99 Details Ophalen of Verzenden Nieu",
+    "description": "Bewaren in Mijn Favorieten Fluke 805FC Vibration Meter with Fluke Connect | Nieuw in... Fluke 805fc vibration meter with fluke connect | nieuw in doos - nieuw in originele doos - metingen van trillingen 10 tot 1.000 Hz - ean: 0095969726863 - incl. Batterijen - incl. Usb kabel - incl. Opb Nieuw Ophalen of Verzenden € 1.599,99 1 dec 26 Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Fluke 805FC Vibration Meter with Fluke Connect | Nieuw in... € 1.599,99 Fluke 805fc vibration meter with fluke connect | nieuw in doos - nieuw in originele doos - metingen van trillingen 10 tot 1.000 Hz - ean: 0095969726863 - incl. Batterijen - incl. Usb kabel - incl. Opb Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen 1 dec 26 Topadvertentie Bewaren in Mijn Favorieten Fluke 805FC Vibration Meter with Fluke Connect | Nieuw in... € 1.599,99 Details Ophalen of Verzenden Nieuw ",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/meetapparatuur/a1534951873-fluke-805fc-vibration-meter-with-fluke-connect-nieuw-in",
     "asking_price": 1599.99,
     "previous_asking_price": null,
@@ -1960,7 +2180,7 @@
   {
     "id": "marktplaats-html:m2472479847",
     "found_at": "2026-12-02T08:55:57.423604+00:00",
-    "last_seen_at": "2026-12-05T13:30:24.304536+00:00",
+    "last_seen_at": "2026-12-05T21:26:34.752194+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
@@ -2594,7 +2814,7 @@
   {
     "id": "marktplaats-html:a1534730732",
     "found_at": "2026-12-01T11:06:46.456514+00:00",
-    "last_seen_at": "2026-12-05T13:29:55.003568+00:00",
+    "last_seen_at": "2026-12-05T21:26:03.598848+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -2687,7 +2907,7 @@
   {
     "id": "marktplaats-html:a1534633259",
     "found_at": "2026-12-01T11:06:43.496453+00:00",
-    "last_seen_at": "2026-12-05T13:29:51.580716+00:00",
+    "last_seen_at": "2026-12-05T21:26:00.520539+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -2910,7 +3130,7 @@
   {
     "id": "marktplaats-html:m2472069198",
     "found_at": "2026-11-30T22:27:54.523359+00:00",
-    "last_seen_at": "2026-12-05T13:30:12.719638+00:00",
+    "last_seen_at": "2026-12-05T21:26:22.155687+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -3014,7 +3234,7 @@
   {
     "id": "marktplaats-html:m2472071891",
     "found_at": "2026-11-30T22:27:54.522886+00:00",
-    "last_seen_at": "2026-12-05T13:30:12.718676+00:00",
+    "last_seen_at": "2026-12-05T21:26:22.154777+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -3057,12 +3277,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 69.99,
       "expected_resale": 121.19,
-      "market_low": 97.56,
+      "market_low": 97.6,
       "market_high": 140.43,
       "fees": 0.0,
       "risk_reserve": 2.33,
@@ -3091,7 +3311,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 97.56,
+      "quick_sale_value": 97.6,
       "realistic_market_value": 121.19,
       "optimistic_value": 140.43,
       "source_agreement_percent": null,
@@ -3099,9 +3319,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -3119,7 +3339,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -3776,12 +3996,12 @@
   {
     "id": "marktplaats-html:a1528577849",
     "found_at": "2026-11-30T00:45:54.959251+00:00",
-    "last_seen_at": "2026-12-05T13:29:51.579176+00:00",
+    "last_seen_at": "2026-12-05T21:26:00.518995+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
     "title": "Spigen - Steam Deck hoes – Schokabsorberende hoes – Rugg",
-    "description": "Bewaren in Mijn Favorieten Spigen - Steam Deck hoes – Schokabsorberende hoes – Rugg Vrijdag deals ! Nu in de aanbieding van € 31,99 voor € 18,66! De spigen rugged armor case is een hoesje met een stoere uitstraling. Deze spigen case oogt robuust, maar is licht van gewicht v Nieuw Verzenden € 18,66 Vandaag Topadvertentie Outletboulevard.nl Sliedrecht Bewaren in Mijn Favorieten Spigen - Steam Deck hoes – Schokabsorberende hoes – Rugg € 18,66 Vrijdag deals ! Nu in de aanbieding van € 31,99 voor € 18,66! De spigen rugged armor case is een hoesje met een stoere uitstraling. Deze spigen case oogt robuust, maar is licht van gewicht v Nieuw Verzenden Outletboulevard.nl Sliedrecht Vandaag Topadvertentie Bewaren in Mijn Favorieten Spigen - Steam Deck hoes – Schokabsorberende hoes – Rugg € 18,66 Details Verzenden Nieuw Vrijdag deals ! Nu in de aanbieding van € 31,99 voor € 18,66! De spigen rugged a",
+    "description": "Bewaren in Mijn Favorieten Spigen - Steam Deck hoes – Schokabsorberende hoes – Rugg Weekend deals ! Nu in de aanbieding van € 31,99 voor € 18,66! De spigen rugged armor case is een hoesje met een stoere uitstraling. Deze spigen case oogt robuust, maar is licht van gewicht v Nieuw Verzenden € 18,66 Vandaag Topadvertentie Outletboulevard.nl Sliedrecht Bewaren in Mijn Favorieten Spigen - Steam Deck hoes – Schokabsorberende hoes – Rugg € 18,66 Weekend deals ! Nu in de aanbieding van € 31,99 voor € 18,66! De spigen rugged armor case is een hoesje met een stoere uitstraling. Deze spigen case oogt robuust, maar is licht van gewicht v Nieuw Verzenden Outletboulevard.nl Sliedrecht Vandaag Topadvertentie Bewaren in Mijn Favorieten Spigen - Steam Deck hoes – Schokabsorberende hoes – Rugg € 18,66 Details Verzenden Nieuw Weekend deals ! Nu in de aanbieding van € 31,99 voor € 18,66! De spigen rugged a",
     "url": "https://www.marktplaats.nl/v/kinderen-en-baby-s/speelgoed-overig/a1528577849-spigen-steam-deck-hoes-schokabsorberende-hoes-rugg",
     "asking_price": 18.66,
     "previous_asking_price": 21.95,
@@ -3895,15 +4115,15 @@
   {
     "id": "marktplaats-html:a1534826340",
     "found_at": "2026-11-29T18:35:37.000702+00:00",
-    "last_seen_at": "2026-12-05T13:30:24.303525+00:00",
+    "last_seen_at": "2026-12-05T21:26:34.751196+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
     "title": "Tannoy - Saturn S6C Luidspreker",
-    "description": "Bewaren in Mijn Favorieten Tannoy - Saturn S6C Luidspreker De tannoy saturn s6c is een geteste en werkende hifi-luidspreker in goede fysieke staat. Beschrijving de tannoy saturn s6c is een hoogwaardige hifi-luidspreker met een warme en gedetailleerde geluidsw Nieuw € 110,00 Eergisteren Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Tannoy - Saturn S6C Luidspreker € 110,00 De tannoy saturn s6c is een geteste en werkende hifi-luidspreker in goede fysieke staat. Beschrijving de tannoy saturn s6c is een hoogwaardige hifi-luidspreker met een warme en gedetailleerde geluidsw Nieuw Catawiki Heel Nederland Eergisteren Topadvertentie Bewaren in Mijn Favorieten Tannoy - Saturn S6C Luidspreker € 110,00 Details Nieuw De tannoy saturn s6c is een geteste en werkende hifi-luidspreker in goede fysieke staat. Beschrijving de tannoy saturn s6c is een hoogwaardige hifi-luidspreker met ee",
+    "description": "Bewaren in Mijn Favorieten Tannoy - Saturn S6C Luidspreker De tannoy saturn s6c is een geteste en werkende hifi-luidspreker in goede fysieke staat. Beschrijving de tannoy saturn s6c is een hoogwaardige hifi-luidspreker met een warme en gedetailleerde geluidsw Nieuw € 120,00 Eergisteren Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Tannoy - Saturn S6C Luidspreker € 120,00 De tannoy saturn s6c is een geteste en werkende hifi-luidspreker in goede fysieke staat. Beschrijving de tannoy saturn s6c is een hoogwaardige hifi-luidspreker met een warme en gedetailleerde geluidsw Nieuw Catawiki Heel Nederland Eergisteren Topadvertentie Bewaren in Mijn Favorieten Tannoy - Saturn S6C Luidspreker € 120,00 Details Nieuw De tannoy saturn s6c is een geteste en werkende hifi-luidspreker in goede fysieke staat. Beschrijving de tannoy saturn s6c is een hoogwaardige hifi-luidspreker met ee",
     "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/radio-s/a1534826340-tannoy-saturn-s6c-luidspreker",
-    "asking_price": 110.0,
-    "previous_asking_price": 15.0,
+    "asking_price": 120.0,
+    "previous_asking_price": 110.0,
     "price_drop_percent": 0.0,
     "promoted": true,
     "matched_product": "Tannoy SATURN S6C LUIDSPREKER",
@@ -4509,7 +4729,7 @@
   {
     "id": "marktplaats-html:a1532562794",
     "found_at": "2026-11-29T01:57:43.145678+00:00",
-    "last_seen_at": "2026-12-05T13:29:51.580032+00:00",
+    "last_seen_at": "2026-12-05T21:26:00.519863+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -4630,12 +4850,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 100.0,
       "expected_resale": 250.47,
-      "market_low": 201.63,
+      "market_low": 201.71,
       "market_high": 290.22,
       "fees": 0.0,
       "risk_reserve": 19.81,
@@ -4666,7 +4886,7 @@
         "risk_penalty": 4.8
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 201.63,
+      "quick_sale_value": 201.71,
       "realistic_market_value": 250.47,
       "optimistic_value": 290.22,
       "source_agreement_percent": null,
@@ -4674,9 +4894,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -4694,7 +4914,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -4943,7 +5163,7 @@
   {
     "id": "marktplaats-html:m2470987854",
     "found_at": "2026-11-28T13:17:13.118154+00:00",
-    "last_seen_at": "2026-12-05T13:30:24.304225+00:00",
+    "last_seen_at": "2026-12-05T21:26:34.751865+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
@@ -5177,7 +5397,7 @@
   {
     "id": "marktplaats-html:a1484860967",
     "found_at": "2026-11-28T04:20:54.770865+00:00",
-    "last_seen_at": "2026-12-05T13:29:48.482138+00:00",
+    "last_seen_at": "2026-12-05T21:25:57.571060+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -5313,7 +5533,7 @@
   {
     "id": "marktplaats-html:m2470794594",
     "found_at": "2026-11-27T22:52:50.193849+00:00",
-    "last_seen_at": "2026-12-05T13:30:21.508108+00:00",
+    "last_seen_at": "2026-12-05T21:26:31.482191+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -5356,12 +5576,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 199.0,
       "expected_resale": 274.71,
-      "market_low": 221.15,
+      "market_low": 221.23,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -5390,7 +5610,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.15,
+      "quick_sale_value": 221.23,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -5398,9 +5618,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -5418,7 +5638,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -6054,12 +6274,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 164.99,
       "expected_resale": 274.71,
-      "market_low": 221.15,
+      "market_low": 221.23,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -6088,7 +6308,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.15,
+      "quick_sale_value": 221.23,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -6096,9 +6316,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -6116,7 +6336,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -6127,7 +6347,7 @@
   {
     "id": "marktplaats-html:m2470496039",
     "found_at": "2026-11-26T22:55:45.344431+00:00",
-    "last_seen_at": "2026-12-05T13:30:06.445534+00:00",
+    "last_seen_at": "2026-12-05T21:26:16.247596+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
@@ -6808,13 +7028,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 550.0,
       "expected_resale": 206.79,
       "market_low": 171.54,
-      "market_high": 233.66,
+      "market_high": 232.38,
       "fees": 0.0,
       "risk_reserve": 4.47,
       "travel_cost": 0.0,
@@ -6847,7 +7067,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -7453,13 +7673,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 218.0,
       "expected_resale": 237.93,
       "market_low": 197.36,
-      "market_high": 268.84,
+      "market_high": 267.36,
       "fees": 0.0,
       "risk_reserve": 5.14,
       "travel_cost": 0.0,
@@ -7492,7 +7712,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -8466,7 +8686,7 @@
   {
     "id": "marktplaats-html:a1513171378",
     "found_at": "2026-11-24T09:47:52.038413+00:00",
-    "last_seen_at": "2026-12-05T13:30:39.275638+00:00",
+    "last_seen_at": "2026-12-05T21:26:50.571301+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -8544,7 +8764,7 @@
   {
     "id": "marktplaats-html:a1534496164",
     "found_at": "2026-11-24T09:47:15.543934+00:00",
-    "last_seen_at": "2026-12-05T13:30:01.050648+00:00",
+    "last_seen_at": "2026-12-05T21:26:09.995552+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -8622,7 +8842,7 @@
   {
     "id": "marktplaats-html:a1045761226",
     "found_at": "2026-11-24T00:07:11.933662+00:00",
-    "last_seen_at": "2026-12-05T13:30:39.275940+00:00",
+    "last_seen_at": "2026-12-05T21:26:50.571675+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -8904,7 +9124,7 @@
   {
     "id": "marktplaats-html:m2469288987",
     "found_at": "2026-11-24T00:06:39.677944+00:00",
-    "last_seen_at": "2026-12-05T13:30:06.446095+00:00",
+    "last_seen_at": "2026-12-05T21:26:16.247886+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
@@ -8930,7 +9150,7 @@
   {
     "id": "marktplaats-html:a1469607059",
     "found_at": "2026-11-24T00:06:31.185608+00:00",
-    "last_seen_at": "2026-12-05T13:29:58.051706+00:00",
+    "last_seen_at": "2026-12-05T21:26:06.547804+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -9354,7 +9574,7 @@
   {
     "id": "marktplaats-html:a1512681175",
     "found_at": "2026-11-23T12:23:25.059140+00:00",
-    "last_seen_at": "2026-12-05T13:30:39.276258+00:00",
+    "last_seen_at": "2026-12-05T21:26:50.571987+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -9380,7 +9600,7 @@
   {
     "id": "marktplaats-html:a1519149645",
     "found_at": "2026-11-23T12:23:22.346942+00:00",
-    "last_seen_at": "2026-12-05T13:30:36.438628+00:00",
+    "last_seen_at": "2026-12-05T21:26:47.794012+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
@@ -9793,7 +10013,7 @@
   {
     "id": "marktplaats-html:a1514475919",
     "found_at": "2026-11-23T03:07:05.862100+00:00",
-    "last_seen_at": "2026-12-05T13:30:30.614454+00:00",
+    "last_seen_at": "2026-12-05T21:26:41.523539+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
@@ -9819,7 +10039,7 @@
   {
     "id": "marktplaats-html:a1516895454",
     "found_at": "2026-11-23T03:07:02.538670+00:00",
-    "last_seen_at": "2026-12-05T13:30:27.423329+00:00",
+    "last_seen_at": "2026-12-05T21:26:37.886725+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -9923,7 +10143,7 @@
   {
     "id": "marktplaats-html:a1528542744",
     "found_at": "2026-11-23T03:06:32.593430+00:00",
-    "last_seen_at": "2026-12-05T13:29:58.051142+00:00",
+    "last_seen_at": "2026-12-05T21:26:06.547274+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -9966,13 +10186,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 475.0,
       "expected_resale": 237.93,
       "market_low": 197.36,
-      "market_high": 268.84,
+      "market_high": 267.36,
       "fees": 0.0,
       "risk_reserve": 5.14,
       "travel_cost": 0.0,
@@ -10005,7 +10225,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -10165,7 +10385,7 @@
   {
     "id": "marktplaats-html:m2468988817",
     "found_at": "2026-11-22T22:37:12.470389+00:00",
-    "last_seen_at": "2026-12-05T13:30:06.445246+00:00",
+    "last_seen_at": "2026-12-05T21:26:16.247305+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
@@ -10849,7 +11069,7 @@
   {
     "id": "marktplaats-html:m2468570875",
     "found_at": "2026-11-21T22:04:42.651479+00:00",
-    "last_seen_at": "2026-12-05T13:30:12.719368+00:00",
+    "last_seen_at": "2026-12-05T21:26:22.155417+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -10956,12 +11176,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 195.0,
       "expected_resale": 274.71,
-      "market_low": 221.15,
+      "market_low": 221.23,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -10990,7 +11210,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.15,
+      "quick_sale_value": 221.23,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -10998,9 +11218,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -11018,7 +11238,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -11470,12 +11690,12 @@
   {
     "id": "marktplaats-html:a1215170017",
     "found_at": "2026-11-21T16:57:46.328822+00:00",
-    "last_seen_at": "2026-12-05T13:30:18.518176+00:00",
+    "last_seen_at": "2026-12-05T21:26:28.772934+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
     "title": "Verkoop uw Bang en Olufsen op Inkoop-beno.nl",
-    "description": "Bewaren in Mijn Favorieten Verkoop uw Bang en Olufsen op Inkoop-beno.nl Geen gedoe, geen gezeur maar gewoon eenvoudig, veilig en discreet uw bang en olufsen apparatuur verkopen ?. Onze internet site is www.inkoop-beno.nl wij houden het graag eenvoudig, veilig en discreet. Gebruikt Ophalen Zie omschrijving Vandaag Topadvertentie Inkoop-beno.nl Spijkenisse Bewaren in Mijn Favorieten Verkoop uw Bang en Olufsen op Inkoop-beno.nl Zie omschrijving Geen gedoe, geen gezeur maar gewoon eenvoudig, veilig en discreet uw bang en olufsen apparatuur verkopen ?. Onze internet site is www.inkoop-beno.nl wij houden het graag eenvoudig, veilig en discreet. Gebruikt Ophalen Inkoop-beno.nl Spijkenisse Vandaag Topadvertentie Bewaren in Mijn Favorieten Verkoop uw Bang en Olufsen op Inkoop-beno.nl Zie omschrijving Details Ophalen Gebruikt Dvd-speler Bang & Olufsen Geen gedoe, geen gezeur maar gewoon eenvoudig,",
+    "description": "Bewaren in Mijn Favorieten Verkoop uw Bang en Olufsen op Inkoop-beno.nl Geen gedoe, geen gezeur maar gewoon eenvoudig, veilig en discreet uw bang en olufsen apparatuur verkopen ?. Onze internet site is www.inkoop-beno.nl wij houden het graag eenvoudig, veilig en discreet. Gebruikt Ophalen Zie omschrijving Gisteren Topadvertentie Inkoop-beno.nl Spijkenisse Bewaren in Mijn Favorieten Verkoop uw Bang en Olufsen op Inkoop-beno.nl Zie omschrijving Geen gedoe, geen gezeur maar gewoon eenvoudig, veilig en discreet uw bang en olufsen apparatuur verkopen ?. Onze internet site is www.inkoop-beno.nl wij houden het graag eenvoudig, veilig en discreet. Gebruikt Ophalen Inkoop-beno.nl Spijkenisse Gisteren Topadvertentie Bewaren in Mijn Favorieten Verkoop uw Bang en Olufsen op Inkoop-beno.nl Zie omschrijving Details Ophalen Gebruikt Dvd-speler Bang & Olufsen Geen gedoe, geen gezeur maar gewoon eenvoudi",
     "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/stereo-sets/a1215170017-verkoop-uw-bang-en-olufsen-op-inkoop-beno-nl",
     "asking_price": null,
     "previous_asking_price": null,
@@ -11849,7 +12069,7 @@
   {
     "id": "marktplaats-html:a1534323885",
     "found_at": "2026-11-21T09:42:13.007641+00:00",
-    "last_seen_at": "2026-12-05T13:29:55.004224+00:00",
+    "last_seen_at": "2026-12-05T21:26:03.599489+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -13023,12 +13243,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 349.0,
       "expected_resale": 288.17,
-      "market_low": 231.99,
+      "market_low": 232.07,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -13057,7 +13277,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 231.99,
+      "quick_sale_value": 232.07,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -13065,9 +13285,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -13085,7 +13305,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -13624,7 +13844,7 @@
   {
     "id": "marktplaats-html:a1493395450",
     "found_at": "2026-11-19T17:13:31.517170+00:00",
-    "last_seen_at": "2026-12-05T13:30:10.177612+00:00",
+    "last_seen_at": "2026-12-05T21:26:19.097475+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
@@ -13775,7 +13995,7 @@
   {
     "id": "marktplaats-html:a1430080515",
     "found_at": "2026-11-19T08:00:31.847453+00:00",
-    "last_seen_at": "2026-12-05T13:30:10.177341+00:00",
+    "last_seen_at": "2026-12-05T21:26:19.097202+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
@@ -13792,12 +14012,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 355.0,
       "expected_resale": 288.17,
-      "market_low": 231.99,
+      "market_low": 232.07,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -13826,7 +14046,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 231.99,
+      "quick_sale_value": 232.07,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -13834,9 +14054,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -13854,7 +14074,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -13882,12 +14102,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 479.0,
       "expected_resale": 288.17,
-      "market_low": 231.99,
+      "market_low": 232.07,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -13916,7 +14136,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 231.99,
+      "quick_sale_value": 232.07,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -13924,9 +14144,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -13944,7 +14164,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -13955,7 +14175,7 @@
   {
     "id": "marktplaats-html:a1528677250",
     "found_at": "2026-11-19T08:00:31.846561+00:00",
-    "last_seen_at": "2026-12-05T13:30:10.177078+00:00",
+    "last_seen_at": "2026-12-05T21:26:19.096917+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
@@ -13972,12 +14192,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 479.0,
       "expected_resale": 288.17,
-      "market_low": 231.99,
+      "market_low": 232.07,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -14006,7 +14226,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 231.99,
+      "quick_sale_value": 232.07,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -14014,9 +14234,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -14034,7 +14254,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -14597,13 +14817,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 300.0,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 29.9,
       "travel_cost": 0.0,
@@ -14638,7 +14858,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -14817,7 +15037,7 @@
   {
     "id": "marktplaats-html:a1484746591",
     "found_at": "2026-11-18T02:19:55.227449+00:00",
-    "last_seen_at": "2026-12-05T13:29:55.002843+00:00",
+    "last_seen_at": "2026-12-05T21:26:03.598163+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -14895,7 +15115,7 @@
   {
     "id": "marktplaats-html:a1532348642",
     "found_at": "2026-11-17T20:04:44.426528+00:00",
-    "last_seen_at": "2026-12-02T08:56:00.804590+00:00",
+    "last_seen_at": "2026-12-05T21:26:37.889466+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -14999,7 +15219,7 @@
   {
     "id": "marktplaats-html:a1533910372",
     "found_at": "2026-11-17T20:04:18.479540+00:00",
-    "last_seen_at": "2026-12-05T13:30:01.050938+00:00",
+    "last_seen_at": "2026-12-05T21:26:09.995841+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -15728,7 +15948,7 @@
   {
     "id": "marktplaats-html:a1515866993",
     "found_at": "2026-11-17T03:10:43.810742+00:00",
-    "last_seen_at": "2026-12-05T13:29:48.481475+00:00",
+    "last_seen_at": "2026-12-05T21:25:57.570429+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -17379,12 +17599,12 @@
   {
     "id": "marktplaats-html:a1527264976",
     "found_at": "2026-11-14T20:30:21.127718+00:00",
-    "last_seen_at": "2026-12-05T13:30:18.518858+00:00",
+    "last_seen_at": "2026-12-05T21:26:28.773615+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
     "title": "Beolab 28 luidsprekers | Bang en Olufsen | summa455",
-    "description": "Bewaren in Mijn Favorieten Beolab 28 luidsprekers | Bang en Olufsen | summa455 Zondag 6 december koopzondag - open van 11 tot 17 uur! Beolab 28 de meest begeerde b&o luidsprekers van dit moment! Iedere beolab 28 beschikt over een eigen, ingebouwde subwoofer (in de voet van d Zo goed als nieuw Ophalen € 10.950,00 Vandaag Topadvertentie Summa455 B.V. Almere Bewaren in Mijn Favorieten Beolab 28 luidsprekers | Bang en Olufsen | summa455 € 10.950,00 Zondag 6 december koopzondag - open van 11 tot 17 uur! Beolab 28 de meest begeerde b&o luidsprekers van dit moment! Iedere beolab 28 beschikt over een eigen, ingebouwde subwoofer (in de voet van d Zo goed als nieuw Ophalen Summa455 B.V. Almere Vandaag Topadvertentie Bewaren in Mijn Favorieten Beolab 28 luidsprekers | Bang en Olufsen | summa455 € 10.950,00 Details Ophalen Zo goed als nieuw Overige merken Zondag 6 december koopzondag - open van 11 t",
+    "description": "Bewaren in Mijn Favorieten Beolab 28 luidsprekers | Bang en Olufsen | summa455 Zondag 6 december koopzondag - open van 11 tot 17 uur! Beolab 28 de meest begeerde b&o luidsprekers van dit moment! Iedere beolab 28 beschikt over een eigen, ingebouwde subwoofer (in de voet van d Zo goed als nieuw Ophalen € 10.950,00 Gisteren Topadvertentie Summa455 B.V. Almere Bewaren in Mijn Favorieten Beolab 28 luidsprekers | Bang en Olufsen | summa455 € 10.950,00 Zondag 6 december koopzondag - open van 11 tot 17 uur! Beolab 28 de meest begeerde b&o luidsprekers van dit moment! Iedere beolab 28 beschikt over een eigen, ingebouwde subwoofer (in de voet van d Zo goed als nieuw Ophalen Summa455 B.V. Almere Gisteren Topadvertentie Bewaren in Mijn Favorieten Beolab 28 luidsprekers | Bang en Olufsen | summa455 € 10.950,00 Details Ophalen Zo goed als nieuw Overige merken Zondag 6 december koopzondag - open van 11",
     "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/a1527264976-beolab-28-luidsprekers-bang-en-olufsen-summa455",
     "asking_price": 10950.0,
     "previous_asking_price": 11950.0,
@@ -19256,12 +19476,12 @@
   {
     "id": "marktplaats-html:a1533990174",
     "found_at": "2026-11-12T22:18:36.850160+00:00",
-    "last_seen_at": "2026-12-05T13:30:10.176423+00:00",
+    "last_seen_at": "2026-12-05T21:26:19.096543+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
     "title": "Shure SH-BROADCAST1 - Bureaumicrofoonhouder/standaard",
-    "description": "Bewaren in Mijn Favorieten Shure SH-BROADCAST1 - Bureaumicrofoonhouder/standaard Vrijdag deals ! Nu in de aanbieding van € 119,99 voor € 99,00! Gratis verzending til je podcast, stream of studio-opnames naar een hoger niveau met de shure sh-broadcast1. Deze robuuste bure Nieuw Verzenden € 99,00 2 dec 26 Topadvertentie Outletboulevard.nl Sliedrecht Bewaren in Mijn Favorieten Shure SH-BROADCAST1 - Bureaumicrofoonhouder/standaard € 99,00 Vrijdag deals ! Nu in de aanbieding van € 119,99 voor € 99,00! Gratis verzending til je podcast, stream of studio-opnames naar een hoger niveau met de shure sh-broadcast1. Deze robuuste bure Nieuw Verzenden Outletboulevard.nl Sliedrecht 2 dec 26 Topadvertentie Bewaren in Mijn Favorieten Shure SH-BROADCAST1 - Bureaumicrofoonhouder/standaard € 99,00 Details Verzenden Nieuw Vrijdag deals ! Nu in de aanbieding van € 119,99 voor € 99,00! Gratis verzending til je",
+    "description": "Bewaren in Mijn Favorieten Shure SH-BROADCAST1 - Bureaumicrofoonhouder/standaard Weekend deals ! Nu in de aanbieding van € 119,99 voor € 99,00! Gratis verzending til je podcast, stream of studio-opnames naar een hoger niveau met de shure sh-broadcast1. Deze robuuste bure Nieuw Verzenden € 99,00 2 dec 26 Topadvertentie Outletboulevard.nl Sliedrecht Bewaren in Mijn Favorieten Shure SH-BROADCAST1 - Bureaumicrofoonhouder/standaard € 99,00 Weekend deals ! Nu in de aanbieding van € 119,99 voor € 99,00! Gratis verzending til je podcast, stream of studio-opnames naar een hoger niveau met de shure sh-broadcast1. Deze robuuste bure Nieuw Verzenden Outletboulevard.nl Sliedrecht 2 dec 26 Topadvertentie Bewaren in Mijn Favorieten Shure SH-BROADCAST1 - Bureaumicrofoonhouder/standaard € 99,00 Details Verzenden Nieuw Weekend deals ! Nu in de aanbieding van € 119,99 voor € 99,00! Gratis verzending til je",
     "url": "https://www.marktplaats.nl/v/muziek-en-instrumenten/microfoons/a1533990174-shure-sh-broadcast1-bureaumicrofoonhouder-standaard",
     "asking_price": 99.0,
     "previous_asking_price": null,
@@ -20039,12 +20259,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 164.99,
       "expected_resale": 274.71,
-      "market_low": 221.15,
+      "market_low": 221.23,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -20073,7 +20293,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.15,
+      "quick_sale_value": 221.23,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -20081,9 +20301,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -20101,7 +20321,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -20129,13 +20349,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 425.0,
       "expected_resale": 237.93,
       "market_low": 197.36,
-      "market_high": 268.84,
+      "market_high": 267.36,
       "fees": 0.0,
       "risk_reserve": 5.14,
       "travel_cost": 0.0,
@@ -20168,7 +20388,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -20476,12 +20696,12 @@
   {
     "id": "marktplaats-html:a1521591494",
     "found_at": "2026-11-11T10:49:59.236019+00:00",
-    "last_seen_at": "2026-12-05T13:30:36.439328+00:00",
+    "last_seen_at": "2026-12-05T21:26:47.794702+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
     "title": "Reparatie/onderhoud instrumenten",
-    "description": "Bewaren in Mijn Favorieten Reparatie/onderhoud instrumenten, elektronica en audio Reparatie een defecte piano, een krakende potmeter of een drankje gemorst over de mengtafel? Sound city music in grootegast richt zich op reparatie van bijvoorbeeld audio zoals een speaker, subwoofer, Zie omschrijving Vandaag Topadvertentie Sound City Music Grootegast Grootegast Bewaren in Mijn Favorieten Reparatie/onderhoud instrumenten, elektronica en audio Zie omschrijving Reparatie een defecte piano, een krakende potmeter of een drankje gemorst over de mengtafel? Sound city music in grootegast richt zich op reparatie van bijvoorbeeld audio zoals een speaker, subwoofer, Sound City Music Grootegast Grootegast Vandaag Topadvertentie Bewaren in Mijn Favorieten Reparatie/onderhoud instrumenten, elektronica en audio Zie omschrijving Details Komt aan huis Elektrische instrumenten Reparatie een defecte piano, e",
+    "description": "Bewaren in Mijn Favorieten Reparatie/onderhoud instrumenten, elektronica en audio Reparatie een defecte piano, een krakende potmeter of een drankje gemorst over de mengtafel? Sound city music in grootegast richt zich op reparatie van bijvoorbeeld audio zoals een speaker, subwoofer, Zie omschrijving Vandaag Topadvertentie Sound City Music Grootegast Grootegast Bewaren in Mijn Favorieten Reparatie/onderhoud instrumenten, elektronica en audio Zie omschrijving Reparatie een defecte piano, een krakende potmeter of een drankje gemorst over de mengtafel? Sound city music in grootegast richt zich op reparatie van bijvoorbeeld audio zoals een speaker, subwoofer, Sound City Music Grootegast Grootegast Vandaag Topadvertentie Bewaren in Mijn Favorieten Reparatie/onderhoud instrumenten, elektronica en audio Zie omschrijving Details Garantie Slaginstrumenten Reparatie een defecte piano, een krakende p",
     "url": "https://www.marktplaats.nl/v/diensten-en-vakmensen/reparatie-en-onderhoud-muziekinstrumenten/a1521591494-reparatie-onderhoud-instrumenten-elektronica-en-audio",
     "asking_price": null,
     "previous_asking_price": null,
@@ -22171,12 +22391,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 349.0,
       "expected_resale": 288.17,
-      "market_low": 231.99,
+      "market_low": 232.07,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -22205,7 +22425,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 231.99,
+      "quick_sale_value": 232.07,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -22213,9 +22433,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -22233,7 +22453,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -22261,13 +22481,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 350.0,
       "expected_resale": 206.79,
       "market_low": 171.54,
-      "market_high": 233.66,
+      "market_high": 232.38,
       "fees": 0.0,
       "risk_reserve": 4.47,
       "travel_cost": 0.0,
@@ -22300,7 +22520,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -22582,12 +22802,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 349.0,
       "expected_resale": 288.17,
-      "market_low": 231.99,
+      "market_low": 232.07,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -22616,7 +22836,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 231.99,
+      "quick_sale_value": 232.07,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -22624,9 +22844,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -22644,7 +22864,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -23864,7 +24084,7 @@
   {
     "id": "marktplaats-html:a1533737082",
     "found_at": "2026-11-07T15:47:47.296662+00:00",
-    "last_seen_at": "2026-12-05T13:30:03.909427+00:00",
+    "last_seen_at": "2026-12-05T21:26:12.848589+00:00",
     "source": "marktplaats-html",
     "query": "fluke",
     "category_hint": "Meetapparatuur",
@@ -24560,13 +24780,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 320.0,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 4.9,
       "travel_cost": 0.0,
@@ -24599,7 +24819,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -24838,7 +25058,7 @@
   {
     "id": "marktplaats-html:a1533657145",
     "found_at": "2026-11-06T18:16:39.139890+00:00",
-    "last_seen_at": "2026-12-05T13:30:03.909164+00:00",
+    "last_seen_at": "2026-12-05T21:26:12.848315+00:00",
     "source": "marktplaats-html",
     "query": "fluke",
     "category_hint": "Meetapparatuur",
@@ -24847,7 +25067,7 @@
     "url": "https://www.marktplaats.nl/v/huis-en-inrichting/overige-huis-en-inrichting/a1533657145-fluke-1ac-e1-ii-5pk-voltalert-contactloze-spanningszoeker",
     "asking_price": 50.5,
     "previous_asking_price": 51.0,
-    "price_drop_percent": 1.0,
+    "price_drop_percent": 0.0,
     "promoted": true,
     "matched_product": "Fluke 1AC E1 II",
     "recognition_confidence": 88,
@@ -25129,7 +25349,7 @@
   {
     "id": "marktplaats-html:m2462458875",
     "found_at": "2026-11-06T11:28:51.208506+00:00",
-    "last_seen_at": "2026-12-05T13:30:21.507443+00:00",
+    "last_seen_at": "2026-12-05T21:26:31.481519+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -26560,13 +26780,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 349.0,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 4.9,
       "travel_cost": 0.0,
@@ -26599,7 +26819,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -26931,12 +27151,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 349.0,
       "expected_resale": 288.17,
-      "market_low": 231.99,
+      "market_low": 232.07,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -26965,7 +27185,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 231.99,
+      "quick_sale_value": 232.07,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -26973,9 +27193,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -26993,7 +27213,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -27271,7 +27491,7 @@
   {
     "id": "marktplaats-html:a1532449644",
     "found_at": "2026-11-03T09:54:30.252745+00:00",
-    "last_seen_at": "2026-12-05T13:30:27.425383+00:00",
+    "last_seen_at": "2026-12-05T21:26:37.888157+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -30174,7 +30394,7 @@
   {
     "id": "marktplaats-html:a1529086038",
     "found_at": "2026-10-31T11:13:11.345047+00:00",
-    "last_seen_at": "2026-12-02T08:55:33.090856+00:00",
+    "last_seen_at": "2026-12-05T21:26:09.996158+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -30582,12 +30802,12 @@
   {
     "id": "marktplaats-html:a1488283738",
     "found_at": "2026-10-31T05:37:31.537281+00:00",
-    "last_seen_at": "2026-12-05T13:29:55.005548+00:00",
+    "last_seen_at": "2026-12-05T21:26:03.600787+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
     "title": "Xbox Series Controller",
-    "description": "Bewaren in Mijn Favorieten Xbox Series Controller, origineel met garantie, snel in huis Refurbished originele, draadloze, nieuwe & gebruikte controllers voor de xbox series. Bestel een controller voor de xbox series s of series x. Naast xbox series controllers verkopen wij ook xbox s Zo goed als nieuw Ophalen of Verzenden € 37,00 Vandaag Topadvertentie GooXboxSeries.NL Nijmegen Bewaren in Mijn Favorieten Xbox Series Controller, origineel met garantie, snel in huis € 37,00 Refurbished originele, draadloze, nieuwe & gebruikte controllers voor de xbox series. Bestel een controller voor de xbox series s of series x. Naast xbox series controllers verkopen wij ook xbox s Zo goed als nieuw Ophalen of Verzenden GooXboxSeries.NL Nijmegen Vandaag Topadvertentie Bewaren in Mijn Favorieten Xbox Series Controller, origineel met garantie, snel in huis € 37,00 Details Xbox One Ophalen of Verzenden Zo g",
+    "description": "Bewaren in Mijn Favorieten Xbox Series Controller, origineel met garantie, snel in huis Refurbished originele, draadloze, nieuwe & gebruikte controllers voor de xbox series. Bestel een controller voor de xbox series s of series x. Naast xbox series controllers verkopen wij ook xbox s Zo goed als nieuw Ophalen of Verzenden € 37,00 Vandaag Topadvertentie GooXboxSeries.NL Nijmegen Bewaren in Mijn Favorieten Xbox Series Controller, origineel met garantie, snel in huis € 37,00 Refurbished originele, draadloze, nieuwe & gebruikte controllers voor de xbox series. Bestel een controller voor de xbox series s of series x. Naast xbox series controllers verkopen wij ook xbox s Zo goed als nieuw Ophalen of Verzenden GooXboxSeries.NL Nijmegen Vandaag Topadvertentie Bewaren in Mijn Favorieten Xbox Series Controller, origineel met garantie, snel in huis € 37,00 Details Ophalen of Verzenden Zo goed als n",
     "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-xbox-accessoires/a1488283738-xbox-series-controller-origineel-met-garantie-snel-in-huis",
     "asking_price": 37.0,
     "previous_asking_price": null,
@@ -31166,7 +31386,7 @@
   {
     "id": "marktplaats-html:a1532618097",
     "found_at": "2026-10-30T19:21:51.177203+00:00",
-    "last_seen_at": "2026-12-05T13:30:30.614199+00:00",
+    "last_seen_at": "2026-12-05T21:26:41.523283+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
@@ -31953,7 +32173,7 @@
   {
     "id": "marktplaats-html:m2454562503",
     "found_at": "2026-10-30T19:21:34.435382+00:00",
-    "last_seen_at": "2026-12-05T13:30:12.719045+00:00",
+    "last_seen_at": "2026-12-05T21:26:22.155109+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -31996,12 +32216,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 349.0,
       "expected_resale": 288.17,
-      "market_low": 231.99,
+      "market_low": 232.07,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -32030,7 +32250,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 231.99,
+      "quick_sale_value": 232.07,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -32038,9 +32258,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -32058,7 +32278,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -32086,12 +32306,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 349.0,
       "expected_resale": 288.17,
-      "market_low": 231.99,
+      "market_low": 232.07,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -32120,7 +32340,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 231.99,
+      "quick_sale_value": 232.07,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -32128,9 +32348,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -32148,7 +32368,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -32176,12 +32396,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 349.0,
       "expected_resale": 288.17,
-      "market_low": 231.99,
+      "market_low": 232.07,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -32210,7 +32430,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 231.99,
+      "quick_sale_value": 232.07,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -32218,9 +32438,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -32238,7 +32458,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -33277,7 +33497,7 @@
   {
     "id": "marktplaats-html:a1532645511",
     "found_at": "2026-10-30T19:21:09.402994+00:00",
-    "last_seen_at": "2026-12-05T13:29:45.630690+00:00",
+    "last_seen_at": "2026-12-05T21:25:54.642019+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -33329,7 +33549,7 @@
   {
     "id": "marktplaats-html:a1532398507",
     "found_at": "2026-10-30T19:21:09.401755+00:00",
-    "last_seen_at": "2026-12-05T13:29:45.631371+00:00",
+    "last_seen_at": "2026-12-05T21:25:54.642678+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -33674,13 +33894,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 250.0,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 4.9,
       "travel_cost": 0.0,
@@ -33713,7 +33933,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -33992,7 +34212,7 @@
   {
     "id": "marktplaats-html:a1517414465",
     "found_at": "2026-09-30T07:35:56.981938+00:00",
-    "last_seen_at": "2026-12-05T13:29:58.050388+00:00",
+    "last_seen_at": "2026-12-05T21:26:06.546474+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -34787,12 +35007,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 285.0,
       "expected_resale": 274.71,
-      "market_low": 221.15,
+      "market_low": 221.23,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -34821,7 +35041,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.15,
+      "quick_sale_value": 221.23,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -34829,9 +35049,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -34849,7 +35069,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -35007,13 +35227,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 220.0,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 29.9,
       "travel_cost": 0.0,
@@ -35048,7 +35268,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -35102,13 +35322,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 200.0,
       "expected_resale": 206.79,
       "market_low": 171.54,
-      "market_high": 233.66,
+      "market_high": 232.38,
       "fees": 0.0,
       "risk_reserve": 29.47,
       "travel_cost": 0.0,
@@ -35143,7 +35363,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -36753,12 +36973,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 279.0,
       "expected_resale": 288.17,
-      "market_low": 231.99,
+      "market_low": 232.07,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -36787,7 +37007,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 231.99,
+      "quick_sale_value": 232.07,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -36795,9 +37015,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -36815,7 +37035,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -37220,7 +37440,7 @@
   {
     "id": "marktplaats-html:a1531590980",
     "found_at": "2026-09-27T13:00:50.857490+00:00",
-    "last_seen_at": "2026-12-05T13:30:30.614778+00:00",
+    "last_seen_at": "2026-12-05T21:26:41.523858+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
@@ -37940,12 +38160,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 280.0,
       "expected_resale": 288.17,
-      "market_low": 231.99,
+      "market_low": 232.07,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -37974,7 +38194,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 231.99,
+      "quick_sale_value": 232.07,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -37982,9 +38202,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -38002,7 +38222,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -40035,13 +40255,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 200.0,
       "expected_resale": 206.79,
       "market_low": 171.54,
-      "market_high": 233.66,
+      "market_high": 232.38,
       "fees": 0.0,
       "risk_reserve": 4.47,
       "travel_cost": 0.0,
@@ -40074,7 +40294,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -41622,13 +41842,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 250.0,
       "expected_resale": 206.79,
       "market_low": 171.54,
-      "market_high": 233.66,
+      "market_high": 232.38,
       "fees": 0.0,
       "risk_reserve": 4.47,
       "travel_cost": 0.0,
@@ -41661,7 +41881,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -41808,13 +42028,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 300.0,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 4.9,
       "travel_cost": 0.0,
@@ -41847,7 +42067,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -43137,13 +43357,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 325.0,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 4.9,
       "travel_cost": 0.0,
@@ -43176,7 +43396,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -43404,13 +43624,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 200.0,
       "expected_resale": 206.79,
       "market_low": 171.54,
-      "market_high": 233.66,
+      "market_high": 232.38,
       "fees": 0.0,
       "risk_reserve": 4.47,
       "travel_cost": 0.0,
@@ -43443,7 +43663,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -43523,13 +43743,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 299.0,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 4.9,
       "travel_cost": 0.0,
@@ -43562,7 +43782,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -45423,13 +45643,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 380.0,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 4.9,
       "travel_cost": 0.0,
@@ -45462,7 +45682,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -46046,12 +46266,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 175.0,
       "expected_resale": 274.71,
-      "market_low": 221.15,
+      "market_low": 221.23,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -46080,7 +46300,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.15,
+      "quick_sale_value": 221.23,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -46088,9 +46308,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -46108,7 +46328,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -46653,12 +46873,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 375.0,
       "expected_resale": 274.71,
-      "market_low": 221.15,
+      "market_low": 221.23,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -46687,7 +46907,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.15,
+      "quick_sale_value": 221.23,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -46695,9 +46915,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -46715,7 +46935,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -47796,12 +48016,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 250.0,
       "expected_resale": 274.71,
-      "market_low": 221.15,
+      "market_low": 221.23,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -47830,7 +48050,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.15,
+      "quick_sale_value": 221.23,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -47838,9 +48058,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -47858,7 +48078,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -48844,13 +49064,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 250.0,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 4.9,
       "travel_cost": 0.0,
@@ -48883,7 +49103,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -48937,12 +49157,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 300.0,
       "expected_resale": 288.17,
-      "market_low": 231.99,
+      "market_low": 232.07,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -48971,7 +49191,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 231.99,
+      "quick_sale_value": 232.07,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -48979,9 +49199,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -48999,7 +49219,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -50052,12 +50272,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 249.99,
       "expected_resale": 274.71,
-      "market_low": 221.15,
+      "market_low": 221.23,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -50086,7 +50306,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.15,
+      "quick_sale_value": 221.23,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -50094,9 +50314,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -50114,7 +50334,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -50622,12 +50842,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 200.0,
       "expected_resale": 288.17,
-      "market_low": 231.99,
+      "market_low": 232.07,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -50656,7 +50876,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 231.99,
+      "quick_sale_value": 232.07,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -50664,9 +50884,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -50684,7 +50904,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -50712,12 +50932,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 290.0,
       "expected_resale": 274.71,
-      "market_low": 221.15,
+      "market_low": 221.23,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -50746,7 +50966,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.15,
+      "quick_sale_value": 221.23,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -50754,9 +50974,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -50774,7 +50994,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -51685,12 +51905,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 300.0,
       "expected_resale": 274.71,
-      "market_low": 221.15,
+      "market_low": 221.23,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -51719,7 +51939,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.15,
+      "quick_sale_value": 221.23,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -51727,9 +51947,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -51747,7 +51967,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -53221,12 +53441,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 299.0,
       "expected_resale": 288.17,
-      "market_low": 231.99,
+      "market_low": 232.07,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -53255,7 +53475,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 231.99,
+      "quick_sale_value": 232.07,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -53263,9 +53483,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -53283,7 +53503,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -53697,13 +53917,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 130.0,
       "expected_resale": 206.79,
       "market_low": 171.54,
-      "market_high": 233.66,
+      "market_high": 232.38,
       "fees": 0.0,
       "risk_reserve": 4.47,
       "travel_cost": 0.0,
@@ -53736,7 +53956,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -53923,12 +54143,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 164.99,
       "expected_resale": 288.17,
-      "market_low": 231.99,
+      "market_low": 232.07,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -53957,7 +54177,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 231.99,
+      "quick_sale_value": 232.07,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -53965,9 +54185,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -53985,7 +54205,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -54282,13 +54502,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 230.0,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 4.9,
       "travel_cost": 0.0,
@@ -54321,7 +54541,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -54974,12 +55194,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 299.0,
       "expected_resale": 288.17,
-      "market_low": 231.99,
+      "market_low": 232.07,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -55008,7 +55228,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 231.99,
+      "quick_sale_value": 232.07,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -55016,9 +55236,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -55036,7 +55256,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -55431,13 +55651,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 200.0,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 4.9,
       "travel_cost": 0.0,
@@ -55470,7 +55690,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -55986,13 +56206,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 320.0,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 4.9,
       "travel_cost": 0.0,
@@ -56025,7 +56245,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -56291,12 +56511,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 199.99,
       "expected_resale": 250.47,
-      "market_low": 201.63,
+      "market_low": 201.71,
       "market_high": 290.22,
       "fees": 0.0,
       "risk_reserve": 4.81,
@@ -56325,7 +56545,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 201.63,
+      "quick_sale_value": 201.71,
       "realistic_market_value": 250.47,
       "optimistic_value": 290.22,
       "source_agreement_percent": null,
@@ -56333,9 +56553,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -56357,7 +56577,7 @@
     },
     "is_repair_deal": false,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     }
   },
@@ -56578,13 +56798,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 250.0,
       "expected_resale": 206.79,
       "market_low": 171.54,
-      "market_high": 233.66,
+      "market_high": 232.38,
       "fees": 0.0,
       "risk_reserve": 4.47,
       "travel_cost": 0.0,
@@ -56617,7 +56837,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -56723,13 +56943,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 349.98,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 4.9,
       "travel_cost": 0.0,
@@ -56762,7 +56982,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -56790,13 +57010,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 389.98,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 4.9,
       "travel_cost": 0.0,
@@ -56829,7 +57049,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -56949,12 +57169,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 300.0,
       "expected_resale": 274.71,
-      "market_low": 221.15,
+      "market_low": 221.23,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -56983,7 +57203,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.15,
+      "quick_sale_value": 221.23,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -56991,9 +57211,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -57011,7 +57231,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -58856,12 +59076,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 425.0,
       "expected_resale": 250.47,
-      "market_low": 201.63,
+      "market_low": 201.71,
       "market_high": 290.22,
       "fees": 0.0,
       "risk_reserve": 4.81,
@@ -58890,7 +59110,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 201.63,
+      "quick_sale_value": 201.71,
       "realistic_market_value": 250.47,
       "optimistic_value": 290.22,
       "source_agreement_percent": null,
@@ -58898,9 +59118,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -58918,7 +59138,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -61087,13 +61307,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 275.0,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 4.9,
       "travel_cost": 0.0,
@@ -61126,7 +61346,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -61434,12 +61654,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 299.0,
       "expected_resale": 288.17,
-      "market_low": 231.99,
+      "market_low": 232.07,
       "market_high": 333.9,
       "fees": 0.0,
       "risk_reserve": 5.53,
@@ -61468,7 +61688,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 231.99,
+      "quick_sale_value": 232.07,
       "realistic_market_value": 288.17,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
@@ -61476,9 +61696,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -61496,7 +61716,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -61931,7 +62151,7 @@
   {
     "id": "marktplaats-html:a1522094801",
     "found_at": "2026-09-13T00:19:54.366483+00:00",
-    "last_seen_at": "2026-12-05T13:30:27.424711+00:00",
+    "last_seen_at": "2026-12-05T21:26:37.887489+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -62078,13 +62298,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 275.0,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 4.9,
       "travel_cost": 0.0,
@@ -62117,7 +62337,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -62567,12 +62787,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 390.0,
       "expected_resale": 274.71,
-      "market_low": 221.15,
+      "market_low": 221.23,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -62601,7 +62821,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.15,
+      "quick_sale_value": 221.23,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -62609,9 +62829,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -62629,7 +62849,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -62748,7 +62968,7 @@
   {
     "id": "marktplaats-html:a1517317502",
     "found_at": "2026-09-12T15:43:41.535779+00:00",
-    "last_seen_at": "2026-12-05T13:30:39.275318+00:00",
+    "last_seen_at": "2026-12-05T21:26:50.570960+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -62791,13 +63011,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 480.99,
       "expected_resale": 237.93,
       "market_low": 197.36,
-      "market_high": 268.84,
+      "market_high": 267.36,
       "fees": 0.0,
       "risk_reserve": 5.14,
       "travel_cost": 0.0,
@@ -62830,7 +63050,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -64401,12 +64621,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 450.0,
       "expected_resale": 274.71,
-      "market_low": 221.15,
+      "market_low": 221.23,
       "market_high": 318.3,
       "fees": 0.0,
       "risk_reserve": 5.27,
@@ -64435,7 +64655,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.15,
+      "quick_sale_value": 221.23,
       "realistic_market_value": 274.71,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
@@ -64443,9 +64663,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -64463,7 +64683,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -64817,13 +65037,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 220.0,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 4.9,
       "travel_cost": 0.0,
@@ -64856,7 +65076,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -65984,13 +66204,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 250.0,
       "expected_resale": 206.79,
       "market_low": 171.54,
-      "market_high": 233.66,
+      "market_high": 232.38,
       "fees": 0.0,
       "risk_reserve": 4.47,
       "travel_cost": 0.0,
@@ -66023,7 +66243,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -66430,13 +66650,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 250.0,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 4.9,
       "travel_cost": 0.0,
@@ -66469,7 +66689,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -69882,12 +70102,12 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (31 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 31,
+      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 32,
       "asking_price": 150.0,
       "expected_resale": 250.47,
-      "market_low": 201.63,
+      "market_low": 201.71,
       "market_high": 290.22,
       "fees": 0.0,
       "risk_reserve": 4.81,
@@ -69916,7 +70136,7 @@
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 201.63,
+      "quick_sale_value": 201.71,
       "realistic_market_value": 250.47,
       "optimistic_value": 290.22,
       "source_agreement_percent": null,
@@ -69924,9 +70144,9 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.11,
+          "low": 177.29,
           "high": 310.61,
-          "samples": 31,
+          "samples": 32,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -69944,7 +70164,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 31,
+      "sample_count": 32,
       "median_asking": 299.0
     },
     "repair": {
@@ -70584,13 +70804,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 359.98,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 4.9,
       "travel_cost": 0.0,
@@ -70623,7 +70843,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -71365,13 +71585,13 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series S 512GB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (26 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 26,
+      "source": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (24 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 24,
       "asking_price": 250.0,
       "expected_resale": 226.81,
       "market_low": 188.14,
-      "market_high": 256.27,
+      "market_high": 254.87,
       "fees": 0.0,
       "risk_reserve": 4.9,
       "travel_cost": 0.0,
@@ -71404,7 +71624,7 @@
     "is_deal": false,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 26,
+      "sample_count": 24,
       "median_asking": 250.0
     },
     "repair": {
@@ -71958,219 +72178,6 @@
     "exclusion_reason": null,
     "repair": {
       "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
-    "id": "marktplaats-html:m2440321319",
-    "found_at": "2026-09-08T09:17:06.471476+00:00",
-    "last_seen_at": "2026-09-08T12:54:38.381716+00:00",
-    "source": "marktplaats-html",
-    "query": "xbox series x",
-    "category_hint": "Spelcomputers",
-    "title": "Xbox Series X 1TB + Xbox Elite Series 2 Core",
-    "description": "Bewaren in Mijn Favorieten Xbox Series X 1TB + Xbox Elite Series 2 Core Verkoop mijn xbox series x in perfecte staat 2 jaar geleden gekocht komt uit een rookvrij huis inclusief originele doos hdmi kabel stroomkabel en elite series 2 core aankoopbewijs is aanwezig alles we Zo goed als nieuw Ophalen of Verzenden € 400,00 Vandaag O.V.Y. Delfzijl Bewaren in Mijn Favorieten Xbox Series X 1TB + Xbox Elite Series 2 Core € 400,00 Verkoop mijn xbox series x in perfecte staat 2 jaar geleden gekocht komt uit een rookvrij huis inclusief originele doos hdmi kabel stroomkabel en elite series 2 core aankoopbewijs is aanwezig alles we Zo goed als nieuw Ophalen of Verzenden O.V.Y. Delfzijl Vandaag Bewaren in Mijn Favorieten Xbox Series X 1TB + Xbox Elite Series 2 Core € 400,00 Details Ophalen of Verzenden Zo goed als nieuw Xbox Series X Verkoop mijn xbox series x in perfecte staat 2 jaar geleden gekocht ",
-    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-xbox-series-x-en-s/m2440321319-xbox-series-x-1tb-xbox-elite-series-2-core",
-    "asking_price": 400.0,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
-    "promoted": false,
-    "matched_product": "Microsoft Xbox Series X 1TB",
-    "recognition_confidence": 93,
-    "condition": "zo goed als nieuw",
-    "analysis": {
-      "matched_product": "Microsoft Xbox Series X 1TB",
-      "category": "Spelcomputers",
-      "source": "Marktplaats profiel (50 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (50 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 50,
-      "asking_price": 400.0,
-      "expected_resale": 500.04,
-      "market_low": 362.61,
-      "market_high": 530.05,
-      "fees": 0.0,
-      "risk_reserve": 10.8,
-      "travel_cost": 0.0,
-      "expected_profit": 89.24,
-      "roi_percent": 22.3,
-      "discount_percent": 20.0,
-      "opening_bid": 323.22,
-      "target_buy_price": 367.3,
-      "max_buy_price": 399.24,
-      "deal_score": 66,
-      "risk_score": 18,
-      "liquidity_score": 87,
-      "confidence_percent": 85,
-      "recognition_confidence_percent": 93,
-      "market_confidence_percent": 77,
-      "verdict": "MOGELIJK",
-      "recommendation": "VERDER CONTROLEREN",
-      "risk_reasons": [],
-      "score_breakdown": {
-        "discount": 12.4,
-        "profit": 8.6,
-        "roi": 5.0,
-        "liquidity": 10.4,
-        "confidence": 15.2,
-        "risk_penalty": 3.6
-      },
-      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen."
-    },
-    "result_status": "scored",
-    "is_deal": false,
-    "exclusion_reason": null,
-    "market_profile": {
-      "sample_count": 50,
-      "median_asking": 568.5
-    },
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
-    "id": "marktplaats-html:m2440305906",
-    "found_at": "2026-09-08T09:00:42.980569+00:00",
-    "last_seen_at": "2026-09-08T15:36:09.789400+00:00",
-    "source": "marktplaats-html",
-    "query": "xbox series x",
-    "category_hint": "Spelcomputers",
-    "title": "Xbox Series X - incl. 2 controllers - ruilen ook mogelijk",
-    "description": "Bewaren in Mijn Favorieten Xbox Series X - incl. 2 controllers - ruilen ook mogelijk Xbox series x - weinig gebruikt, in goede staat. Inclusief originele xbox controller en razer wolverine v3 controller. Let op: originele xbox controller heeft wel stick drift. Ruilen ook mogelijk voor Zo goed als nieuw Ophalen Bieden Vandaag Joren Zeist Bewaren in Mijn Favorieten Xbox Series X - incl. 2 controllers - ruilen ook mogelijk Bieden Xbox series x - weinig gebruikt, in goede staat. Inclusief originele xbox controller en razer wolverine v3 controller. Let op: originele xbox controller heeft wel stick drift. Ruilen ook mogelijk voor Zo goed als nieuw Ophalen Joren Zeist Vandaag Bewaren in Mijn Favorieten Xbox Series X - incl. 2 controllers - ruilen ook mogelijk Bieden Details Ophalen Zo goed als nieuw Xbox series x - weinig gebruikt, in goede staat. Inclusief originele xbox controller en razer wo",
-    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-xbox-series-x-en-s/m2440305906-xbox-series-x-incl-2-controllers-ruilen-ook-mogelijk",
-    "asking_price": null,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
-    "promoted": false,
-    "matched_product": "Microsoft Xbox Series X 1TB",
-    "recognition_confidence": 93,
-    "condition": "zo goed als nieuw",
-    "analysis": null,
-    "result_status": "excluded",
-    "is_deal": false,
-    "exclusion_reason": "Controller/accessoire in plaats van console",
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
-    "id": "marktplaats-html:a1499174390",
-    "found_at": "2026-09-08T08:35:31.167570+00:00",
-    "last_seen_at": "2026-09-10T04:54:41.007982+00:00",
-    "source": "marktplaats-html",
-    "query": "bang olufsen defect",
-    "category_hint": "Audio",
-    "title": "HP Pro c640 i7 10de gen 16GB ram 128GB 14 FHD",
-    "description": "Bewaren in Mijn Favorieten Met garantie HP Pro c640 i7 10de gen 16GB ram 128GB 14 FHD Ontdek de perfecte laptop voor jouw behoeften! Prachtige beeldkwaliteit geniet van een vibrant 14-inch scherm (kies uit gewoon of touchscreen) met een scherpere resolutie van 1920 x 1080. Perfect voor Zo goed als nieuw Verzenden € 149,00 6 sep 26 Topadvertentie IT-Resale Papendrecht Bewaren in Mijn Favorieten Met garantie HP Pro c640 i7 10de gen 16GB ram 128GB 14 FHD € 149,00 Ontdek de perfecte laptop voor jouw behoeften! Prachtige beeldkwaliteit geniet van een vibrant 14-inch scherm (kies uit gewoon of touchscreen) met een scherpere resolutie van 1920 x 1080. Perfect voor Zo goed als nieuw Verzenden IT-Resale Papendrecht 6 sep 26 Topadvertentie Bewaren in Mijn Favorieten Met garantie HP Pro c640 i7 10de gen 16GB ram 128GB 14 FHD € 149,00 Details Qwerty Verzenden Touchscreen Zo goed als nieuw Ontdek de ",
-    "url": "https://www.marktplaats.nl/v/computers-en-software/chromebooks/a1499174390-hp-pro-c640-i7-10de-gen-16gb-ram-128gb-14-fhd",
-    "asking_price": 149.0,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
-    "promoted": true,
-    "matched_product": null,
-    "recognition_confidence": 0,
-    "condition": "zo goed als nieuw",
-    "analysis": null,
-    "result_status": "unrecognized",
-    "is_deal": false,
-    "exclusion_reason": null,
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
-    "id": "marktplaats-html:m2440267008",
-    "found_at": "2026-09-08T07:03:43.753696+00:00",
-    "last_seen_at": "2026-09-08T09:17:13.099159+00:00",
-    "source": "marktplaats-html",
-    "query": "makita",
-    "category_hint": "Gereedschap",
-    "title": "Makita Schroefmachine -  amper gebruikt",
-    "description": "Bewaren in Mijn Favorieten Makita Schroefmachine -  amper gebruikt Te koop aangeboden: een uitstekende makita schroefmachine, zo goed als nieuw. Deze machine is nauwelijks gebruikt en verkeert in perfecte staat. Ideaal voor diverse klussen in en om het huis. Bieden n Zo goed als nieuw Ophalen of Verzenden € 0,00 Vandaag Janine Delfzijl Bewaren in Mijn Favorieten Makita Schroefmachine -  amper gebruikt € 0,00 Te koop aangeboden: een uitstekende makita schroefmachine, zo goed als nieuw. Deze machine is nauwelijks gebruikt en verkeert in perfecte staat. Ideaal voor diverse klussen in en om het huis. Bieden n Zo goed als nieuw Ophalen of Verzenden Janine Delfzijl Vandaag Bewaren in Mijn Favorieten Makita Schroefmachine -  amper gebruikt € 0,00 Details Ophalen of Verzenden Zo goed als nieuw Boor- en Schroefmachine Te koop aangeboden: een uitstekende makita schroefmachine, zo goed als nieuw. D",
-    "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/gereedschap-boormachines/m2440267008-makita-schroefmachine-amper-gebruikt",
-    "asking_price": 0.0,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
-    "promoted": false,
-    "matched_product": "Makita SCHROEFMACHINE AMPER GEBRUIKT",
-    "recognition_confidence": 78,
-    "condition": "zo goed als nieuw",
-    "analysis": null,
-    "result_status": "unpriced",
-    "is_deal": false,
-    "exclusion_reason": null,
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
-    "id": "marktplaats-html:m2440273556",
-    "found_at": "2026-09-08T06:53:35.135768+00:00",
-    "last_seen_at": "2026-09-08T21:13:11.156274+00:00",
-    "source": "marktplaats-html",
-    "query": "xbox series x",
-    "category_hint": "Spelcomputers",
-    "title": "Xbox Series X 1 TB - Ruilen ook mogelijk",
-    "description": "Bewaren in Mijn Favorieten Xbox Series X 1 TB - Ruilen ook mogelijk Xbox series x 1tb met 2 controllers wat is je minimum prijs word niet op gereageerd ruilen ook mogelijk, wat ik zoek: - steam deck oled 1tb - ayn thor max - pokemon kaarten - giftcards waaronder: appl Zo goed als nieuw Ophalen of Verzenden Bieden Vandaag Roe Jogan Meerstad Bewaren in Mijn Favorieten Xbox Series X 1 TB - Ruilen ook mogelijk Bieden Xbox series x 1tb met 2 controllers wat is je minimum prijs word niet op gereageerd ruilen ook mogelijk, wat ik zoek: - steam deck oled 1tb - ayn thor max - pokemon kaarten - giftcards waaronder: appl Zo goed als nieuw Ophalen of Verzenden Roe Jogan Meerstad Vandaag Bewaren in Mijn Favorieten Xbox Series X 1 TB - Ruilen ook mogelijk Bieden Details Ophalen of Verzenden Zo goed als nieuw Xbox series x 1tb met 2 controllers wat is je minimum prijs word niet op gereageerd ruilen ook",
-    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-xbox-series-x-en-s/m2440273556-xbox-series-x-1-tb-ruilen-ook-mogelijk",
-    "asking_price": null,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
-    "promoted": false,
-    "matched_product": "Microsoft Xbox Series X 1TB",
-    "recognition_confidence": 93,
-    "condition": "zo goed als nieuw",
-    "analysis": null,
-    "result_status": "unpriced",
-    "is_deal": false,
-    "exclusion_reason": null,
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
-    "id": "marktplaats-html:m2440270562",
-    "found_at": "2026-09-08T06:39:53.900072+00:00",
-    "last_seen_at": "2026-09-13T16:59:02.729865+00:00",
-    "source": "marktplaats-html",
-    "query": "jbl speaker defect",
-    "category_hint": "Audio",
-    "title": "JBL Xtreme Bluetooth Speaker - Defect",
-    "description": "Bewaren in Mijn Favorieten JBL Xtreme Bluetooth Speaker - Defect Aangeboden: een jbl xtreme draagbare bluetooth speaker met een camouflagepatroon. De speaker is defect; de batterij werkt niet en de speaker houdt het niet lang vol wanneer deze is aangesloten op stro Niet werkend Verzenden Bieden 8 sep 26 Rafaelle Wolf Wapenveld Bewaren in Mijn Favorieten JBL Xtreme Bluetooth Speaker - Defect Bieden Aangeboden: een jbl xtreme draagbare bluetooth speaker met een camouflagepatroon. De speaker is defect; de batterij werkt niet en de speaker houdt het niet lang vol wanneer deze is aangesloten op stro Niet werkend Verzenden Rafaelle Wolf Wapenveld 8 sep 26 Bewaren in Mijn Favorieten JBL Xtreme Bluetooth Speaker - Defect Bieden Details JBL Verzenden Draagbare speaker Niet werkend Aangeboden: een jbl xtreme draagbare bluetooth speaker met een camouflagepatroon. De speaker is defect; de batterij w",
-    "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2440270562-jbl-xtreme-bluetooth-speaker-defect",
-    "asking_price": null,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
-    "promoted": false,
-    "matched_product": "JBL XTREME BLUETOOTH",
-    "recognition_confidence": 78,
-    "condition": "onderdelen/defect",
-    "analysis": null,
-    "result_status": "unpriced",
-    "is_deal": false,
-    "exclusion_reason": null,
-    "repair": {
-      "detected": true,
-      "repair_class": "makkelijk",
-      "repairability_score": 82,
-      "repair_deal_score": 36,
-      "likely_issues": [
-        "Accu/batterij versleten"
-      ],
-      "warnings": [],
-      "estimated_repair_cost_low": 20.0,
-      "estimated_repair_cost_high": 90.0,
-      "estimated_repair_cost_mid": 55.0,
-      "post_repair_value": null,
-      "estimated_repair_profit": null,
-      "estimated_repair_margin_percent": null,
-      "contingency_reserve": 20.0,
-      "is_repair_deal": false,
-      "note": "Heuristische voorselectie op advertentietekst; geen technische diagnose."
     },
     "is_repair_deal": false
   }
