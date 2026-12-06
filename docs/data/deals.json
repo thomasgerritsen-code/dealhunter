@@ -140,7 +140,7 @@
   {
     "id": "marktplaats-html:a1534730732",
     "found_at": "2026-12-01T11:06:46.456514+00:00",
-    "last_seen_at": "2026-12-06T02:36:13.686050+00:00",
+    "last_seen_at": "2026-12-06T10:51:55.700292+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -2475,6 +2475,73 @@
     "is_repair_deal": false
   },
   {
+    "id": "marktplaats-html:a1535093220",
+    "found_at": "2026-12-04T16:05:25.443019+00:00",
+    "last_seen_at": "2026-12-06T10:51:49.491581+00:00",
+    "source": "marktplaats-html",
+    "query": "nintendo switch oled",
+    "category_hint": "Spelcomputers",
+    "title": "Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet &",
+    "description": "Bewaren in Mijn Favorieten Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet & De nieuwe nintendo switch oled model pokémon scarlet & violet edition is een console in speciale editie uit 2022, geleverd in de originele doos. Beschrijving productnaam nintendo switch oled-model Nieuw € 120,00 Vandaag Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet & € 120,00 De nieuwe nintendo switch oled model pokémon scarlet & violet edition is een console in speciale editie uit 2022, geleverd in de originele doos. Beschrijving productnaam nintendo switch oled-model Nieuw Catawiki Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet & € 120,00 Details Nieuw De nieuwe nintendo switch oled model pokémon scarlet & violet edition is een console in speciale editie ",
+    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-overige-accessoires/a1535093220-nintendo-nintendo-switch-oled-model-pokemon-scarlet",
+    "asking_price": 120.0,
+    "previous_asking_price": 110.0,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": "Nintendo Switch OLED",
+    "recognition_confidence": 93,
+    "condition": "nieuw",
+    "analysis": {
+      "matched_product": "Nintendo Switch OLED",
+      "category": "Spelcomputers",
+      "source": "Marktplaats profiel (4 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (4 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 4,
+      "asking_price": 120.0,
+      "expected_resale": 249.26,
+      "market_low": 230.09,
+      "market_high": 271.9,
+      "fees": 0.0,
+      "risk_reserve": 4.79,
+      "travel_cost": 0.0,
+      "expected_profit": 124.47,
+      "roi_percent": 103.7,
+      "discount_percent": 51.9,
+      "opening_bid": 110.4,
+      "target_buy_price": 120.0,
+      "max_buy_price": 184.47,
+      "deal_score": 98,
+      "risk_score": 16,
+      "liquidity_score": 94,
+      "confidence_percent": 78,
+      "recognition_confidence_percent": 93,
+      "market_confidence_percent": 63,
+      "verdict": "TOPDEAL",
+      "recommendation": "ZEER INTERESSANT",
+      "risk_reasons": [],
+      "score_breakdown": {
+        "discount": 28,
+        "profit": 11.9,
+        "roi": 18,
+        "liquidity": 11.3,
+        "confidence": 14.0,
+        "risk_penalty": 3.2
+      },
+      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen."
+    },
+    "result_status": "deal",
+    "is_deal": true,
+    "exclusion_reason": null,
+    "market_profile": {
+      "sample_count": 4,
+      "median_asking": 252.48
+    },
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
     "id": "marktplaats-html:a1534141526",
     "found_at": "2026-11-14T20:30:32.960184+00:00",
     "last_seen_at": "2026-11-18T18:54:45.337439+00:00",
@@ -2627,75 +2694,6 @@
     "market_profile": {
       "sample_count": 32,
       "median_asking": 299.0
-    },
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
-    "id": "marktplaats-html:a1535093220",
-    "found_at": "2026-12-04T16:05:25.443019+00:00",
-    "last_seen_at": "2026-12-06T02:36:07.079968+00:00",
-    "source": "marktplaats-html",
-    "query": "nintendo switch oled",
-    "category_hint": "Spelcomputers",
-    "title": "Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet &",
-    "description": "Bewaren in Mijn Favorieten Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet & De nieuwe nintendo switch oled model pokémon scarlet & violet edition is een console in speciale editie uit 2022, geleverd in de originele doos. Beschrijving productnaam nintendo switch oled-model Nieuw € 110,00 Vandaag Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet & € 110,00 De nieuwe nintendo switch oled model pokémon scarlet & violet edition is een console in speciale editie uit 2022, geleverd in de originele doos. Beschrijving productnaam nintendo switch oled-model Nieuw Catawiki Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Nintendo - Nintendo Switch OLED Model - Pokemon Scarlet & € 110,00 Details Nieuw De nieuwe nintendo switch oled model pokémon scarlet & violet edition is een console in speciale editie ",
-    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-overige-accessoires/a1535093220-nintendo-nintendo-switch-oled-model-pokemon-scarlet",
-    "asking_price": 110.0,
-    "previous_asking_price": 100.0,
-    "price_drop_percent": 0.0,
-    "promoted": true,
-    "matched_product": "Nintendo Switch OLED",
-    "recognition_confidence": 93,
-    "condition": "nieuw",
-    "analysis": {
-      "matched_product": "Nintendo Switch OLED",
-      "category": "Spelcomputers",
-      "source": "Marktplaats profiel (4 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (4 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 4,
-      "asking_price": 110.0,
-      "expected_resale": 249.26,
-      "market_low": 230.09,
-      "market_high": 271.9,
-      "fees": 0.0,
-      "risk_reserve": 19.79,
-      "travel_cost": 0.0,
-      "expected_profit": 119.47,
-      "roi_percent": 108.6,
-      "discount_percent": 55.9,
-      "opening_bid": 101.2,
-      "target_buy_price": 110.0,
-      "max_buy_price": 169.47,
-      "deal_score": 96,
-      "risk_score": 24,
-      "liquidity_score": 94,
-      "confidence_percent": 78,
-      "recognition_confidence_percent": 93,
-      "market_confidence_percent": 63,
-      "verdict": "TOPDEAL",
-      "recommendation": "ZEER INTERESSANT",
-      "risk_reasons": [
-        "Vraagprijs is <45% van geschatte waarde: extra fraude-/defectcheck"
-      ],
-      "score_breakdown": {
-        "discount": 28,
-        "profit": 11.5,
-        "roi": 18,
-        "liquidity": 11.3,
-        "confidence": 14.0,
-        "risk_penalty": 4.8
-      },
-      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen."
-    },
-    "result_status": "deal",
-    "is_deal": true,
-    "exclusion_reason": null,
-    "market_profile": {
-      "sample_count": 4,
-      "median_asking": 252.48
     },
     "repair": {
       "detected": false

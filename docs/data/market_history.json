@@ -95129,10 +95129,10 @@
       "asking_high": 200.0
     },
     {
-      "at": "2026-12-06T02:37:00.228394+00:00",
-      "sample_count": 9,
-      "median_asking": 150.0,
-      "estimated_resale": 133.5,
+      "at": "2026-12-06T10:52:38.677266+00:00",
+      "sample_count": 10,
+      "median_asking": 155.0,
+      "estimated_resale": 137.95,
       "asking_low": 150.0,
       "asking_high": 200.0
     }
@@ -98037,6 +98037,16 @@
       "estimated_resale": 44.5,
       "asking_low": 50.0,
       "asking_high": 50.0
+    }
+  ],
+  "Fluke STROOMTANG 80I 8A": [
+    {
+      "at": "2026-12-06T10:52:38.677266+00:00",
+      "sample_count": 1,
+      "median_asking": 79.0,
+      "estimated_resale": 71.1,
+      "asking_low": 79.0,
+      "asking_high": 79.0
     }
   ]
 }
