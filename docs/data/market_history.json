@@ -997,10 +997,10 @@
       "asking_high": 650.0
     },
     {
-      "at": "2026-12-07T01:03:20.447830+00:00",
-      "sample_count": 49,
-      "median_asking": 570.0,
-      "estimated_resale": 524.4,
+      "at": "2026-12-07T23:19:15.776799+00:00",
+      "sample_count": 48,
+      "median_asking": 575.0,
+      "estimated_resale": 529.0,
       "asking_low": 450.0,
       "asking_high": 650.0
     }
@@ -99269,12 +99269,12 @@
       "asking_high": 300.0
     },
     {
-      "at": "2026-12-07T01:03:20.447830+00:00",
+      "at": "2026-12-07T23:19:15.776799+00:00",
       "sample_count": 1,
-      "median_asking": 300.0,
-      "estimated_resale": 267.0,
-      "asking_low": 300.0,
-      "asking_high": 300.0
+      "median_asking": 200.0,
+      "estimated_resale": 178.0,
+      "asking_low": 200.0,
+      "asking_high": 200.0
     }
   ],
   "KEF MISSION HEPTA": [
@@ -99663,6 +99663,16 @@
       "estimated_resale": 71.1,
       "asking_low": 79.0,
       "asking_high": 79.0
+    }
+  ],
+  "Tektronix TCP303 STROOMMEETPROBE": [
+    {
+      "at": "2026-12-07T23:19:15.776799+00:00",
+      "sample_count": 1,
+      "median_asking": 450.0,
+      "estimated_resale": 405.0,
+      "asking_low": 450.0,
+      "asking_high": 450.0
     }
   ]
 }
