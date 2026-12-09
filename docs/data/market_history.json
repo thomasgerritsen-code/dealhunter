@@ -102876,5 +102876,15 @@
       "asking_low": 150.0,
       "asking_high": 150.0
     }
+  ],
+  "KEF C30 BOEKENPLANK LUIDSPREKERS": [
+    {
+      "at": "2026-12-09T18:48:08.848165+00:00",
+      "sample_count": 1,
+      "median_asking": 65.0,
+      "estimated_resale": 57.85,
+      "asking_low": 65.0,
+      "asking_high": 65.0
+    }
   ]
 }
