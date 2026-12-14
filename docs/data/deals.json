@@ -2715,75 +2715,6 @@
     "is_repair_deal": false
   },
   {
-    "id": "marktplaats-html:m2440938544",
-    "found_at": "2026-09-10T08:34:40.503511+00:00",
-    "last_seen_at": "2026-09-10T12:18:10.607588+00:00",
-    "source": "marktplaats-html",
-    "query": "xbox series x",
-    "category_hint": "Spelcomputers",
-    "title": "Microsoft Flight Simulator 2024 Premium Deluxe + Flightstick",
-    "description": "Bewaren in Mijn Favorieten Microsoft Flight Simulator 2024 Premium Deluxe + Flightstick Te koop: microsoft flight simulator 2024 premium deluxe editie voor xbox series x|s en windows (digitale code). Inclusief een velocityone flightstick, speciaal ontworpen voor een realistische vliegerv Zo goed als nieuw Ophalen € 150,00 Gisteren patricia Berkel en Rodenrijs Bewaren in Mijn Favorieten Microsoft Flight Simulator 2024 Premium Deluxe + Flightstick € 150,00 Te koop: microsoft flight simulator 2024 premium deluxe editie voor xbox series x|s en windows (digitale code). Inclusief een velocityone flightstick, speciaal ontworpen voor een realistische vliegerv Zo goed als nieuw Ophalen patricia Berkel en Rodenrijs Gisteren Bewaren in Mijn Favorieten Microsoft Flight Simulator 2024 Premium Deluxe + Flightstick € 150,00 Details Ophalen Zo goed als nieuw Te koop: microsoft flight simulator 2024 prem",
-    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-xbox-series-x-en-s/m2440938544-microsoft-flight-simulator-2024-premium-deluxe-flightstick",
-    "asking_price": 150.0,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
-    "promoted": false,
-    "matched_product": "Microsoft Xbox Series X 1TB",
-    "recognition_confidence": 93,
-    "condition": "zo goed als nieuw",
-    "analysis": {
-      "matched_product": "Microsoft Xbox Series X 1TB",
-      "category": "Spelcomputers",
-      "source": "Marktplaats profiel (42 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (42 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 42,
-      "asking_price": 150.0,
-      "expected_resale": 516.79,
-      "market_low": 362.61,
-      "market_high": 547.8,
-      "fees": 0.0,
-      "risk_reserve": 26.16,
-      "travel_cost": 0.0,
-      "expected_profit": 340.63,
-      "roi_percent": 227.1,
-      "discount_percent": 71.0,
-      "opening_bid": 138.0,
-      "target_buy_price": 150.0,
-      "max_buy_price": 397.61,
-      "deal_score": 100,
-      "risk_score": 26,
-      "liquidity_score": 87,
-      "confidence_percent": 85,
-      "recognition_confidence_percent": 93,
-      "market_confidence_percent": 77,
-      "verdict": "TOPDEAL",
-      "recommendation": "ZEER INTERESSANT",
-      "risk_reasons": [
-        "Vraagprijs is <45% van geschatte waarde: extra fraude-/defectcheck"
-      ],
-      "score_breakdown": {
-        "discount": 28,
-        "profit": 24,
-        "roi": 18,
-        "liquidity": 10.4,
-        "confidence": 15.2,
-        "risk_penalty": 5.2
-      },
-      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen."
-    },
-    "result_status": "deal",
-    "is_deal": true,
-    "exclusion_reason": null,
-    "market_profile": {
-      "sample_count": 42,
-      "median_asking": 590.0
-    },
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
     "id": "marktplaats-html:a1534141526",
     "found_at": "2026-11-14T20:30:32.960184+00:00",
     "last_seen_at": "2026-11-18T18:54:45.337439+00:00",
@@ -2870,9 +2801,9 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 32,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 100.0,
       "expected_resale": 250.47,
       "market_low": 202.04,
@@ -2916,7 +2847,7 @@
           "value": 266.11,
           "low": 177.99,
           "high": 310.61,
-          "samples": 32,
+          "samples": 33,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -2934,7 +2865,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 32,
+      "sample_count": 33,
       "median_asking": 299.0
     },
     "repair": {
@@ -3029,9 +2960,9 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 32,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 164.99,
       "expected_resale": 288.17,
       "market_low": 232.46,
@@ -3073,7 +3004,7 @@
           "value": 266.11,
           "low": 177.99,
           "high": 310.61,
-          "samples": 32,
+          "samples": 33,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -3091,7 +3022,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 32,
+      "sample_count": 33,
       "median_asking": 299.0
     },
     "repair": {
@@ -3119,9 +3050,9 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 32,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 164.99,
       "expected_resale": 274.71,
       "market_low": 221.59,
@@ -3163,7 +3094,7 @@
           "value": 266.11,
           "low": 177.99,
           "high": 310.61,
-          "samples": 32,
+          "samples": 33,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -3181,7 +3112,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 32,
+      "sample_count": 33,
       "median_asking": 299.0
     },
     "repair": {
@@ -3209,9 +3140,9 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 32,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 164.99,
       "expected_resale": 274.71,
       "market_low": 221.59,
@@ -3253,7 +3184,7 @@
           "value": 266.11,
           "low": 177.99,
           "high": 310.61,
-          "samples": 32,
+          "samples": 33,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -3271,7 +3202,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 32,
+      "sample_count": 33,
       "median_asking": 299.0
     },
     "repair": {
@@ -3349,7 +3280,7 @@
   {
     "id": "marktplaats-html:a1535093220",
     "found_at": "2026-12-04T16:05:25.443019+00:00",
-    "last_seen_at": "2026-12-14T04:35:25.727214+00:00",
+    "last_seen_at": "2026-12-14T21:35:19.866023+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -3634,9 +3565,9 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (32 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 32,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 175.0,
       "expected_resale": 274.71,
       "market_low": 221.59,
@@ -3678,7 +3609,7 @@
           "value": 266.11,
           "low": 177.99,
           "high": 310.61,
-          "samples": 32,
+          "samples": 33,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -3696,7 +3627,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 32,
+      "sample_count": 33,
       "median_asking": 299.0
     },
     "repair": {

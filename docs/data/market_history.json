@@ -98443,6 +98443,14 @@
       "estimated_resale": 673.06,
       "asking_low": 756.25,
       "asking_high": 756.25
+    },
+    {
+      "at": "2026-12-14T21:36:08.279415+00:00",
+      "sample_count": 1,
+      "median_asking": 756.25,
+      "estimated_resale": 673.06,
+      "asking_low": 756.25,
+      "asking_high": 756.25
     }
   ],
   "Tannoy PASSIEF STUDIO EN": [
@@ -110969,6 +110977,26 @@
       "estimated_resale": 31.15,
       "asking_low": 35.0,
       "asking_high": 35.0
+    }
+  ],
+  "JBL 16 AUTHENTICS": [
+    {
+      "at": "2026-12-14T21:36:08.279415+00:00",
+      "sample_count": 1,
+      "median_asking": 550.0,
+      "estimated_resale": 489.5,
+      "asking_low": 550.0,
+      "asking_high": 550.0
+    }
+  ],
+  "Tannoy D700": [
+    {
+      "at": "2026-12-14T21:36:08.279415+00:00",
+      "sample_count": 1,
+      "median_asking": 149.0,
+      "estimated_resale": 132.61,
+      "asking_low": 149.0,
+      "asking_high": 149.0
     }
   ]
 }
