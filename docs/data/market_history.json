@@ -114312,5 +114312,25 @@
       "asking_low": 65.0,
       "asking_high": 65.0
     }
+  ],
+  "Tannoy D900 LEGENDARISCHE": [
+    {
+      "at": "2026-12-16T18:14:47.315335+00:00",
+      "sample_count": 1,
+      "median_asking": 2950.0,
+      "estimated_resale": 2625.5,
+      "asking_low": 2950.0,
+      "asking_high": 2950.0
+    }
+  ],
+  "Fluke SCOPEMETER 192 DEFECT": [
+    {
+      "at": "2026-12-16T18:14:47.315335+00:00",
+      "sample_count": 1,
+      "median_asking": 100.0,
+      "estimated_resale": 90.0,
+      "asking_low": 100.0,
+      "asking_high": 100.0
+    }
   ]
 }
