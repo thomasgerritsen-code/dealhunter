@@ -115966,5 +115966,15 @@
       "asking_low": 150.0,
       "asking_high": 150.0
     }
+  ],
+  "JBL T595 LIMITED 3": [
+    {
+      "at": "2026-12-17T05:43:57.176865+00:00",
+      "sample_count": 1,
+      "median_asking": 200.0,
+      "estimated_resale": 178.0,
+      "asking_low": 200.0,
+      "asking_high": 200.0
+    }
   ]
 }

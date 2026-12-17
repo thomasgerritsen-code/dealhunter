@@ -1,5 +1,74 @@
 [
   {
+    "id": "marktplaats-html:a1535461874",
+    "found_at": "2026-12-17T05:43:12.969496+00:00",
+    "last_seen_at": "2026-12-17T05:43:12.969496+00:00",
+    "source": "marktplaats-html",
+    "query": "xbox series x",
+    "category_hint": "Spelcomputers",
+    "title": "Microsoft - Xbox Series X Replica Mini Fridge - Xbox Series",
+    "description": "Bewaren in Mijn Favorieten Microsoft - Xbox Series X Replica Mini Fridge - Xbox Series Ik verkoop deze xbox series s-minikoelkast in limited edition, met een inhoud van 10 liter/12 blikjes. Hij werkt en wordt geleverd met de originele kabel, de doos en het instructieboekje. Ik verkoop h Nieuw € 50,00 Vandaag Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Microsoft - Xbox Series X Replica Mini Fridge - Xbox Series € 50,00 Ik verkoop deze xbox series s-minikoelkast in limited edition, met een inhoud van 10 liter/12 blikjes. Hij werkt en wordt geleverd met de originele kabel, de doos en het instructieboekje. Ik verkoop h Nieuw Catawiki Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Microsoft - Xbox Series X Replica Mini Fridge - Xbox Series € 50,00 Details Nieuw Ik verkoop deze xbox series s-minikoelkast in limited edition, met een inhoud van 10 liter/12",
+    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-overige-accessoires/a1535461874-microsoft-xbox-series-x-replica-mini-fridge-xbox-series",
+    "asking_price": 50.0,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": "Microsoft Xbox Series X 1TB",
+    "recognition_confidence": 93,
+    "condition": "nieuw",
+    "analysis": {
+      "matched_product": "Microsoft Xbox Series X 1TB",
+      "category": "Spelcomputers",
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
+      "asking_price": 50.0,
+      "expected_resale": 550.3,
+      "market_low": 380.39,
+      "market_high": 583.32,
+      "fees": 0.0,
+      "risk_reserve": 26.89,
+      "travel_cost": 0.0,
+      "expected_profit": 473.41,
+      "roi_percent": 946.8,
+      "discount_percent": 90.9,
+      "opening_bid": 46.0,
+      "target_buy_price": 50.0,
+      "max_buy_price": 424.36,
+      "deal_score": 100,
+      "risk_score": 26,
+      "liquidity_score": 87,
+      "confidence_percent": 85,
+      "recognition_confidence_percent": 93,
+      "market_confidence_percent": 77,
+      "verdict": "TOPDEAL",
+      "recommendation": "ZEER INTERESSANT",
+      "risk_reasons": [
+        "Vraagprijs is <45% van geschatte waarde: extra fraude-/defectcheck"
+      ],
+      "score_breakdown": {
+        "discount": 28,
+        "profit": 24,
+        "roi": 18,
+        "liquidity": 10.4,
+        "confidence": 15.2,
+        "risk_penalty": 5.2
+      },
+      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen."
+    },
+    "result_status": "deal",
+    "is_deal": true,
+    "exclusion_reason": null,
+    "market_profile": {
+      "sample_count": 39,
+      "median_asking": 600.0
+    },
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
     "id": "marktplaats-html:a1535268777",
     "found_at": "2026-12-16T18:14:02.128446+00:00",
     "last_seen_at": "2026-12-17T00:06:16.179671+00:00",
@@ -19,9 +88,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 280.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -58,7 +127,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     },
     "repair": {
@@ -224,9 +293,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 260.0,
       "expected_resale": 524.59,
       "market_low": 362.61,
@@ -263,7 +332,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     },
     "repair": {
@@ -291,9 +360,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 44.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -332,7 +401,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     },
     "repair": {
@@ -498,9 +567,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 280.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -537,7 +606,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     },
     "repair": {
@@ -738,9 +807,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 225.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -779,7 +848,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     },
     "repair": {
@@ -876,9 +945,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 76.0,
       "expected_resale": 524.59,
       "market_low": 362.61,
@@ -917,7 +986,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     },
     "repair": {
@@ -945,9 +1014,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 310.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -984,7 +1053,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     },
     "repair": {
@@ -1081,9 +1150,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 165.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -1122,7 +1191,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     },
     "repair": {
@@ -1219,9 +1288,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 80.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -1260,7 +1329,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     },
     "repair": {
@@ -1288,9 +1357,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 280.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -1327,7 +1396,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     },
     "repair": {
@@ -1355,9 +1424,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 250.0,
       "expected_resale": 524.59,
       "market_low": 362.61,
@@ -1394,7 +1463,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     },
     "repair": {
@@ -1903,9 +1972,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 85.0,
       "expected_resale": 524.59,
       "market_low": 362.61,
@@ -1944,7 +2013,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     },
     "repair": {
@@ -2041,9 +2110,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 9.95,
       "expected_resale": 478.3,
       "market_low": 330.62,
@@ -2082,7 +2151,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     },
     "repair": {
@@ -2110,9 +2179,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 10.0,
       "expected_resale": 478.3,
       "market_low": 330.62,
@@ -2151,7 +2220,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     },
     "repair": {
@@ -2248,9 +2317,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 50.0,
       "expected_resale": 478.3,
       "market_low": 330.62,
@@ -2293,7 +2362,7 @@
     },
     "is_repair_deal": false,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     }
   },
@@ -2524,9 +2593,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 50.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -2565,7 +2634,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     },
     "repair": {
@@ -2593,9 +2662,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 150.0,
       "expected_resale": 524.59,
       "market_low": 362.61,
@@ -2634,7 +2703,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     },
     "repair": {
@@ -2662,9 +2731,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 20.0,
       "expected_resale": 524.59,
       "market_low": 362.61,
@@ -2703,7 +2772,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     },
     "repair": {
@@ -2731,9 +2800,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 220.0,
       "expected_resale": 524.59,
       "market_low": 362.61,
@@ -2773,7 +2842,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     },
     "repair": {
@@ -2943,7 +3012,7 @@
   {
     "id": "marktplaats-html:a1535397679",
     "found_at": "2026-12-16T18:13:55.043371+00:00",
-    "last_seen_at": "2026-12-17T00:06:10.834570+00:00",
+    "last_seen_at": "2026-12-17T05:43:07.357391+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -3567,9 +3636,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (40 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 40,
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
       "asking_price": 350.0,
       "expected_resale": 524.59,
       "market_low": 362.61,
@@ -3606,7 +3675,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 40,
+      "sample_count": 39,
       "median_asking": 600.0
     },
     "repair": {
