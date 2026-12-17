@@ -115976,5 +115976,15 @@
       "asking_low": 200.0,
       "asking_high": 200.0
     }
+  ],
+  "KEF CRESTA 10": [
+    {
+      "at": "2026-12-17T11:56:36.025272+00:00",
+      "sample_count": 1,
+      "median_asking": 125.0,
+      "estimated_resale": 111.25,
+      "asking_low": 125.0,
+      "asking_high": 125.0
+    }
   ]
 }
