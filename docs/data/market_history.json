@@ -10237,12 +10237,12 @@
       "asking_high": 678.0
     },
     {
-      "at": "2026-12-18T00:57:28.093091+00:00",
-      "sample_count": 12,
-      "median_asking": 422.5,
-      "estimated_resale": 376.02,
+      "at": "2026-12-18T13:02:24.682667+00:00",
+      "sample_count": 13,
+      "median_asking": 495.0,
+      "estimated_resale": 440.55,
       "asking_low": 300.0,
-      "asking_high": 678.0
+      "asking_high": 661.0
     }
   ],
   "JBL LANCER 77": [
@@ -117633,6 +117633,16 @@
       "estimated_resale": 111.25,
       "asking_low": 125.0,
       "asking_high": 125.0
+    }
+  ],
+  "Tannoy LUIDSPREKERS GEBRUIKTE AUDIOKWALITEIT": [
+    {
+      "at": "2026-12-18T13:02:24.682667+00:00",
+      "sample_count": 1,
+      "median_asking": 70.0,
+      "estimated_resale": 62.3,
+      "asking_low": 70.0,
+      "asking_high": 70.0
     }
   ]
 }
