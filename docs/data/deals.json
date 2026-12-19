@@ -1,8 +1,77 @@
 [
   {
+    "id": "marktplaats-html:a1535398270",
+    "found_at": "2026-12-19T11:39:50.869543+00:00",
+    "last_seen_at": "2026-12-19T11:39:50.869543+00:00",
+    "source": "marktplaats-html",
+    "query": "ps5",
+    "category_hint": "Spelcomputers",
+    "title": "Sony - PS5 - Sony - Playstation 5 (PS5) - Disc Drive for PS5",
+    "description": "Bewaren in Mijn Favorieten Sony - PS5 - Sony - Playstation 5 (PS5) - Disc Drive for PS5 De sony playstation 5 (ps5)-discdrive speelt ps5-games en een selectie ondersteunde ps4-games op disc, evenals 4k ultra hd blu-ray-discs, blu-ray-discs en dvd’s; de console is niet inbegrepen. Beschri Nieuw € 80,00 Vandaag Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Sony - PS5 - Sony - Playstation 5 (PS5) - Disc Drive for PS5 € 80,00 De sony playstation 5 (ps5)-discdrive speelt ps5-games en een selectie ondersteunde ps4-games op disc, evenals 4k ultra hd blu-ray-discs, blu-ray-discs en dvd’s; de console is niet inbegrepen. Beschri Nieuw Catawiki Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Sony - PS5 - Sony - Playstation 5 (PS5) - Disc Drive for PS5 € 80,00 Details Nieuw De sony playstation 5 (ps5)-discdrive speelt ps5-games en een selectie ondersteunde ps4-ga",
+    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-overige-accessoires/a1535398270-sony-ps5-sony-playstation-5-ps5-disc-drive-for-ps5",
+    "asking_price": 80.0,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": "Sony PlayStation 5 Disc (original)",
+    "recognition_confidence": 86,
+    "condition": "nieuw",
+    "analysis": {
+      "matched_product": "Sony PlayStation 5 Disc (original)",
+      "category": "Spelcomputers",
+      "source": "lokale referentiecatalogus",
+      "valuation_basis": "lokale referentiecatalogus",
+      "valuation_samples": 0,
+      "asking_price": 80.0,
+      "expected_resale": 363.8,
+      "market_low": 327.42,
+      "market_high": 400.18,
+      "fees": 0.0,
+      "risk_reserve": 23.73,
+      "travel_cost": 0.0,
+      "expected_profit": 260.07,
+      "roi_percent": 325.1,
+      "discount_percent": 78.0,
+      "opening_bid": 73.6,
+      "target_buy_price": 80.0,
+      "max_buy_price": 274.58,
+      "deal_score": 100,
+      "risk_score": 28,
+      "liquidity_score": 96,
+      "confidence_percent": 71,
+      "recognition_confidence_percent": 86,
+      "market_confidence_percent": 58,
+      "verdict": "TOPDEAL",
+      "recommendation": "ZEER INTERESSANT",
+      "risk_reasons": [
+        "Vraagprijs is <45% van geschatte waarde: extra fraude-/defectcheck"
+      ],
+      "score_breakdown": {
+        "discount": 28,
+        "profit": 24,
+        "roi": 18,
+        "liquidity": 11.5,
+        "confidence": 12.9,
+        "risk_penalty": 5.6
+      },
+      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen."
+    },
+    "result_status": "deal",
+    "is_deal": true,
+    "exclusion_reason": null,
+    "market_profile": {
+      "sample_count": 0,
+      "median_asking": null
+    },
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
     "id": "marktplaats-html:a1535461874",
     "found_at": "2026-12-17T05:43:12.969496+00:00",
-    "last_seen_at": "2026-12-19T05:58:35.769362+00:00",
+    "last_seen_at": "2026-12-19T11:40:00.742258+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -2855,7 +2924,7 @@
   {
     "id": "marktplaats-html:a1535397679",
     "found_at": "2026-12-16T18:13:55.043371+00:00",
-    "last_seen_at": "2026-12-19T05:58:30.527785+00:00",
+    "last_seen_at": "2026-12-19T11:39:54.920109+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",

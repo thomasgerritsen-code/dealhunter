@@ -119312,5 +119312,25 @@
       "asking_low": 6500.0,
       "asking_high": 6500.0
     }
+  ],
+  "KEF 303 3 BOEKENPLANK": [
+    {
+      "at": "2026-12-19T11:40:48.816543+00:00",
+      "sample_count": 1,
+      "median_asking": 165.0,
+      "estimated_resale": 146.85,
+      "asking_low": 165.0,
+      "asking_high": 165.0
+    }
+  ],
+  "Tannoy SATURN S6LR EN": [
+    {
+      "at": "2026-12-19T11:40:48.816543+00:00",
+      "sample_count": 1,
+      "median_asking": 149.0,
+      "estimated_resale": 132.61,
+      "asking_low": 149.0,
+      "asking_high": 149.0
+    }
   ]
 }
