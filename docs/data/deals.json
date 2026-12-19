@@ -2,7 +2,7 @@
   {
     "id": "marktplaats-html:a1535461874",
     "found_at": "2026-12-17T05:43:12.969496+00:00",
-    "last_seen_at": "2026-12-18T21:50:20.442157+00:00",
+    "last_seen_at": "2026-12-19T00:55:28.236942+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -2851,6 +2851,73 @@
     "is_repair_deal": false
   },
   {
+    "id": "marktplaats-html:a1535397679",
+    "found_at": "2026-12-16T18:13:55.043371+00:00",
+    "last_seen_at": "2026-12-19T00:55:22.983055+00:00",
+    "source": "marktplaats-html",
+    "query": "nintendo switch oled",
+    "category_hint": "Spelcomputers",
+    "title": "Nintendo - Switch - OLED - Spelcomputer",
+    "description": "Bewaren in Mijn Favorieten Nintendo - Switch - OLED - Spelcomputer Witte oled switch uit 2021 met 64 gb geheugen, in redelijke staat en werkend. Beschrijving witte switch oled gekocht in 2021. Titel: nintendo - switch - oled - spelcomputer geschatte waarde: €150 Nieuw € 124,00 Vandaag Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Nintendo - Switch - OLED - Spelcomputer € 124,00 Witte oled switch uit 2021 met 64 gb geheugen, in redelijke staat en werkend. Beschrijving witte switch oled gekocht in 2021. Titel: nintendo - switch - oled - spelcomputer geschatte waarde: €150 Nieuw Catawiki Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Nintendo - Switch - OLED - Spelcomputer € 124,00 Details Nieuw Witte oled switch uit 2021 met 64 gb geheugen, in redelijke staat en werkend. Beschrijving witte switch oled gekocht in 2021. Titel: nintendo - switch - oled - ",
+    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-overige-accessoires/a1535397679-nintendo-switch-oled-spelcomputer",
+    "asking_price": 124.0,
+    "previous_asking_price": 104.0,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": "Nintendo Switch OLED",
+    "recognition_confidence": 93,
+    "condition": "nieuw",
+    "analysis": {
+      "matched_product": "Nintendo Switch OLED",
+      "category": "Spelcomputers",
+      "source": "Marktplaats profiel (4 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (4 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 4,
+      "asking_price": 124.0,
+      "expected_resale": 249.26,
+      "market_low": 230.09,
+      "market_high": 271.9,
+      "fees": 0.0,
+      "risk_reserve": 4.79,
+      "travel_cost": 0.0,
+      "expected_profit": 120.47,
+      "roi_percent": 97.2,
+      "discount_percent": 50.3,
+      "opening_bid": 114.08,
+      "target_buy_price": 124.0,
+      "max_buy_price": 184.47,
+      "deal_score": 98,
+      "risk_score": 16,
+      "liquidity_score": 94,
+      "confidence_percent": 78,
+      "recognition_confidence_percent": 93,
+      "market_confidence_percent": 63,
+      "verdict": "TOPDEAL",
+      "recommendation": "ZEER INTERESSANT",
+      "risk_reasons": [],
+      "score_breakdown": {
+        "discount": 28,
+        "profit": 11.6,
+        "roi": 18,
+        "liquidity": 11.3,
+        "confidence": 14.0,
+        "risk_penalty": 3.2
+      },
+      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen."
+    },
+    "result_status": "deal",
+    "is_deal": true,
+    "exclusion_reason": null,
+    "market_profile": {
+      "sample_count": 4,
+      "median_asking": 252.48
+    },
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
     "id": "marktplaats-html:a1534141526",
     "found_at": "2026-11-14T20:30:32.960184+00:00",
     "last_seen_at": "2026-11-18T18:54:45.337439+00:00",
@@ -3003,75 +3070,6 @@
     "market_profile": {
       "sample_count": 35,
       "median_asking": 299.0
-    },
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
-    "id": "marktplaats-html:a1535397679",
-    "found_at": "2026-12-16T18:13:55.043371+00:00",
-    "last_seen_at": "2026-12-18T21:50:14.723728+00:00",
-    "source": "marktplaats-html",
-    "query": "nintendo switch oled",
-    "category_hint": "Spelcomputers",
-    "title": "Nintendo - Switch - OLED - Spelcomputer",
-    "description": "Bewaren in Mijn Favorieten Nintendo - Switch - OLED - Spelcomputer Witte oled switch uit 2021 met 64 gb geheugen, in redelijke staat en werkend. Beschrijving witte switch oled gekocht in 2021. Titel: nintendo - switch - oled - spelcomputer geschatte waarde: €150 Nieuw € 104,00 Vandaag Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Nintendo - Switch - OLED - Spelcomputer € 104,00 Witte oled switch uit 2021 met 64 gb geheugen, in redelijke staat en werkend. Beschrijving witte switch oled gekocht in 2021. Titel: nintendo - switch - oled - spelcomputer geschatte waarde: €150 Nieuw Catawiki Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Nintendo - Switch - OLED - Spelcomputer € 104,00 Details Nieuw Witte oled switch uit 2021 met 64 gb geheugen, in redelijke staat en werkend. Beschrijving witte switch oled gekocht in 2021. Titel: nintendo - switch - oled - ",
-    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-overige-accessoires/a1535397679-nintendo-switch-oled-spelcomputer",
-    "asking_price": 104.0,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
-    "promoted": true,
-    "matched_product": "Nintendo Switch OLED",
-    "recognition_confidence": 93,
-    "condition": "nieuw",
-    "analysis": {
-      "matched_product": "Nintendo Switch OLED",
-      "category": "Spelcomputers",
-      "source": "Marktplaats profiel (4 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (4 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 4,
-      "asking_price": 104.0,
-      "expected_resale": 249.26,
-      "market_low": 230.09,
-      "market_high": 271.9,
-      "fees": 0.0,
-      "risk_reserve": 19.79,
-      "travel_cost": 0.0,
-      "expected_profit": 125.47,
-      "roi_percent": 120.6,
-      "discount_percent": 58.3,
-      "opening_bid": 95.68,
-      "target_buy_price": 104.0,
-      "max_buy_price": 169.47,
-      "deal_score": 96,
-      "risk_score": 24,
-      "liquidity_score": 94,
-      "confidence_percent": 78,
-      "recognition_confidence_percent": 93,
-      "market_confidence_percent": 63,
-      "verdict": "TOPDEAL",
-      "recommendation": "ZEER INTERESSANT",
-      "risk_reasons": [
-        "Vraagprijs is <45% van geschatte waarde: extra fraude-/defectcheck"
-      ],
-      "score_breakdown": {
-        "discount": 28,
-        "profit": 12.0,
-        "roi": 18,
-        "liquidity": 11.3,
-        "confidence": 14.0,
-        "risk_penalty": 4.8
-      },
-      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen."
-    },
-    "result_status": "deal",
-    "is_deal": true,
-    "exclusion_reason": null,
-    "market_profile": {
-      "sample_count": 4,
-      "median_asking": 252.48
     },
     "repair": {
       "detected": false
