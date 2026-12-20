@@ -1,5 +1,74 @@
 [
   {
+    "id": "marktplaats-html:a1535570321",
+    "found_at": "2026-12-20T06:40:33.852848+00:00",
+    "last_seen_at": "2026-12-20T06:40:33.852848+00:00",
+    "source": "marktplaats-html",
+    "query": "xbox series x",
+    "category_hint": "Spelcomputers",
+    "title": "Microsoft - Xbox Series X - Assassins Creed Black Flag",
+    "description": "Bewaren in Mijn Favorieten Microsoft - Xbox Series X - Assassins Creed Black Flag Ik verkoop de verzameluitgave voor de xbox series x van assassin's creed black flag resynced. Het product is nieuw in originele verzegelde verpakking met intacte zegels (zie foto). Snelle verzendi Nieuw € 230,00 Vandaag Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Microsoft - Xbox Series X - Assassins Creed Black Flag € 230,00 Ik verkoop de verzameluitgave voor de xbox series x van assassin's creed black flag resynced. Het product is nieuw in originele verzegelde verpakking met intacte zegels (zie foto). Snelle verzendi Nieuw Catawiki Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Microsoft - Xbox Series X - Assassins Creed Black Flag € 230,00 Details Nieuw Ik verkoop de verzameluitgave voor de xbox series x van assassin's creed black flag resynced. Het product is nieu",
+    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-overige-accessoires/a1535570321-microsoft-xbox-series-x-assassins-creed-black-flag",
+    "asking_price": 230.0,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": "Microsoft Xbox Series X 1TB",
+    "recognition_confidence": 93,
+    "condition": "nieuw",
+    "analysis": {
+      "matched_product": "Microsoft Xbox Series X 1TB",
+      "category": "Spelcomputers",
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
+      "asking_price": 230.0,
+      "expected_resale": 550.3,
+      "market_low": 380.39,
+      "market_high": 583.32,
+      "fees": 0.0,
+      "risk_reserve": 26.89,
+      "travel_cost": 0.0,
+      "expected_profit": 293.41,
+      "roi_percent": 127.6,
+      "discount_percent": 58.2,
+      "opening_bid": 211.6,
+      "target_buy_price": 230.0,
+      "max_buy_price": 424.36,
+      "deal_score": 100,
+      "risk_score": 26,
+      "liquidity_score": 87,
+      "confidence_percent": 85,
+      "recognition_confidence_percent": 93,
+      "market_confidence_percent": 77,
+      "verdict": "TOPDEAL",
+      "recommendation": "ZEER INTERESSANT",
+      "risk_reasons": [
+        "Vraagprijs is <45% van geschatte waarde: extra fraude-/defectcheck"
+      ],
+      "score_breakdown": {
+        "discount": 28,
+        "profit": 24,
+        "roi": 18,
+        "liquidity": 10.4,
+        "confidence": 15.2,
+        "risk_penalty": 5.2
+      },
+      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen."
+    },
+    "result_status": "deal",
+    "is_deal": true,
+    "exclusion_reason": null,
+    "market_profile": {
+      "sample_count": 39,
+      "median_asking": 600.0
+    },
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
     "id": "marktplaats-html:a1534689569",
     "found_at": "2026-12-19T22:33:27.417578+00:00",
     "last_seen_at": "2026-12-19T22:33:27.417578+00:00",
@@ -69,7 +138,7 @@
   {
     "id": "marktplaats-html:a1535398270",
     "found_at": "2026-12-19T11:39:50.869543+00:00",
-    "last_seen_at": "2026-12-20T01:23:00.432751+00:00",
+    "last_seen_at": "2026-12-20T06:40:25.950805+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -3307,7 +3376,7 @@
   {
     "id": "marktplaats-html:a1535397679",
     "found_at": "2026-12-16T18:13:55.043371+00:00",
-    "last_seen_at": "2026-12-20T01:23:03.018973+00:00",
+    "last_seen_at": "2026-12-20T06:40:28.705511+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
