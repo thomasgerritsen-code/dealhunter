@@ -119191,12 +119191,12 @@
       "asking_high": 90.0
     },
     {
-      "at": "2026-12-21T02:44:58.047561+00:00",
-      "sample_count": 1,
-      "median_asking": 90.0,
-      "estimated_resale": 80.1,
-      "asking_low": 90.0,
-      "asking_high": 90.0
+      "at": "2026-12-21T09:43:53.424376+00:00",
+      "sample_count": 2,
+      "median_asking": 80.0,
+      "estimated_resale": 71.2,
+      "asking_low": 74.0,
+      "asking_high": 86.0
     }
   ],
   "Tannoy SIXES 611 LUIDSPREKERS": [
@@ -122637,6 +122637,16 @@
       "estimated_resale": 756.5,
       "asking_low": 850.0,
       "asking_high": 850.0
+    }
+  ],
+  "KEF Q300 OF HEPTA": [
+    {
+      "at": "2026-12-21T09:43:53.424376+00:00",
+      "sample_count": 1,
+      "median_asking": 250.0,
+      "estimated_resale": 222.5,
+      "asking_low": 250.0,
+      "asking_high": 250.0
     }
   ]
 }
