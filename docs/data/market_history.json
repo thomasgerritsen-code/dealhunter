@@ -122543,12 +122543,12 @@
       "asking_high": 130.0
     },
     {
-      "at": "2026-12-21T02:44:58.047561+00:00",
+      "at": "2026-12-21T19:29:21.217735+00:00",
       "sample_count": 1,
-      "median_asking": 130.0,
-      "estimated_resale": 115.7,
-      "asking_low": 130.0,
-      "asking_high": 130.0
+      "median_asking": 100.0,
+      "estimated_resale": 89.0,
+      "asking_low": 100.0,
+      "asking_high": 100.0
     }
   ],
   "Tannoy DC10A": [
