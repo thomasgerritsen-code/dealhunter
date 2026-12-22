@@ -1,8 +1,76 @@
 [
   {
+    "id": "marktplaats-html:m2479819091",
+    "found_at": "2026-12-22T21:06:25.139770+00:00",
+    "last_seen_at": "2026-12-22T21:06:25.139770+00:00",
+    "source": "marktplaats-html",
+    "query": "jbl speaker defect",
+    "category_hint": "Audio",
+    "title": "JBL Party speaker voor reparateur (defect)",
+    "description": "Bewaren in Mijn Favorieten JBL Party speaker voor reparateur (defect) Te koop aangeboden: een jbl speaker/boombox voor de handige reparateur of liefhebber. Het apparaat heeft wat aandacht nodig: de volumeknop (potmeter) kraakt bij het verzetten en de auto-power-off func Gebruikt Ophalen € 0,00 Vandaag Jeroen Overdinkel Bewaren in Mijn Favorieten JBL Party speaker voor reparateur (defect) € 0,00 Te koop aangeboden: een jbl speaker/boombox voor de handige reparateur of liefhebber. Het apparaat heeft wat aandacht nodig: de volumeknop (potmeter) kraakt bij het verzetten en de auto-power-off func Gebruikt Ophalen Jeroen Overdinkel Vandaag Bewaren in Mijn Favorieten JBL Party speaker voor reparateur (defect) € 0,00 Details Ophalen Gebruikt Party speaker JBL Te koop aangeboden: een jbl speaker/boombox voor de handige reparateur of liefhebber. Het apparaat heeft wat aandacht nodig: de volumeknop",
+    "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2479819091-jbl-party-speaker-voor-reparateur-defect",
+    "asking_price": 0.0,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": false,
+    "matched_product": null,
+    "recognition_confidence": 0,
+    "condition": "onderdelen/defect",
+    "analysis": null,
+    "result_status": "unpriced",
+    "is_deal": false,
+    "exclusion_reason": null,
+    "repair": {
+      "detected": true,
+      "repair_class": "makkelijk",
+      "repairability_score": 78,
+      "repair_deal_score": 31,
+      "likely_issues": [
+        "Krakende bediening/contactprobleem"
+      ],
+      "warnings": [],
+      "estimated_repair_cost_low": 5.0,
+      "estimated_repair_cost_high": 45.0,
+      "estimated_repair_cost_mid": 25.0,
+      "post_repair_value": null,
+      "estimated_repair_profit": null,
+      "estimated_repair_margin_percent": null,
+      "contingency_reserve": 20.0,
+      "is_repair_deal": false,
+      "note": "Heuristische voorselectie op advertentietekst; geen technische diagnose."
+    },
+    "is_repair_deal": false
+  },
+  {
+    "id": "marktplaats-html:m2479786758",
+    "found_at": "2026-12-22T21:05:55.615927+00:00",
+    "last_seen_at": "2026-12-22T21:05:55.615927+00:00",
+    "source": "marktplaats-html",
+    "query": "tektronix",
+    "category_hint": "Meetapparatuur",
+    "title": "Tektronix Transistor Checker",
+    "description": "Bewaren in Mijn Favorieten Tektronix Transistor Checker Vintage tektronix transistor checker in gebruikt maar nette staat. Een prachtig meetinstrument en verzamelobject voor de elektronica-liefhebber of liefhebber van retro meetapparatuur. Apparaat is voor Gebruikt Ophalen of Verzenden Bieden Vandaag Ywan Maldegem Heerenveen Bewaren in Mijn Favorieten Tektronix Transistor Checker Bieden Vintage tektronix transistor checker in gebruikt maar nette staat. Een prachtig meetinstrument en verzamelobject voor de elektronica-liefhebber of liefhebber van retro meetapparatuur. Apparaat is voor Gebruikt Ophalen of Verzenden Ywan Maldegem Heerenveen Vandaag Bewaren in Mijn Favorieten Tektronix Transistor Checker Bieden Details Ophalen of Verzenden Gebruikt maar nette staat. Een prachtig meetinstrument en verzamelobject voor de elektronica-liefhebber of liefhebber van retro meetapparatuur. Apparaat i",
+    "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/meetapparatuur/m2479786758-tektronix-transistor-checker",
+    "asking_price": null,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": false,
+    "matched_product": "Tektronix TRANSISTOR CHECKER",
+    "recognition_confidence": 78,
+    "condition": "goed",
+    "analysis": null,
+    "result_status": "unpriced",
+    "is_deal": false,
+    "exclusion_reason": null,
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
     "id": "marktplaats-html:m2479658270",
     "found_at": "2026-12-22T15:45:18.491247+00:00",
-    "last_seen_at": "2026-12-22T15:45:18.491247+00:00",
+    "last_seen_at": "2026-12-22T21:06:13.892642+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
@@ -28,7 +96,7 @@
   {
     "id": "marktplaats-html:m2479669531",
     "found_at": "2026-12-22T15:45:15.759784+00:00",
-    "last_seen_at": "2026-12-22T15:45:15.759784+00:00",
+    "last_seen_at": "2026-12-22T21:06:10.560170+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -80,7 +148,7 @@
   {
     "id": "marktplaats-html:m2479769940",
     "found_at": "2026-12-22T15:45:01.949925+00:00",
-    "last_seen_at": "2026-12-22T15:45:01.949925+00:00",
+    "last_seen_at": "2026-12-22T21:05:55.615770+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
@@ -106,7 +174,7 @@
   {
     "id": "marktplaats-html:m2473475570",
     "found_at": "2026-12-22T15:44:50.514009+00:00",
-    "last_seen_at": "2026-12-22T15:44:50.514009+00:00",
+    "last_seen_at": "2026-12-22T21:05:43.000626+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -132,7 +200,7 @@
   {
     "id": "marktplaats-html:m2479689400",
     "found_at": "2026-12-22T15:44:47.492293+00:00",
-    "last_seen_at": "2026-12-22T15:44:47.492293+00:00",
+    "last_seen_at": "2026-12-22T21:05:40.101505+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -158,7 +226,7 @@
   {
     "id": "marktplaats-html:m2479669261",
     "found_at": "2026-12-22T15:44:44.813149+00:00",
-    "last_seen_at": "2026-12-22T15:44:44.813149+00:00",
+    "last_seen_at": "2026-12-22T21:05:36.592853+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -227,7 +295,7 @@
   {
     "id": "marktplaats-html:a1533315584",
     "found_at": "2026-12-22T08:01:50.719400+00:00",
-    "last_seen_at": "2026-12-22T15:44:50.512737+00:00",
+    "last_seen_at": "2026-12-22T21:05:42.999290+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -253,7 +321,7 @@
   {
     "id": "marktplaats-html:m2479509490",
     "found_at": "2026-12-22T01:45:18.966351+00:00",
-    "last_seen_at": "2026-12-22T15:45:10.092035+00:00",
+    "last_seen_at": "2026-12-22T21:06:05.004299+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -361,7 +429,7 @@
   {
     "id": "marktplaats-html:m2479277391",
     "found_at": "2026-12-21T19:29:02.346597+00:00",
-    "last_seen_at": "2026-12-22T15:45:15.759358+00:00",
+    "last_seen_at": "2026-12-22T21:06:10.559852+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -387,7 +455,7 @@
   {
     "id": "marktplaats-html:m2479268811",
     "found_at": "2026-12-21T19:28:59.640717+00:00",
-    "last_seen_at": "2026-12-22T15:45:13.113680+00:00",
+    "last_seen_at": "2026-12-22T21:06:07.771468+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
@@ -472,7 +540,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -503,7 +571,7 @@
   {
     "id": "marktplaats-html:m2479432678",
     "found_at": "2026-12-21T19:28:33.115609+00:00",
-    "last_seen_at": "2026-12-22T15:44:50.513423+00:00",
+    "last_seen_at": "2026-12-22T21:05:43.000207+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -570,7 +638,7 @@
   {
     "id": "marktplaats-html:m2479291420",
     "found_at": "2026-12-21T19:28:30.009481+00:00",
-    "last_seen_at": "2026-12-22T08:01:47.862521+00:00",
+    "last_seen_at": "2026-12-22T21:05:40.102095+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -730,7 +798,7 @@
   {
     "id": "marktplaats-html:m2479252975",
     "found_at": "2026-12-21T09:43:04.137915+00:00",
-    "last_seen_at": "2026-12-22T15:44:44.812593+00:00",
+    "last_seen_at": "2026-12-22T21:05:36.592450+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -797,7 +865,7 @@
   {
     "id": "marktplaats-html:a1535399152",
     "found_at": "2026-12-21T09:43:04.137553+00:00",
-    "last_seen_at": "2026-12-22T15:44:44.812005+00:00",
+    "last_seen_at": "2026-12-22T21:05:36.592019+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -864,7 +932,7 @@
   {
     "id": "marktplaats-html:a1535396033",
     "found_at": "2026-12-21T09:43:01.240044+00:00",
-    "last_seen_at": "2026-12-22T15:44:42.008511+00:00",
+    "last_seen_at": "2026-12-22T21:05:33.344022+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -968,7 +1036,7 @@
   {
     "id": "marktplaats-html:m2479094099",
     "found_at": "2026-12-20T17:31:41.821131+00:00",
-    "last_seen_at": "2026-12-22T15:45:18.492459+00:00",
+    "last_seen_at": "2026-12-22T21:06:13.893063+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
@@ -1072,7 +1140,7 @@
   {
     "id": "marktplaats-html:m2478851390",
     "found_at": "2026-12-20T12:52:42.087759+00:00",
-    "last_seen_at": "2026-12-22T15:45:10.092667+00:00",
+    "last_seen_at": "2026-12-22T21:06:05.004743+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -1299,7 +1367,7 @@
   {
     "id": "marktplaats-html:a1535514340",
     "found_at": "2026-12-19T22:33:32.963371+00:00",
-    "last_seen_at": "2026-12-20T23:50:09.857626+00:00",
+    "last_seen_at": "2026-12-22T21:05:49.634407+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -1392,7 +1460,7 @@
   {
     "id": "marktplaats-html:m2467353347",
     "found_at": "2026-12-19T19:44:07.037385+00:00",
-    "last_seen_at": "2026-12-20T17:31:36.574695+00:00",
+    "last_seen_at": "2026-12-22T21:06:07.771265+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
@@ -1487,7 +1555,7 @@
   {
     "id": "marktplaats-html:m2478658969",
     "found_at": "2026-12-19T16:02:55.637218+00:00",
-    "last_seen_at": "2026-12-22T15:45:01.950139+00:00",
+    "last_seen_at": "2026-12-22T21:05:55.616104+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
@@ -1714,7 +1782,7 @@
   {
     "id": "marktplaats-html:m2478511133",
     "found_at": "2026-12-19T11:40:30.975922+00:00",
-    "last_seen_at": "2026-12-22T15:45:18.491881+00:00",
+    "last_seen_at": "2026-12-22T21:06:13.892171+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
@@ -1740,7 +1808,7 @@
   {
     "id": "marktplaats-html:m2478566151",
     "found_at": "2026-12-19T11:40:27.973473+00:00",
-    "last_seen_at": "2026-12-22T15:45:15.760096+00:00",
+    "last_seen_at": "2026-12-22T21:06:10.560395+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -1861,7 +1929,7 @@
   {
     "id": "marktplaats-html:m2478469418",
     "found_at": "2026-12-19T05:58:53.862857+00:00",
-    "last_seen_at": "2026-12-22T15:45:07.292428+00:00",
+    "last_seen_at": "2026-12-22T21:06:02.176091+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -1977,7 +2045,7 @@
   {
     "id": "marktplaats-html:m2478438230",
     "found_at": "2026-12-18T21:50:49.792505+00:00",
-    "last_seen_at": "2026-12-22T15:45:18.492178+00:00",
+    "last_seen_at": "2026-12-22T21:06:13.892850+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
@@ -2003,7 +2071,7 @@
   {
     "id": "marktplaats-html:m2478415435",
     "found_at": "2026-12-18T21:50:35.197504+00:00",
-    "last_seen_at": "2026-12-21T09:43:24.267235+00:00",
+    "last_seen_at": "2026-12-22T21:05:59.456873+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
@@ -2029,7 +2097,7 @@
   {
     "id": "marktplaats-html:a1535557766",
     "found_at": "2026-12-18T21:50:26.788854+00:00",
-    "last_seen_at": "2026-12-21T19:28:39.768247+00:00",
+    "last_seen_at": "2026-12-22T21:05:49.634198+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -2148,7 +2216,7 @@
   {
     "id": "marktplaats-html:a1535332252",
     "found_at": "2026-12-18T18:01:36.908000+00:00",
-    "last_seen_at": "2026-12-22T15:44:42.011855+00:00",
+    "last_seen_at": "2026-12-22T21:05:33.346824+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -2357,7 +2425,7 @@
   {
     "id": "marktplaats-html:a1529222601",
     "found_at": "2026-12-18T13:01:34.532070+00:00",
-    "last_seen_at": "2026-12-22T15:44:47.491104+00:00",
+    "last_seen_at": "2026-12-22T21:05:40.101040+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -2690,7 +2758,7 @@
   {
     "id": "marktplaats-html:a1535499259",
     "found_at": "2026-12-17T17:46:36.009319+00:00",
-    "last_seen_at": "2026-12-22T15:44:42.011310+00:00",
+    "last_seen_at": "2026-12-22T21:05:33.346436+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -2742,17 +2810,17 @@
   {
     "id": "marktplaats-html:m2477483767",
     "found_at": "2026-12-17T11:56:03.446907+00:00",
-    "last_seen_at": "2026-12-22T15:45:04.753563+00:00",
+    "last_seen_at": "2026-12-22T21:05:59.456705+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
     "title": "Shure SM7B Studiomicrofoon",
-    "description": "Bewaren in Mijn Favorieten Shure SM7B Studiomicrofoon ⚠️moet weg⚠️ te koop aangeboden: de iconische shure sm7b studiomicrofoon. De microfoon verkeert in absolute nieuwstaat en zit nog netjes in de originele doos met alle toebehoren. Perfect voor podcasti Nieuw Ophalen € 300,00 Vandaag Dagtopper Gino Verblaauw Wassenaar Bewaren in Mijn Favorieten Shure SM7B Studiomicrofoon € 300,00 ⚠️moet weg⚠️ te koop aangeboden: de iconische shure sm7b studiomicrofoon. De microfoon verkeert in absolute nieuwstaat en zit nog netjes in de originele doos met alle toebehoren. Perfect voor podcasti Moet nu weg Nieuw Ophalen Gino Verblaauw Wassenaar Vandaag Dagtopper Bewaren in Mijn Favorieten Shure SM7B Studiomicrofoon € 300,00 Details Moet nu weg Ophalen Nieuw Studiomicrofoon ⚠️moet weg⚠️ te koop aangeboden: de iconische shure sm7b studiomicrofoon. De microfoon verkeert in absolute nieuwstaat en zit nog net",
+    "description": "Bewaren in Mijn Favorieten Shure SM7B Studiomicrofoon ⚠️moet weg⚠️ te koop aangeboden: de iconische shure sm7b studiomicrofoon. De microfoon verkeert in absolute nieuwstaat en zit nog netjes in de originele doos met alle toebehoren. Perfect voor podcasti Nieuw Ophalen € 300,00 Gisteren Gino Verblaauw Wassenaar Bewaren in Mijn Favorieten Shure SM7B Studiomicrofoon € 300,00 ⚠️moet weg⚠️ te koop aangeboden: de iconische shure sm7b studiomicrofoon. De microfoon verkeert in absolute nieuwstaat en zit nog netjes in de originele doos met alle toebehoren. Perfect voor podcasti Moet nu weg Nieuw Ophalen Gino Verblaauw Wassenaar Gisteren Bewaren in Mijn Favorieten Shure SM7B Studiomicrofoon € 300,00 Details Moet nu weg Ophalen Nieuw Studiomicrofoon ⚠️moet weg⚠️ te koop aangeboden: de iconische shure sm7b studiomicrofoon. De microfoon verkeert in absolute nieuwstaat en zit nog netjes in de originel",
     "url": "https://www.marktplaats.nl/v/muziek-en-instrumenten/microfoons/m2477483767-shure-sm7b-studiomicrofoon",
     "asking_price": 300.0,
     "previous_asking_price": 290.0,
     "price_drop_percent": 0.0,
-    "promoted": true,
+    "promoted": false,
     "matched_product": "Shure SM7B",
     "recognition_confidence": 86,
     "condition": "nieuw",
@@ -2801,7 +2869,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -3020,7 +3088,7 @@
   {
     "id": "marktplaats-html:m2472310273",
     "found_at": "2026-12-17T00:06:51.313649+00:00",
-    "last_seen_at": "2026-12-22T15:45:27.003263+00:00",
+    "last_seen_at": "2026-12-22T21:06:22.323219+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
@@ -3060,7 +3128,7 @@
   {
     "id": "marktplaats-html:m2477770288",
     "found_at": "2026-12-17T00:06:40.550721+00:00",
-    "last_seen_at": "2026-12-22T15:45:15.760406+00:00",
+    "last_seen_at": "2026-12-22T21:06:10.560613+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -3324,15 +3392,15 @@
   {
     "id": "marktplaats-html:a1535598124",
     "found_at": "2026-12-16T18:14:14.789909+00:00",
-    "last_seen_at": "2026-12-22T15:45:01.949579+00:00",
+    "last_seen_at": "2026-12-22T21:05:55.615517+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
     "title": "Tektronix - 2215A - Professionele analoge oscilloscoop",
-    "description": "Bewaren in Mijn Favorieten Tektronix - 2215A - Professionele analoge oscilloscoop, 60 Tektronix 2215a – professionele analoge oscilloscoop, 60 mhz, 2 kanalen te koop: professionele oscilloscoop tektronix 2215a—een meetinstrument dat in de vs is vervaardigd en zeer gewaardeerd wordt om Nieuw € 64,00 Vandaag Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Tektronix - 2215A - Professionele analoge oscilloscoop, 60 € 64,00 Tektronix 2215a – professionele analoge oscilloscoop, 60 mhz, 2 kanalen te koop: professionele oscilloscoop tektronix 2215a—een meetinstrument dat in de vs is vervaardigd en zeer gewaardeerd wordt om Nieuw Catawiki Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Tektronix - 2215A - Professionele analoge oscilloscoop, 60 € 64,00 Details Nieuw Tektronix 2215a – professionele analoge oscilloscoop, 60 mhz, 2 kanalen te koop: professionele osc",
+    "description": "Bewaren in Mijn Favorieten Tektronix - 2215A - Professionele analoge oscilloscoop, 60 Tektronix 2215a – professionele analoge oscilloscoop, 60 mhz, 2 kanalen te koop: professionele oscilloscoop tektronix 2215a—een meetinstrument dat in de vs is vervaardigd en zeer gewaardeerd wordt om Nieuw € 84,00 Vandaag Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Tektronix - 2215A - Professionele analoge oscilloscoop, 60 € 84,00 Tektronix 2215a – professionele analoge oscilloscoop, 60 mhz, 2 kanalen te koop: professionele oscilloscoop tektronix 2215a—een meetinstrument dat in de vs is vervaardigd en zeer gewaardeerd wordt om Nieuw Catawiki Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Tektronix - 2215A - Professionele analoge oscilloscoop, 60 € 84,00 Details Nieuw Tektronix 2215a – professionele analoge oscilloscoop, 60 mhz, 2 kanalen te koop: professionele osc",
     "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/overige-audio-tv-en-foto/a1535598124-tektronix-2215a-professionele-analoge-oscilloscoop-60",
-    "asking_price": 64.0,
-    "previous_asking_price": 28.0,
+    "asking_price": 84.0,
+    "previous_asking_price": 64.0,
     "price_drop_percent": 0.0,
     "promoted": true,
     "matched_product": "Tektronix 2215A PROFESSIONELE ANALOGE",
@@ -3350,7 +3418,7 @@
   {
     "id": "marktplaats-html:a1535598041",
     "found_at": "2026-12-16T18:14:11.303717+00:00",
-    "last_seen_at": "2026-12-22T15:44:59.208918+00:00",
+    "last_seen_at": "2026-12-22T21:05:52.561545+00:00",
     "source": "marktplaats-html",
     "query": "fluke",
     "category_hint": "Meetapparatuur",
@@ -3402,7 +3470,7 @@
   {
     "id": "marktplaats-html:a1535598040",
     "found_at": "2026-12-16T18:14:11.302802+00:00",
-    "last_seen_at": "2026-12-22T15:44:59.207808+00:00",
+    "last_seen_at": "2026-12-22T21:05:52.561098+00:00",
     "source": "marktplaats-html",
     "query": "fluke",
     "category_hint": "Meetapparatuur",
@@ -3428,7 +3496,7 @@
   {
     "id": "marktplaats-html:a1527672640",
     "found_at": "2026-12-16T18:14:08.488365+00:00",
-    "last_seen_at": "2026-12-22T15:44:56.336547+00:00",
+    "last_seen_at": "2026-12-22T21:05:49.633729+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -3718,7 +3786,7 @@
   {
     "id": "marktplaats-html:a1535297395",
     "found_at": "2026-12-16T18:13:58.501049+00:00",
-    "last_seen_at": "2026-12-22T15:44:47.490396+00:00",
+    "last_seen_at": "2026-12-22T21:05:40.100508+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -3889,7 +3957,7 @@
   {
     "id": "marktplaats-html:a1534238912",
     "found_at": "2026-12-16T18:13:51.938180+00:00",
-    "last_seen_at": "2026-12-22T15:44:42.010734+00:00",
+    "last_seen_at": "2026-12-22T21:05:33.345569+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -4066,7 +4134,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -4217,7 +4285,7 @@
   {
     "id": "marktplaats-html:a1535256709",
     "found_at": "2026-12-14T21:36:04.611557+00:00",
-    "last_seen_at": "2026-12-22T15:45:29.757716+00:00",
+    "last_seen_at": "2026-12-22T21:06:25.139086+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
@@ -4243,7 +4311,7 @@
   {
     "id": "marktplaats-html:a1535256620",
     "found_at": "2026-12-14T21:35:59.053173+00:00",
-    "last_seen_at": "2026-12-22T15:45:24.280361+00:00",
+    "last_seen_at": "2026-12-22T21:06:19.633079+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
@@ -4269,16 +4337,16 @@
   {
     "id": "marktplaats-html:a1535256526",
     "found_at": "2026-12-14T21:35:59.052845+00:00",
-    "last_seen_at": "2026-12-22T15:45:24.280087+00:00",
+    "last_seen_at": "2026-12-22T21:06:19.632862+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
     "title": "Festool OFK 500 Q plus Kantenfrees | Nette Staat",
-    "description": "Bewaren in Mijn Favorieten Festool OFK 500 Q plus Kantenfrees | Nette Staat Festool ofk 500 q plus kantenfrees | nette staat - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie op al onze producten geven wij 3 maanden garantie, tenz Nieuw Ophalen of Verzenden € 299,99 Vandaag Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Festool OFK 500 Q plus Kantenfrees | Nette Staat € 299,99 Festool ofk 500 q plus kantenfrees | nette staat - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie op al onze producten geven wij 3 maanden garantie, tenz Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen Vandaag Topadvertentie Bewaren in Mijn Favorieten Festool OFK 500 Q plus Kantenfrees | Nette Staat € 299,99 Details Ophalen of Verzenden Nieuw Festool ofk 500 q plus kantenfrees | nette s",
+    "description": "Bewaren in Mijn Favorieten Festool OFK 500 Q plus Kantenfrees | Nette Staat Festool ofk 500 q plus kantenfrees | nette staat - nette staat- 450w- incl. Koffer - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie Nieuw Ophalen of Verzenden € 289,99 Vandaag Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Festool OFK 500 Q plus Kantenfrees | Nette Staat € 289,99 Festool ofk 500 q plus kantenfrees | nette staat - nette staat- 450w- incl. Koffer - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen Vandaag Topadvertentie Bewaren in Mijn Favorieten Festool OFK 500 Q plus Kantenfrees | Nette Staat € 289,99 Details Ophalen of Verzenden Nieuw Festool ofk 500 q plus kantenfrees | nette sta",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/gereedschap-freesmachines/a1535256526-festool-ofk-500-q-plus-kantenfrees-nette-staat",
-    "asking_price": 299.99,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
+    "asking_price": 289.99,
+    "previous_asking_price": 299.99,
+    "price_drop_percent": 3.3,
     "promoted": true,
     "matched_product": "Festool OFK 500 PLUS",
     "recognition_confidence": 88,
@@ -4458,7 +4526,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -4790,7 +4858,7 @@
   {
     "id": "marktplaats-html:m2476295850",
     "found_at": "2026-12-14T04:35:52.210951+00:00",
-    "last_seen_at": "2026-12-22T08:02:10.828317+00:00",
+    "last_seen_at": "2026-12-22T21:06:05.004960+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -4816,7 +4884,7 @@
   {
     "id": "marktplaats-html:m2476680941",
     "found_at": "2026-12-14T04:35:43.081856+00:00",
-    "last_seen_at": "2026-12-22T15:45:01.950605+00:00",
+    "last_seen_at": "2026-12-22T21:05:55.616280+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
@@ -4868,7 +4936,7 @@
   {
     "id": "marktplaats-html:m2476608585",
     "found_at": "2026-12-13T13:36:57.548268+00:00",
-    "last_seen_at": "2026-12-22T15:45:07.292681+00:00",
+    "last_seen_at": "2026-12-22T21:06:02.176283+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -4958,7 +5026,7 @@
   {
     "id": "marktplaats-html:a1533737914",
     "found_at": "2026-12-13T13:36:43.377988+00:00",
-    "last_seen_at": "2026-12-22T15:44:53.416237+00:00",
+    "last_seen_at": "2026-12-22T21:05:46.297920+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -4984,7 +5052,7 @@
   {
     "id": "marktplaats-html:m2476273695",
     "found_at": "2026-12-13T00:18:53.410616+00:00",
-    "last_seen_at": "2026-12-22T15:45:15.760715+00:00",
+    "last_seen_at": "2026-12-22T21:06:10.560834+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -5536,7 +5604,7 @@
   {
     "id": "marktplaats-html:a1535256539",
     "found_at": "2026-12-08T20:36:02.661928+00:00",
-    "last_seen_at": "2026-12-22T15:45:29.758090+00:00",
+    "last_seen_at": "2026-12-22T21:06:25.139364+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
@@ -5562,7 +5630,7 @@
   {
     "id": "marktplaats-html:a1535256622",
     "found_at": "2026-12-08T20:36:02.661039+00:00",
-    "last_seen_at": "2026-12-22T15:45:29.758394+00:00",
+    "last_seen_at": "2026-12-22T21:06:25.139578+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
@@ -5614,7 +5682,7 @@
   {
     "id": "marktplaats-html:a1535256515",
     "found_at": "2026-12-08T20:35:59.754658+00:00",
-    "last_seen_at": "2026-12-22T15:45:27.003011+00:00",
+    "last_seen_at": "2026-12-22T21:06:22.323029+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
@@ -5640,7 +5708,7 @@
   {
     "id": "marktplaats-html:a1535256492",
     "found_at": "2026-12-08T20:35:59.754370+00:00",
-    "last_seen_at": "2026-12-22T15:45:27.002755+00:00",
+    "last_seen_at": "2026-12-22T21:06:22.322823+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
@@ -5666,16 +5734,16 @@
   {
     "id": "marktplaats-html:a1535256516",
     "found_at": "2026-12-08T20:35:56.326258+00:00",
-    "last_seen_at": "2026-12-22T15:45:24.279807+00:00",
+    "last_seen_at": "2026-12-22T21:06:19.632654+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
     "title": "Festool Kantenfrees OFK 700 EQ-Plus | Nette Staat",
-    "description": "Bewaren in Mijn Favorieten Festool Kantenfrees OFK 700 EQ-Plus | Nette Staat Festool kantenfrees ofk 700 eq-plus | nette staat festool ofk 700 eq-plus kantenfrees- 720w - compleet in koffer- 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (N Nieuw Ophalen of Verzenden € 499,99 Vandaag Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Festool Kantenfrees OFK 700 EQ-Plus | Nette Staat € 499,99 Festool kantenfrees ofk 700 eq-plus | nette staat festool ofk 700 eq-plus kantenfrees- 720w - compleet in koffer- 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (N Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen Vandaag Topadvertentie Bewaren in Mijn Favorieten Festool Kantenfrees OFK 700 EQ-Plus | Nette Staat € 499,99 Details Ophalen of Verzenden Nieuw Festool kantenfrees ofk 700 eq-plus | net",
+    "description": "Bewaren in Mijn Favorieten Festool Kantenfrees OFK 700 EQ-Plus | Nette Staat Festool kantenfrees ofk 700 eq-plus | nette staat festool ofk 700 eq-plus kantenfrees- 720w - compleet in koffer- 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (N Nieuw Ophalen of Verzenden € 389,99 Vandaag Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Festool Kantenfrees OFK 700 EQ-Plus | Nette Staat € 389,99 Festool kantenfrees ofk 700 eq-plus | nette staat festool ofk 700 eq-plus kantenfrees- 720w - compleet in koffer- 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (N Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen Vandaag Topadvertentie Bewaren in Mijn Favorieten Festool Kantenfrees OFK 700 EQ-Plus | Nette Staat € 389,99 Details Ophalen of Verzenden Nieuw Festool kantenfrees ofk 700 eq-plus | net",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/gereedschap-freesmachines/a1535256516-festool-kantenfrees-ofk-700-eq-plus-nette-staat",
-    "asking_price": 499.99,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
+    "asking_price": 389.99,
+    "previous_asking_price": 499.99,
+    "price_drop_percent": 22.0,
     "promoted": true,
     "matched_product": "Festool KANTENFREES OFK 700",
     "recognition_confidence": 88,
@@ -5692,7 +5760,7 @@
   {
     "id": "marktplaats-html:a1535256294",
     "found_at": "2026-12-08T20:35:29.699834+00:00",
-    "last_seen_at": "2026-12-22T15:45:27.002118+00:00",
+    "last_seen_at": "2026-12-22T21:06:22.322364+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
@@ -5718,7 +5786,7 @@
   {
     "id": "marktplaats-html:a1535230262",
     "found_at": "2026-12-08T20:35:26.335687+00:00",
-    "last_seen_at": "2026-12-22T15:44:56.336862+00:00",
+    "last_seen_at": "2026-12-22T21:05:49.633967+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -5770,7 +5838,7 @@
   {
     "id": "marktplaats-html:a1535256421",
     "found_at": "2026-12-08T20:35:23.294103+00:00",
-    "last_seen_at": "2026-12-22T15:45:24.279119+00:00",
+    "last_seen_at": "2026-12-22T21:06:19.632170+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
@@ -6820,7 +6888,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -7516,7 +7584,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -8048,7 +8116,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -8804,12 +8872,12 @@
   {
     "id": "marktplaats-html:a1522759373",
     "found_at": "2026-12-03T11:05:12.056518+00:00",
-    "last_seen_at": "2026-12-22T15:45:18.491618+00:00",
+    "last_seen_at": "2026-12-22T21:06:13.892452+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
     "title": "Queen - The Miracle",
-    "description": "Bewaren in Mijn Favorieten Queen - The Miracle Interesse in dit artikel? Bezoek onze vintage music store webshop voor uitgebreide informatie over de staat, uitgave, eventuele bijzonderheden en actuele beschikbaarheid. Bestel eenvoudig en uitsluite Gebruikt Ophalen of Verzenden € 4,95 Vandaag Vintage Music Store Zoetermeer Bewaren in Mijn Favorieten Queen - The Miracle € 4,95 Interesse in dit artikel? Bezoek onze vintage music store webshop voor uitgebreide informatie over de staat, uitgave, eventuele bijzonderheden en actuele beschikbaarheid. Bestel eenvoudig en uitsluite Gebruikt Ophalen of Verzenden Vintage Music Store Zoetermeer Vandaag Bewaren in Mijn Favorieten Queen - The Miracle € 4,95 Details Ophalen of Verzenden Gebruikt Interesse in dit artikel? Bezoek onze vintage music store webshop voor uitgebreide informatie over de staat, uitgave, eventuele bijzonderheden en actuele beschi",
+    "description": "Bewaren in Mijn Favorieten Queen - The Miracle Interesse in dit artikel? Bezoek onze vintage music store webshop voor uitgebreide informatie over de staat, uitgave, eventuele bijzonderheden en actuele beschikbaarheid. Bestel eenvoudig en uitsluite Gebruikt Ophalen of Verzenden € 4,95 19 dec 26 Vintage Music Store Zoetermeer Bewaren in Mijn Favorieten Queen - The Miracle € 4,95 Interesse in dit artikel? Bezoek onze vintage music store webshop voor uitgebreide informatie over de staat, uitgave, eventuele bijzonderheden en actuele beschikbaarheid. Bestel eenvoudig en uitsluite Gebruikt Ophalen of Verzenden Vintage Music Store Zoetermeer 19 dec 26 Bewaren in Mijn Favorieten Queen - The Miracle € 4,95 Details Ophalen of Verzenden Gebruikt Interesse in dit artikel? Bezoek onze vintage music store webshop voor uitgebreide informatie over de staat, uitgave, eventuele bijzonderheden en actuele be",
     "url": "https://www.marktplaats.nl/v/cd-s-en-dvd-s/cd-s-dance-en-house/a1522759373-queen-the-miracle",
     "asking_price": 4.95,
     "previous_asking_price": null,
@@ -8922,7 +8990,7 @@
   {
     "id": "marktplaats-html:a1535022770",
     "found_at": "2026-12-03T11:05:03.515324+00:00",
-    "last_seen_at": "2026-12-22T15:45:10.091633+00:00",
+    "last_seen_at": "2026-12-22T21:06:05.004000+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -9445,7 +9513,7 @@
   {
     "id": "marktplaats-html:a1534952117",
     "found_at": "2026-12-02T08:56:07.044140+00:00",
-    "last_seen_at": "2026-12-22T15:45:27.002479+00:00",
+    "last_seen_at": "2026-12-22T21:06:22.322620+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
@@ -10334,7 +10402,7 @@
   {
     "id": "marktplaats-html:a1534633259",
     "found_at": "2026-12-01T11:06:43.496453+00:00",
-    "last_seen_at": "2026-12-22T15:44:47.489655+00:00",
+    "last_seen_at": "2026-12-22T21:05:40.099944+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -10557,7 +10625,7 @@
   {
     "id": "marktplaats-html:m2472069198",
     "found_at": "2026-11-30T22:27:54.523359+00:00",
-    "last_seen_at": "2026-12-22T15:45:07.292077+00:00",
+    "last_seen_at": "2026-12-22T21:06:02.175825+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -10663,7 +10731,7 @@
   {
     "id": "marktplaats-html:m2472071891",
     "found_at": "2026-11-30T22:27:54.522886+00:00",
-    "last_seen_at": "2026-12-22T15:45:07.293150+00:00",
+    "last_seen_at": "2026-12-22T21:06:02.176643+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -10748,7 +10816,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -12323,7 +12391,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -12826,7 +12894,7 @@
   {
     "id": "marktplaats-html:a1484860967",
     "found_at": "2026-11-28T04:20:54.770865+00:00",
-    "last_seen_at": "2026-12-22T15:44:44.811422+00:00",
+    "last_seen_at": "2026-12-22T21:05:36.591584+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -13047,7 +13115,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -13801,7 +13869,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -15710,12 +15778,12 @@
   {
     "id": "marktplaats-html:a1526334100",
     "found_at": "2026-11-24T20:24:21.209118+00:00",
-    "last_seen_at": "2026-11-25T22:41:14.511269+00:00",
+    "last_seen_at": "2026-12-22T21:06:16.774527+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
     "title": "Fifa 22 (PlayStation 4)",
-    "description": "Bewaren in Mijn Favorieten Fifa 22 (PlayStation 4) Fifa 22 (playstation 4) let op: fifa 22 voor ps4 kan niet gratis worden geüpgraded naar de ps5-versie. Hypermotion is enkel beschikbaar in fifa 22 voor de nieuwe generatie consoles. Ea sports fifa 22, Gebruikt Verzenden € 14,99 Vandaag Topadvertentie Nedgame.nl Heel Nederland Bewaren in Mijn Favorieten Fifa 22 (PlayStation 4) € 14,99 Fifa 22 (playstation 4) let op: fifa 22 voor ps4 kan niet gratis worden geüpgraded naar de ps5-versie. Hypermotion is enkel beschikbaar in fifa 22 voor de nieuwe generatie consoles. Ea sports fifa 22, Gebruikt Verzenden Nedgame.nl Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Fifa 22 (PlayStation 4) € 14,99 Details Verzenden Gebruikt Fifa 22 (playstation 4) let op: fifa 22 voor ps4 kan niet gratis worden geüpgraded naar de ps5-versie. Hypermotion is enkel beschikbaar in fifa 22 voor de nie",
+    "description": "Bewaren in Mijn Favorieten Fifa 22 (PlayStation 4) Fifa 22 (playstation 4) let op: fifa 22 voor ps4 kan niet gratis worden geüpgraded naar de ps5-versie. Hypermotion is enkel beschikbaar in fifa 22 voor de nieuwe generatie consoles. Ea sports fifa 22, Gebruikt Verzenden € 14,99 Eergisteren Topadvertentie Nedgame.nl Heel Nederland Bewaren in Mijn Favorieten Fifa 22 (PlayStation 4) € 14,99 Fifa 22 (playstation 4) let op: fifa 22 voor ps4 kan niet gratis worden geüpgraded naar de ps5-versie. Hypermotion is enkel beschikbaar in fifa 22 voor de nieuwe generatie consoles. Ea sports fifa 22, Gebruikt Verzenden Nedgame.nl Heel Nederland Eergisteren Topadvertentie Bewaren in Mijn Favorieten Fifa 22 (PlayStation 4) € 14,99 Details Verzenden Gebruikt Fifa 22 (playstation 4) let op: fifa 22 voor ps4 kan niet gratis worden geüpgraded naar de ps5-versie. Hypermotion is enkel beschikbaar in fifa 22 voo",
     "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/games-sony-playstation-4/a1526334100-fifa-22-playstation-4",
     "asking_price": 14.99,
     "previous_asking_price": null,
@@ -16171,7 +16239,7 @@
   {
     "id": "marktplaats-html:a1513171378",
     "found_at": "2026-11-24T09:47:52.038413+00:00",
-    "last_seen_at": "2026-12-22T15:45:32.503083+00:00",
+    "last_seen_at": "2026-12-22T21:06:27.930587+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -16249,7 +16317,7 @@
   {
     "id": "marktplaats-html:a1534496164",
     "found_at": "2026-11-24T09:47:15.543934+00:00",
-    "last_seen_at": "2026-12-22T15:44:56.336269+00:00",
+    "last_seen_at": "2026-12-22T21:05:49.633460+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -16327,7 +16395,7 @@
   {
     "id": "marktplaats-html:a1045761226",
     "found_at": "2026-11-24T00:07:11.933662+00:00",
-    "last_seen_at": "2026-12-22T15:45:32.502807+00:00",
+    "last_seen_at": "2026-12-22T21:06:27.930374+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -16353,7 +16421,7 @@
   {
     "id": "marktplaats-html:a1512620259",
     "found_at": "2026-11-24T00:07:11.933429+00:00",
-    "last_seen_at": "2026-12-22T15:45:32.502515+00:00",
+    "last_seen_at": "2026-12-22T21:06:27.930157+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -17033,7 +17101,7 @@
   {
     "id": "marktplaats-html:a1512619081",
     "found_at": "2026-11-23T12:23:25.059395+00:00",
-    "last_seen_at": "2026-12-22T15:45:32.501870+00:00",
+    "last_seen_at": "2026-12-22T21:06:27.929682+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -17059,7 +17127,7 @@
   {
     "id": "marktplaats-html:a1512681175",
     "found_at": "2026-11-23T12:23:25.059140+00:00",
-    "last_seen_at": "2026-12-22T15:45:32.502219+00:00",
+    "last_seen_at": "2026-12-22T21:06:27.929945+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -17085,12 +17153,12 @@
   {
     "id": "marktplaats-html:a1519149645",
     "found_at": "2026-11-23T12:23:22.346942+00:00",
-    "last_seen_at": "2026-12-22T15:45:29.758923+00:00",
+    "last_seen_at": "2026-12-22T21:06:25.139955+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
     "title": "JBL Partijhandel Retourgoederen Box met ORIGINELE A Merken",
-    "description": "Bewaren in Mijn Favorieten JBL Partijhandel Retourgoederen Box met ORIGINELE A Merken Jbl retourboxen – unieke mix van hoogwaardige retourproducten! Op zoek naar originele jbl-retourproducten voor wederverkoop? Jouwtech is de enige officiële aanbieder van jbl-retourboxen in noord-europ Verzenden € 756,25 11 dec 26 JouwTech Vierpolders Bewaren in Mijn Favorieten JBL Partijhandel Retourgoederen Box met ORIGINELE A Merken € 756,25 Jbl retourboxen – unieke mix van hoogwaardige retourproducten! Op zoek naar originele jbl-retourproducten voor wederverkoop? Jouwtech is de enige officiële aanbieder van jbl-retourboxen in noord-europ Verzenden JouwTech Vierpolders 11 dec 26 Bewaren in Mijn Favorieten JBL Partijhandel Retourgoederen Box met ORIGINELE A Merken € 756,25 Details Verzenden Overige categorieën Jbl retourboxen – unieke mix van hoogwaardige retourproducten! Op zoek naar originele jbl-ret",
+    "description": "Bewaren in Mijn Favorieten JBL Partijhandel Retourgoederen Box met ORIGINELE A Merken Jbl retourboxen – unieke mix van hoogwaardige retourproducten! Op zoek naar originele jbl-retourproducten voor wederverkoop? Jouwtech is de enige officiële aanbieder van jbl-retourboxen in noord-europ Verzenden € 756,25 Vandaag JouwTech Vierpolders Bewaren in Mijn Favorieten JBL Partijhandel Retourgoederen Box met ORIGINELE A Merken € 756,25 Jbl retourboxen – unieke mix van hoogwaardige retourproducten! Op zoek naar originele jbl-retourproducten voor wederverkoop? Jouwtech is de enige officiële aanbieder van jbl-retourboxen in noord-europ Verzenden JouwTech Vierpolders Vandaag Bewaren in Mijn Favorieten JBL Partijhandel Retourgoederen Box met ORIGINELE A Merken € 756,25 Details Verzenden Overige categorieën Jbl retourboxen – unieke mix van hoogwaardige retourproducten! Op zoek naar originele jbl-retourp",
     "url": "https://www.marktplaats.nl/v/zakelijke-goederen/partijgoederen-en-retail-partijgoederen/a1519149645-jbl-partijhandel-retourgoederen-box-met-originele-a-merken",
     "asking_price": 756.25,
     "previous_asking_price": null,
@@ -17498,7 +17566,7 @@
   {
     "id": "marktplaats-html:a1514475919",
     "found_at": "2026-11-23T03:07:05.862100+00:00",
-    "last_seen_at": "2026-12-22T15:45:24.279503+00:00",
+    "last_seen_at": "2026-12-22T21:06:19.632430+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
@@ -18554,7 +18622,7 @@
   {
     "id": "marktplaats-html:m2468570875",
     "found_at": "2026-11-21T22:04:42.651479+00:00",
-    "last_seen_at": "2026-12-22T15:45:07.292909+00:00",
+    "last_seen_at": "2026-12-22T21:06:02.176457+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -18703,7 +18771,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -19175,12 +19243,12 @@
   {
     "id": "marktplaats-html:a1215170017",
     "found_at": "2026-11-21T16:57:46.328822+00:00",
-    "last_seen_at": "2026-12-22T15:45:13.112787+00:00",
+    "last_seen_at": "2026-12-22T21:06:07.770595+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
     "title": "Verkoop uw Bang en Olufsen op Inkoop-beno.nl",
-    "description": "Bewaren in Mijn Favorieten Verkoop uw Bang en Olufsen op Inkoop-beno.nl Geen gedoe, geen gezeur maar gewoon eenvoudig, veilig en discreet uw bang en olufsen apparatuur verkopen ?. Onze internet site is www.inkoop-beno.nl wij houden het graag eenvoudig, veilig en discreet. Gebruikt Ophalen Zie omschrijving Gisteren Topadvertentie Inkoop-beno.nl Spijkenisse Bewaren in Mijn Favorieten Verkoop uw Bang en Olufsen op Inkoop-beno.nl Zie omschrijving Geen gedoe, geen gezeur maar gewoon eenvoudig, veilig en discreet uw bang en olufsen apparatuur verkopen ?. Onze internet site is www.inkoop-beno.nl wij houden het graag eenvoudig, veilig en discreet. Gebruikt Ophalen Inkoop-beno.nl Spijkenisse Gisteren Topadvertentie Bewaren in Mijn Favorieten Verkoop uw Bang en Olufsen op Inkoop-beno.nl Zie omschrijving Details Ophalen Gebruikt Dvd-speler Microset Geen gedoe, geen gezeur maar gewoon eenvoudig, vei",
+    "description": "Bewaren in Mijn Favorieten Verkoop uw Bang en Olufsen op Inkoop-beno.nl Geen gedoe, geen gezeur maar gewoon eenvoudig, veilig en discreet uw bang en olufsen apparatuur verkopen ?. Onze internet site is www.inkoop-beno.nl wij houden het graag eenvoudig, veilig en discreet. Gebruikt Ophalen Zie omschrijving Vandaag Topadvertentie Inkoop-beno.nl Spijkenisse Bewaren in Mijn Favorieten Verkoop uw Bang en Olufsen op Inkoop-beno.nl Zie omschrijving Geen gedoe, geen gezeur maar gewoon eenvoudig, veilig en discreet uw bang en olufsen apparatuur verkopen ?. Onze internet site is www.inkoop-beno.nl wij houden het graag eenvoudig, veilig en discreet. Gebruikt Ophalen Inkoop-beno.nl Spijkenisse Vandaag Topadvertentie Bewaren in Mijn Favorieten Verkoop uw Bang en Olufsen op Inkoop-beno.nl Zie omschrijving Details Ophalen Gebruikt Dvd-speler Microset Geen gedoe, geen gezeur maar gewoon eenvoudig, veili",
     "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/stereo-sets/a1215170017-verkoop-uw-bang-en-olufsen-op-inkoop-beno-nl",
     "asking_price": null,
     "previous_asking_price": null,
@@ -20770,7 +20838,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -21329,7 +21397,7 @@
   {
     "id": "marktplaats-html:a1493395450",
     "found_at": "2026-11-19T17:13:31.517170+00:00",
-    "last_seen_at": "2026-12-22T15:45:04.753268+00:00",
+    "last_seen_at": "2026-12-22T21:05:59.456492+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
@@ -21480,7 +21548,7 @@
   {
     "id": "marktplaats-html:a1430080515",
     "found_at": "2026-11-19T08:00:31.847453+00:00",
-    "last_seen_at": "2026-12-22T15:45:04.753021+00:00",
+    "last_seen_at": "2026-12-22T21:05:59.456302+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
@@ -21539,7 +21607,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -21629,7 +21697,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -21660,7 +21728,7 @@
   {
     "id": "marktplaats-html:a1528677250",
     "found_at": "2026-11-19T08:00:31.846561+00:00",
-    "last_seen_at": "2026-12-22T15:45:04.752777+00:00",
+    "last_seen_at": "2026-12-22T21:05:59.456073+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
@@ -21719,7 +21787,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -22285,7 +22353,7 @@
   {
     "id": "marktplaats-html:a1519475455",
     "found_at": "2026-11-18T10:20:57.225916+00:00",
-    "last_seen_at": "2026-12-22T15:44:50.511422+00:00",
+    "last_seen_at": "2026-12-22T21:05:42.998766+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -23474,7 +23542,7 @@
   {
     "id": "marktplaats-html:a1515866993",
     "found_at": "2026-11-17T03:10:43.810742+00:00",
-    "last_seen_at": "2026-12-22T15:44:44.810825+00:00",
+    "last_seen_at": "2026-12-22T21:05:36.591145+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -24311,7 +24379,7 @@
   {
     "id": "marktplaats-html:a1500542653",
     "found_at": "2026-11-15T23:34:03.758191+00:00",
-    "last_seen_at": "2026-12-22T15:44:53.416524+00:00",
+    "last_seen_at": "2026-12-22T21:05:46.298137+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -24496,7 +24564,7 @@
   {
     "id": "marktplaats-html:m2466211752",
     "found_at": "2026-11-15T19:45:32.211375+00:00",
-    "last_seen_at": "2026-12-22T15:45:10.092340+00:00",
+    "last_seen_at": "2026-12-22T21:06:05.004526+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -25125,12 +25193,12 @@
   {
     "id": "marktplaats-html:a1527264976",
     "found_at": "2026-11-14T20:30:21.127718+00:00",
-    "last_seen_at": "2026-12-22T15:45:13.113129+00:00",
+    "last_seen_at": "2026-12-22T21:06:07.770845+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
     "title": "Beolab 28 luidsprekers | Bang en Olufsen | summa455",
-    "description": "Bewaren in Mijn Favorieten Beolab 28 luidsprekers | Bang en Olufsen | summa455 Extra openingstijden: woensdag 23 december donderdag 24 december zaterdag 2e kerstdag winkel open van 11 tot 17 uur beolab 28 de meest begeerde b&o luidsprekers van dit moment! Iedere beolab 28 be Zo goed als nieuw Ophalen € 10.950,00 Gisteren Topadvertentie Summa455 B.V. Almere Bewaren in Mijn Favorieten Beolab 28 luidsprekers | Bang en Olufsen | summa455 € 10.950,00 Extra openingstijden: woensdag 23 december donderdag 24 december zaterdag 2e kerstdag winkel open van 11 tot 17 uur beolab 28 de meest begeerde b&o luidsprekers van dit moment! Iedere beolab 28 be Zo goed als nieuw Ophalen Summa455 B.V. Almere Gisteren Topadvertentie Bewaren in Mijn Favorieten Beolab 28 luidsprekers | Bang en Olufsen | summa455 € 10.950,00 Details Ophalen Zo goed als nieuw Overige merken december donderdag 24 december zaterdag 2e",
+    "description": "Bewaren in Mijn Favorieten Beolab 28 luidsprekers | Bang en Olufsen | summa455 Extra openingstijden: woensdag 23 december donderdag 24 december zaterdag 2e kerstdag winkel open van 11 tot 17 uur beolab 28 de meest begeerde b&o luidsprekers van dit moment! Iedere beolab 28 be Zo goed als nieuw Ophalen € 10.950,00 Vandaag Topadvertentie Summa455 B.V. Almere Bewaren in Mijn Favorieten Beolab 28 luidsprekers | Bang en Olufsen | summa455 € 10.950,00 Extra openingstijden: woensdag 23 december donderdag 24 december zaterdag 2e kerstdag winkel open van 11 tot 17 uur beolab 28 de meest begeerde b&o luidsprekers van dit moment! Iedere beolab 28 be Zo goed als nieuw Ophalen Summa455 B.V. Almere Vandaag Topadvertentie Bewaren in Mijn Favorieten Beolab 28 luidsprekers | Bang en Olufsen | summa455 € 10.950,00 Details Ophalen Zo goed als nieuw Overige merken december donderdag 24 december zaterdag 2e k",
     "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/a1527264976-beolab-28-luidsprekers-bang-en-olufsen-summa455",
     "asking_price": 10950.0,
     "previous_asking_price": 11950.0,
@@ -25672,7 +25740,7 @@
   {
     "id": "marktplaats-html:a1528541880",
     "found_at": "2026-11-14T09:26:22.734193+00:00",
-    "last_seen_at": "2026-12-22T15:44:53.415702+00:00",
+    "last_seen_at": "2026-12-22T21:05:46.297727+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -26669,7 +26737,7 @@
   {
     "id": "marktplaats-html:a1523967553",
     "found_at": "2026-11-13T09:59:49.363836+00:00",
-    "last_seen_at": "2026-12-22T15:45:21.385081+00:00",
+    "last_seen_at": "2026-12-22T21:06:16.774982+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -27827,7 +27895,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -29959,7 +30027,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -30370,7 +30438,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -34719,7 +34787,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -35017,7 +35085,7 @@
   {
     "id": "marktplaats-html:a1532449644",
     "found_at": "2026-11-03T09:54:30.252745+00:00",
-    "last_seen_at": "2026-12-22T15:45:21.382514+00:00",
+    "last_seen_at": "2026-12-22T21:06:16.773105+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -38328,7 +38396,7 @@
   {
     "id": "marktplaats-html:a1488283738",
     "found_at": "2026-10-31T05:37:31.537281+00:00",
-    "last_seen_at": "2026-12-14T04:35:31.640738+00:00",
+    "last_seen_at": "2026-12-22T21:05:42.999787+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -38354,7 +38422,7 @@
   {
     "id": "marktplaats-html:a1533320513",
     "found_at": "2026-10-31T00:12:03.005623+00:00",
-    "last_seen_at": "2026-12-22T15:45:21.383186+00:00",
+    "last_seen_at": "2026-12-22T21:06:16.773595+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -39021,7 +39089,7 @@
   {
     "id": "marktplaats-html:a1532348672",
     "found_at": "2026-10-30T19:21:48.229972+00:00",
-    "last_seen_at": "2026-12-22T15:45:21.383850+00:00",
+    "last_seen_at": "2026-12-22T21:06:16.774101+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -39784,7 +39852,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -39874,7 +39942,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -39964,7 +40032,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -41023,7 +41091,7 @@
   {
     "id": "marktplaats-html:a1532645511",
     "found_at": "2026-10-30T19:21:09.402994+00:00",
-    "last_seen_at": "2026-12-22T15:44:42.010144+00:00",
+    "last_seen_at": "2026-12-22T21:05:33.346022+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -42575,7 +42643,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -44489,7 +44557,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -45676,7 +45744,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -53782,7 +53850,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -54389,7 +54457,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -55532,7 +55600,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -56673,7 +56741,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -57788,7 +57856,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -58358,7 +58426,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -58448,7 +58516,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -58994,7 +59062,7 @@
   {
     "id": "marktplaats-html:a1524074867",
     "found_at": "2026-09-19T06:51:28.444080+00:00",
-    "last_seen_at": "2026-12-03T11:04:46.425470+00:00",
+    "last_seen_at": "2026-12-22T21:05:46.298345+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -59421,7 +59489,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -60957,7 +61025,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -61659,7 +61727,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -62710,7 +62778,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -64027,7 +64095,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -64671,7 +64739,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -66578,7 +66646,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -69102,7 +69170,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -70235,7 +70303,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -72069,7 +72137,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 177.99,
+          "low": 178.0,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -72484,62 +72552,6 @@
     "market_profile": {
       "sample_count": 19,
       "median_asking": 250.0
-    },
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
-    "id": "marktplaats-html:m2441417836",
-    "found_at": "2026-09-11T14:42:51.991783+00:00",
-    "last_seen_at": "2026-09-11T15:18:06.332105+00:00",
-    "source": "marktplaats-html",
-    "query": "makita",
-    "category_hint": "Gereedschap",
-    "title": "Makita schroef/boormachine",
-    "description": "Bewaren in Mijn Favorieten Makita schroef/boormachine Makita df457d accu schroef/boormachine 2 standen, traploos met 2 accu's werkt nog goed, veel gebruikt veel boren enzo ontbreken zit in een makkelijke doos. Uit 2017 ik heb een dewalt gekocht, Gebruikt Ophalen of Verzenden Bieden Vandaag Caroline Hilversum Bewaren in Mijn Favorieten Makita schroef/boormachine Bieden Makita df457d accu schroef/boormachine 2 standen, traploos met 2 accu's werkt nog goed, veel gebruikt veel boren enzo ontbreken zit in een makkelijke doos. Uit 2017 ik heb een dewalt gekocht, Gebruikt Ophalen of Verzenden Caroline Hilversum Vandaag Bewaren in Mijn Favorieten Makita schroef/boormachine Bieden Details Ophalen of Verzenden Gebruikt Boormachine Variabele snelheid Makita df457d accu schroef/boormachine 2 standen, traploos met 2 accu's werkt nog goed, veel gebruikt veel boren enzo ontbreken zit in een makkelijke ",
-    "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/gereedschap-boormachines/m2441417836-makita-schroef-boormachine",
-    "asking_price": null,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
-    "promoted": false,
-    "matched_product": "Makita SCHROEF BOORMACHINE",
-    "recognition_confidence": 78,
-    "condition": "goed",
-    "analysis": null,
-    "result_status": "unpriced",
-    "is_deal": false,
-    "exclusion_reason": null,
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
-    "id": "marktplaats-html:m2440664058",
-    "found_at": "2026-09-11T14:14:17.978030+00:00",
-    "last_seen_at": "2026-09-14T23:59:32.339706+00:00",
-    "source": "marktplaats-html",
-    "query": "fluke",
-    "category_hint": "Meetapparatuur",
-    "title": "Multimeter Fluke 87v",
-    "description": "Bewaren in Mijn Favorieten Multimeter Fluke 87v Wegens overkompleet te koop: fluke 87v multimeter, de standaard voor industrie en professional, recent nog ge-ijkt en compleet met meetsnoeren, thermokoppel en hard-case. Bescherm folie zit nog op het Zo goed als nieuw Ophalen of Verzenden Gereserveerd Vandaag Dagtopper Ed van den Berg Termunterzijl Bewaren in Mijn Favorieten Multimeter Fluke 87v Gereserveerd Wegens overkompleet te koop: fluke 87v multimeter, de standaard voor industrie en professional, recent nog ge-ijkt en compleet met meetsnoeren, thermokoppel en hard-case. Bescherm folie zit nog op het Zo goed als nieuw Ophalen of Verzenden Ed van den Berg Termunterzijl Vandaag Dagtopper Bewaren in Mijn Favorieten Multimeter Fluke 87v Gereserveerd Details Ophalen of Verzenden Zo goed als nieuw Multimeter Wegens overkompleet te koop: fluke 87v multimeter, de standaard voor industrie en p",
-    "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/meetapparatuur/m2440664058-multimeter-fluke-87v",
-    "asking_price": null,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
-    "promoted": true,
-    "matched_product": "Fluke 87V",
-    "recognition_confidence": 86,
-    "condition": "zo goed als nieuw",
-    "analysis": null,
-    "result_status": "unpriced",
-    "is_deal": false,
-    "exclusion_reason": null,
-    "market_profile": {
-      "sample_count": 0,
-      "median_asking": null
     },
     "repair": {
       "detected": false
