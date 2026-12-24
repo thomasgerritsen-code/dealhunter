@@ -127582,5 +127582,25 @@
       "asking_low": 245.0,
       "asking_high": 245.0
     }
+  ],
+  "KEF OF HEPTA MAGNAT": [
+    {
+      "at": "2026-12-24T14:25:00.558298+00:00",
+      "sample_count": 1,
+      "median_asking": 350.0,
+      "estimated_resale": 311.5,
+      "asking_low": 350.0,
+      "asking_high": 350.0
+    }
+  ],
+  "JBL CREATURE II 2": [
+    {
+      "at": "2026-12-24T14:25:00.558298+00:00",
+      "sample_count": 1,
+      "median_asking": 50.0,
+      "estimated_resale": 44.5,
+      "asking_low": 50.0,
+      "asking_high": 50.0
+    }
   ]
 }
