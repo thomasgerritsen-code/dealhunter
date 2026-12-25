@@ -3747,10 +3747,10 @@
       "asking_high": 349.0
     },
     {
-      "at": "2026-12-25T00:04:20.465287+00:00",
-      "sample_count": 35,
-      "median_asking": 299.0,
-      "estimated_resale": 266.11,
+      "at": "2026-12-25T23:22:18.623762+00:00",
+      "sample_count": 36,
+      "median_asking": 294.5,
+      "estimated_resale": 262.11,
       "asking_low": 199.99,
       "asking_high": 349.0
     }
@@ -10685,12 +10685,12 @@
       "asking_high": 644.0
     },
     {
-      "at": "2026-12-25T00:04:20.465287+00:00",
-      "sample_count": 14,
-      "median_asking": 522.5,
-      "estimated_resale": 465.03,
+      "at": "2026-12-25T23:22:18.623762+00:00",
+      "sample_count": 15,
+      "median_asking": 495.0,
+      "estimated_resale": 440.55,
       "asking_low": 300.0,
-      "asking_high": 644.0
+      "asking_high": 627.0
     }
   ],
   "JBL LANCER 77": [
