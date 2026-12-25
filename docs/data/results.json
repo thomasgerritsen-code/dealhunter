@@ -1,8 +1,101 @@
 [
   {
+    "id": "marktplaats-html:m2479789280",
+    "found_at": "2026-12-25T00:03:36.373695+00:00",
+    "last_seen_at": "2026-12-25T00:03:36.373695+00:00",
+    "source": "marktplaats-html",
+    "query": "xbox series x",
+    "category_hint": "Spelcomputers",
+    "title": "Xbox Series X 1TB - Nieuwstaat",
+    "description": "Bewaren in Mijn Favorieten Xbox Series X 1TB - Nieuwstaat Refurbished xbox series x 1tb. De console is gerepareerd, volledig gereinigd en voorzien van hoogwaardige nieuwe thermal compounds (van thermal grizzly, beter dan origineel) en volledig getest; inclus Zo goed als nieuw Ophalen of Verzenden € 795,00 Vandaag Dagtopper Tom Delft Bewaren in Mijn Favorieten Xbox Series X 1TB - Nieuwstaat € 795,00 Refurbished xbox series x 1tb. De console is gerepareerd, volledig gereinigd en voorzien van hoogwaardige nieuwe thermal compounds (van thermal grizzly, beter dan origineel) en volledig getest; inclus Zo goed als nieuw Ophalen of Verzenden Tom Delft Vandaag Dagtopper Bewaren in Mijn Favorieten Xbox Series X 1TB - Nieuwstaat € 795,00 Details Ophalen of Verzenden Zo goed als nieuw Xbox Series X Refurbished xbox series x 1tb. De console is gerepareerd, volledig gereinigd en voorzien van hoogwaard",
+    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-xbox-series-x-en-s/m2479789280-xbox-series-x-1tb-nieuwstaat",
+    "asking_price": 795.0,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": "Microsoft Xbox Series X 1TB",
+    "recognition_confidence": 93,
+    "condition": "zo goed als nieuw",
+    "analysis": {
+      "matched_product": "Microsoft Xbox Series X 1TB",
+      "category": "Spelcomputers",
+      "source": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (39 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 39,
+      "asking_price": 795.0,
+      "expected_resale": 524.59,
+      "market_low": 362.61,
+      "market_high": 556.06,
+      "fees": 0.0,
+      "risk_reserve": 11.33,
+      "travel_cost": 0.0,
+      "expected_profit": -281.75,
+      "roi_percent": -35.4,
+      "discount_percent": -51.5,
+      "opening_bid": 339.08,
+      "target_buy_price": 385.32,
+      "max_buy_price": 418.83,
+      "deal_score": 40,
+      "risk_score": 18,
+      "liquidity_score": 87,
+      "confidence_percent": 85,
+      "recognition_confidence_percent": 93,
+      "market_confidence_percent": 77,
+      "verdict": "OVERSLAAN",
+      "recommendation": "NIET INTERESSANT",
+      "risk_reasons": [],
+      "score_breakdown": {
+        "discount": 0,
+        "profit": 0,
+        "roi": 0,
+        "liquidity": 10.4,
+        "confidence": 15.2,
+        "risk_penalty": 3.6
+      },
+      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen."
+    },
+    "result_status": "scored",
+    "is_deal": false,
+    "exclusion_reason": null,
+    "market_profile": {
+      "sample_count": 39,
+      "median_asking": 600.0
+    },
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
+    "id": "marktplaats-html:m2480450637",
+    "found_at": "2026-12-25T00:03:36.373084+00:00",
+    "last_seen_at": "2026-12-25T00:03:36.373084+00:00",
+    "source": "marktplaats-html",
+    "query": "xbox series x",
+    "category_hint": "Spelcomputers",
+    "title": "Xbox Series X 1TB + 2 controllers en games",
+    "description": "Bewaren in Mijn Favorieten Xbox Series X 1TB + 2 controllers en games Te koop aangeboden: een in uitstekende staat verkeerende xbox series x 1tb console. De console werkt perfect en komt compleet met de originele doos, twee controllers (een zwarte en een opvallende groe Zo goed als nieuw Ophalen Bieden Vandaag Dagtopper Herman Leiderdorp Bewaren in Mijn Favorieten Xbox Series X 1TB + 2 controllers en games Bieden Te koop aangeboden: een in uitstekende staat verkeerende xbox series x 1tb console. De console werkt perfect en komt compleet met de originele doos, twee controllers (een zwarte en een opvallende groe Zo goed als nieuw Ophalen Herman Leiderdorp Vandaag Dagtopper Bewaren in Mijn Favorieten Xbox Series X 1TB + 2 controllers en games Bieden Details Ophalen Zo goed als nieuw Xbox Series X Te koop aangeboden: een in uitstekende staat verkeerende xbox series x 1tb console. De console ",
+    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-xbox-series-x-en-s/m2480450637-xbox-series-x-1tb-2-controllers-en-games",
+    "asking_price": null,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": "Microsoft Xbox Series X 1TB",
+    "recognition_confidence": 93,
+    "condition": "zo goed als nieuw",
+    "analysis": null,
+    "result_status": "excluded",
+    "is_deal": false,
+    "exclusion_reason": "Controller/accessoire in plaats van console",
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
     "id": "marktplaats-html:m2479471185",
     "found_at": "2026-12-24T20:04:06.113050+00:00",
-    "last_seen_at": "2026-12-24T20:04:06.113050+00:00",
+    "last_seen_at": "2026-12-25T00:04:05.674606+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
@@ -28,7 +121,7 @@
   {
     "id": "marktplaats-html:m2477717823",
     "found_at": "2026-12-24T20:03:46.891314+00:00",
-    "last_seen_at": "2026-12-24T20:03:46.891314+00:00",
+    "last_seen_at": "2026-12-25T00:03:45.140881+00:00",
     "source": "marktplaats-html",
     "query": "fluke",
     "category_hint": "Meetapparatuur",
@@ -147,7 +240,7 @@
   {
     "id": "marktplaats-html:m2480428820",
     "found_at": "2026-12-24T20:03:31.940249+00:00",
-    "last_seen_at": "2026-12-24T20:03:31.940249+00:00",
+    "last_seen_at": "2026-12-25T00:03:30.370214+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -214,7 +307,7 @@
   {
     "id": "marktplaats-html:m2480343796",
     "found_at": "2026-12-24T14:24:39.213524+00:00",
-    "last_seen_at": "2026-12-24T20:04:00.805254+00:00",
+    "last_seen_at": "2026-12-25T00:03:59.818271+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
@@ -240,12 +333,12 @@
   {
     "id": "marktplaats-html:m2479841741",
     "found_at": "2026-12-24T14:24:36.548194+00:00",
-    "last_seen_at": "2026-12-24T14:24:36.548194+00:00",
+    "last_seen_at": "2026-12-25T00:03:56.415237+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
     "title": "JBL Creature II 2.1 Speaker Systeem - Wit",
-    "description": "Bewaren in Mijn Favorieten JBL Creature II 2.1 Speaker Systeem - Wit Te koop aangeboden: een iconisch jbl creature ii 2.1 Luidsprekersysteem in het wit. Dit unieke en retro speakersysteem bestaat uit een krachtige subwoofer en twee compacte satellietboxen met sfeervoll Gebruikt Ophalen of Verzenden € 50,00 Eergisteren lutz Egmond aan Zee Bewaren in Mijn Favorieten JBL Creature II 2.1 Speaker Systeem - Wit € 50,00 Te koop aangeboden: een iconisch jbl creature ii 2.1 Luidsprekersysteem in het wit. Dit unieke en retro speakersysteem bestaat uit een krachtige subwoofer en twee compacte satellietboxen met sfeervoll Gebruikt Ophalen of Verzenden lutz Egmond aan Zee Eergisteren Bewaren in Mijn Favorieten JBL Creature II 2.1 Speaker Systeem - Wit € 50,00 Details Gebruikt JBL Speakerset Ophalen of Verzenden Te koop aangeboden: een iconisch jbl creature ii 2.1 Luidsprekersysteem in het wit. Dit un",
+    "description": "Bewaren in Mijn Favorieten JBL Creature II 2.1 Speaker Systeem - Wit Te koop aangeboden: een iconisch jbl creature ii 2.1 Luidsprekersysteem in het wit. Dit unieke en retro speakersysteem bestaat uit een krachtige subwoofer en twee compacte satellietboxen met sfeervoll Gebruikt Ophalen of Verzenden € 50,00 22 dec 26 lutz Egmond aan Zee Bewaren in Mijn Favorieten JBL Creature II 2.1 Speaker Systeem - Wit € 50,00 Te koop aangeboden: een iconisch jbl creature ii 2.1 Luidsprekersysteem in het wit. Dit unieke en retro speakersysteem bestaat uit een krachtige subwoofer en twee compacte satellietboxen met sfeervoll Gebruikt Ophalen of Verzenden lutz Egmond aan Zee 22 dec 26 Bewaren in Mijn Favorieten JBL Creature II 2.1 Speaker Systeem - Wit € 50,00 Details Gebruikt JBL Speakerset Ophalen of Verzenden Te koop aangeboden: een iconisch jbl creature ii 2.1 Luidsprekersysteem in het wit. Dit unieke",
     "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2479841741-jbl-creature-ii-2-1-speaker-systeem-wit",
     "asking_price": 50.0,
     "previous_asking_price": null,
@@ -266,12 +359,12 @@
   {
     "id": "marktplaats-html:m2480326699",
     "found_at": "2026-12-24T14:24:28.291955+00:00",
-    "last_seen_at": "2026-12-24T20:03:49.340960+00:00",
+    "last_seen_at": "2026-12-25T00:03:47.931672+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
     "title": "P2220 - Tektronix meet probes 200Mhz",
-    "description": "Bewaren in Mijn Favorieten P2220 - Tektronix meet probes 200Mhz Tektronix meet probes 200mhz model p2220 dit is een courant model probe en wordt nog steeds verkocht. Huidige prijs is ongeveer euro 250,- per stuk. Alleen serieus bieden graag. Geen biedingen per ema Zo goed als nieuw Ophalen of Verzenden Bieden Vandaag Jacobus Hoofddorp Bewaren in Mijn Favorieten P2220 - Tektronix meet probes 200Mhz Bieden Tektronix meet probes 200mhz model p2220 dit is een courant model probe en wordt nog steeds verkocht. Huidige prijs is ongeveer euro 250,- per stuk. Alleen serieus bieden graag. Geen biedingen per ema Zo goed als nieuw Ophalen of Verzenden Jacobus Hoofddorp Vandaag Bewaren in Mijn Favorieten P2220 - Tektronix meet probes 200Mhz Bieden Details Ophalen of Verzenden Zo goed als nieuw Elektriciteit Tektronix meet probes 200mhz model p2220 dit is een courant model probe en wordt nog steeds ve",
+    "description": "Bewaren in Mijn Favorieten P2220 - Tektronix meet probes 200Mhz Tektronix meet probes 200mhz model p2220 dit is een courant model probe en wordt nog steeds verkocht. Huidige prijs is ongeveer euro 250,- per stuk. Alleen serieus bieden graag. Geen biedingen per ema Zo goed als nieuw Ophalen of Verzenden Bieden Gisteren Jacobus Hoofddorp Bewaren in Mijn Favorieten P2220 - Tektronix meet probes 200Mhz Bieden Tektronix meet probes 200mhz model p2220 dit is een courant model probe en wordt nog steeds verkocht. Huidige prijs is ongeveer euro 250,- per stuk. Alleen serieus bieden graag. Geen biedingen per ema Zo goed als nieuw Ophalen of Verzenden Jacobus Hoofddorp Gisteren Bewaren in Mijn Favorieten P2220 - Tektronix meet probes 200Mhz Bieden Details Ophalen of Verzenden Zo goed als nieuw Elektriciteit Tektronix meet probes 200mhz model p2220 dit is een courant model probe en wordt nog steeds ",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/meetapparatuur/m2480326699-p2220-tektronix-meet-probes-200mhz",
     "asking_price": null,
     "previous_asking_price": null,
@@ -292,7 +385,7 @@
   {
     "id": "marktplaats-html:m2470758968",
     "found_at": "2026-12-24T14:24:13.388744+00:00",
-    "last_seen_at": "2026-12-24T20:03:34.629108+00:00",
+    "last_seen_at": "2026-12-25T00:03:33.579588+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -301,7 +394,7 @@
     "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-overige/m2470758968-steam-deck-lcd-512-gb-originele-tas-blauwe-knoppen",
     "asking_price": 395.0,
     "previous_asking_price": 445.0,
-    "price_drop_percent": 11.2,
+    "price_drop_percent": 0.0,
     "promoted": true,
     "matched_product": "Valve Steam Deck LCD 512GB",
     "recognition_confidence": 92,
@@ -318,12 +411,12 @@
   {
     "id": "marktplaats-html:m2480060211",
     "found_at": "2026-12-24T00:40:21.684237+00:00",
-    "last_seen_at": "2026-12-24T20:03:49.341104+00:00",
+    "last_seen_at": "2026-12-25T00:03:47.931915+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
     "title": "Scope probetas Tektronix 465.",
-    "description": "Bewaren in Mijn Favorieten Scope probetas Tektronix 465. Te koop: een scope probetas voor een tektronix 465(b) scope. Deze probetas verkeert in nog hele fraaie staat. Past op meerdere scopes uit de beroemde 400-serie tekscopes, zoals de 465b, de 475, en de Zo goed als nieuw Ophalen of Verzenden € 25,00 Gisteren Chris Oosterbeek Bewaren in Mijn Favorieten Scope probetas Tektronix 465. € 25,00 Te koop: een scope probetas voor een tektronix 465(b) scope. Deze probetas verkeert in nog hele fraaie staat. Past op meerdere scopes uit de beroemde 400-serie tekscopes, zoals de 465b, de 475, en de Zo goed als nieuw Ophalen of Verzenden Chris Oosterbeek Gisteren Bewaren in Mijn Favorieten Scope probetas Tektronix 465. € 25,00 Details Ophalen of Verzenden Zo goed als nieuw Elektriciteit Te koop: een scope probetas voor een tektronix 465(b) scope. Deze probetas verkeert in nog hele fraaie staat. Past",
+    "description": "Bewaren in Mijn Favorieten Scope probetas Tektronix 465. Te koop: een scope probetas voor een tektronix 465(b) scope. Deze probetas verkeert in nog hele fraaie staat. Past op meerdere scopes uit de beroemde 400-serie tekscopes, zoals de 465b, de 475, en de Zo goed als nieuw Ophalen of Verzenden € 25,00 Eergisteren Chris Oosterbeek Bewaren in Mijn Favorieten Scope probetas Tektronix 465. € 25,00 Te koop: een scope probetas voor een tektronix 465(b) scope. Deze probetas verkeert in nog hele fraaie staat. Past op meerdere scopes uit de beroemde 400-serie tekscopes, zoals de 465b, de 475, en de Zo goed als nieuw Ophalen of Verzenden Chris Oosterbeek Eergisteren Bewaren in Mijn Favorieten Scope probetas Tektronix 465. € 25,00 Details Ophalen of Verzenden Zo goed als nieuw Elektriciteit Te koop: een scope probetas voor een tektronix 465(b) scope. Deze probetas verkeert in nog hele fraaie staat",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/meetapparatuur/m2480060211-scope-probetas-tektronix-465",
     "asking_price": 25.0,
     "previous_asking_price": null,
@@ -385,12 +478,12 @@
   {
     "id": "marktplaats-html:m2480085264",
     "found_at": "2026-12-23T20:29:46.721461+00:00",
-    "last_seen_at": "2026-12-24T20:04:06.113497+00:00",
+    "last_seen_at": "2026-12-25T00:04:05.675281+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
     "title": "Tannoy Mercury mxC-M Center Speaker - Dark Oak",
-    "description": "Bewaren in Mijn Favorieten Tannoy Mercury mxC-M Center Speaker - Dark Oak Te koop aangeboden: een nette tannoy mercury mxc-m center speaker in de kleur dark oak. Deze hoogwaardige centerluidspreker zorgt voor heldere dialogen en een uitstekende geluidskwaliteit in je home c Gebruikt Ophalen of Verzenden Bieden Gisteren Michel en Johanna Sappemeer Bewaren in Mijn Favorieten Tannoy Mercury mxC-M Center Speaker - Dark Oak Bieden Te koop aangeboden: een nette tannoy mercury mxc-m center speaker in de kleur dark oak. Deze hoogwaardige centerluidspreker zorgt voor heldere dialogen en een uitstekende geluidskwaliteit in je home c Gebruikt Ophalen of Verzenden Michel en Johanna Sappemeer Gisteren Bewaren in Mijn Favorieten Tannoy Mercury mxC-M Center Speaker - Dark Oak Bieden Details Overige merken Gebruikt Ophalen of Verzenden 60 tot 120 watt Te koop aangeboden: een nette tannoy mercury mxc-m c",
+    "description": "Bewaren in Mijn Favorieten Tannoy Mercury mxC-M Center Speaker - Dark Oak Te koop aangeboden: een nette tannoy mercury mxc-m center speaker in de kleur dark oak. Deze hoogwaardige centerluidspreker zorgt voor heldere dialogen en een uitstekende geluidskwaliteit in je home c Gebruikt Ophalen of Verzenden Bieden Eergisteren Michel en Johanna Sappemeer Bewaren in Mijn Favorieten Tannoy Mercury mxC-M Center Speaker - Dark Oak Bieden Te koop aangeboden: een nette tannoy mercury mxc-m center speaker in de kleur dark oak. Deze hoogwaardige centerluidspreker zorgt voor heldere dialogen en een uitstekende geluidskwaliteit in je home c Gebruikt Ophalen of Verzenden Michel en Johanna Sappemeer Eergisteren Bewaren in Mijn Favorieten Tannoy Mercury mxC-M Center Speaker - Dark Oak Bieden Details Overige merken Gebruikt Ophalen of Verzenden 60 tot 120 watt Te koop aangeboden: een nette tannoy mercury m",
     "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2480085264-tannoy-mercury-mxc-m-center-speaker-dark-oak",
     "asking_price": null,
     "previous_asking_price": null,
@@ -411,12 +504,12 @@
   {
     "id": "marktplaats-html:m2479788249",
     "found_at": "2026-12-23T20:29:30.188221+00:00",
-    "last_seen_at": "2026-12-24T20:03:49.340798+00:00",
+    "last_seen_at": "2026-12-25T00:03:47.932193+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
     "title": "Tektronix TM 503 testapparatuur met modules en Type 191",
-    "description": "Bewaren in Mijn Favorieten Tektronix TM 503 testapparatuur met modules en Type 191 Te koop aangeboden: een professionele set vintage test- en meetapparatuur van het merk tektronix. De set bestaat uit een tektronix tm 503 power module met daarin diverse modules zoals de dm 501 digita Gebruikt Ophalen of Verzenden Bieden Eergisteren Ywan Maldegem Heerenveen Bewaren in Mijn Favorieten Tektronix TM 503 testapparatuur met modules en Type 191 Bieden Te koop aangeboden: een professionele set vintage test- en meetapparatuur van het merk tektronix. De set bestaat uit een tektronix tm 503 power module met daarin diverse modules zoals de dm 501 digita Gebruikt Ophalen of Verzenden Ywan Maldegem Heerenveen Eergisteren Bewaren in Mijn Favorieten Tektronix TM 503 testapparatuur met modules en Type 191 Bieden Details Ophalen of Verzenden Gebruikt Te koop aangeboden: een professionele set vintage test- ",
+    "description": "Bewaren in Mijn Favorieten Tektronix TM 503 testapparatuur met modules en Type 191 Te koop aangeboden: een professionele set vintage test- en meetapparatuur van het merk tektronix. De set bestaat uit een tektronix tm 503 power module met daarin diverse modules zoals de dm 501 digita Gebruikt Ophalen of Verzenden Bieden 22 dec 26 Ywan Maldegem Heerenveen Bewaren in Mijn Favorieten Tektronix TM 503 testapparatuur met modules en Type 191 Bieden Te koop aangeboden: een professionele set vintage test- en meetapparatuur van het merk tektronix. De set bestaat uit een tektronix tm 503 power module met daarin diverse modules zoals de dm 501 digita Gebruikt Ophalen of Verzenden Ywan Maldegem Heerenveen 22 dec 26 Bewaren in Mijn Favorieten Tektronix TM 503 testapparatuur met modules en Type 191 Bieden Details Ophalen of Verzenden Gebruikt Te koop aangeboden: een professionele set vintage test- en m",
     "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/elektronica-componenten/m2479788249-tektronix-tm-503-testapparatuur-met-modules-en-type-191",
     "asking_price": null,
     "previous_asking_price": null,
@@ -599,7 +692,7 @@
   {
     "id": "marktplaats-html:a1504361788",
     "found_at": "2026-12-23T14:59:33.335843+00:00",
-    "last_seen_at": "2026-12-24T20:03:31.939181+00:00",
+    "last_seen_at": "2026-12-25T00:03:30.368357+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -708,12 +801,12 @@
   {
     "id": "marktplaats-html:m2479786758",
     "found_at": "2026-12-22T21:05:55.615927+00:00",
-    "last_seen_at": "2026-12-24T20:03:49.340648+00:00",
+    "last_seen_at": "2026-12-25T00:03:47.931410+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
     "title": "Tektronix Transistor Checker",
-    "description": "Bewaren in Mijn Favorieten Tektronix Transistor Checker Vintage tektronix transistor checker in gebruikt maar nette staat. Een prachtig meetinstrument en verzamelobject voor de elektronica-liefhebber of liefhebber van retro meetapparatuur. Apparaat is voor Gebruikt Ophalen of Verzenden Bieden Eergisteren Ywan Maldegem Heerenveen Bewaren in Mijn Favorieten Tektronix Transistor Checker Bieden Vintage tektronix transistor checker in gebruikt maar nette staat. Een prachtig meetinstrument en verzamelobject voor de elektronica-liefhebber of liefhebber van retro meetapparatuur. Apparaat is voor Gebruikt Ophalen of Verzenden Ywan Maldegem Heerenveen Eergisteren Bewaren in Mijn Favorieten Tektronix Transistor Checker Bieden Details Ophalen of Verzenden Gebruikt maar nette staat. Een prachtig meetinstrument en verzamelobject voor de elektronica-liefhebber of liefhebber van retro meetapparatuur. Ap",
+    "description": "Bewaren in Mijn Favorieten Tektronix Transistor Checker Vintage tektronix transistor checker in gebruikt maar nette staat. Een prachtig meetinstrument en verzamelobject voor de elektronica-liefhebber of liefhebber van retro meetapparatuur. Apparaat is voor Gebruikt Ophalen of Verzenden Bieden 22 dec 26 Ywan Maldegem Heerenveen Bewaren in Mijn Favorieten Tektronix Transistor Checker Bieden Vintage tektronix transistor checker in gebruikt maar nette staat. Een prachtig meetinstrument en verzamelobject voor de elektronica-liefhebber of liefhebber van retro meetapparatuur. Apparaat is voor Gebruikt Ophalen of Verzenden Ywan Maldegem Heerenveen 22 dec 26 Bewaren in Mijn Favorieten Tektronix Transistor Checker Bieden Details Ophalen of Verzenden Gebruikt maar nette staat. Een prachtig meetinstrument en verzamelobject voor de elektronica-liefhebber of liefhebber van retro meetapparatuur. Appara",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/meetapparatuur/m2479786758-tektronix-transistor-checker",
     "asking_price": null,
     "previous_asking_price": null,
@@ -734,12 +827,12 @@
   {
     "id": "marktplaats-html:m2479658270",
     "found_at": "2026-12-22T15:45:18.491247+00:00",
-    "last_seen_at": "2026-12-24T20:04:06.113868+00:00",
+    "last_seen_at": "2026-12-25T00:04:05.675923+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
     "title": "Tannoy Mercury mC B/Eye – Center",
-    "description": "Bewaren in Mijn Favorieten Tannoy Mercury mC B/Eye – Center Tannoy mercury mc b/eye – center luidspreker – goede staat te koop aangeboden: een mooie tannoy mercury mc b/eye centerluidspreker. Deze tannoy is een degelijke en kwalitatief goede centerluidspreker Gebruikt Ophalen Bieden Eergisteren sanderkristalijn Arnhem Bewaren in Mijn Favorieten Tannoy Mercury mC B/Eye – Center Bieden Tannoy mercury mc b/eye – center luidspreker – goede staat te koop aangeboden: een mooie tannoy mercury mc b/eye centerluidspreker. Deze tannoy is een degelijke en kwalitatief goede centerluidspreker Gebruikt Ophalen sanderkristalijn Arnhem Eergisteren Bewaren in Mijn Favorieten Tannoy Mercury mC B/Eye – Center Bieden Details Ophalen Gebruikt Center speaker Overige merken Tannoy mercury mc b/eye – center luidspreker – goede staat te koop aangeboden: een mooie tannoy mercury mc b/eye centerluidspreker. Deze t",
+    "description": "Bewaren in Mijn Favorieten Tannoy Mercury mC B/Eye – Center Tannoy mercury mc b/eye – center luidspreker – goede staat te koop aangeboden: een mooie tannoy mercury mc b/eye centerluidspreker. Deze tannoy is een degelijke en kwalitatief goede centerluidspreker Gebruikt Ophalen Bieden 22 dec 26 sanderkristalijn Arnhem Bewaren in Mijn Favorieten Tannoy Mercury mC B/Eye – Center Bieden Tannoy mercury mc b/eye – center luidspreker – goede staat te koop aangeboden: een mooie tannoy mercury mc b/eye centerluidspreker. Deze tannoy is een degelijke en kwalitatief goede centerluidspreker Gebruikt Ophalen sanderkristalijn Arnhem 22 dec 26 Bewaren in Mijn Favorieten Tannoy Mercury mC B/Eye – Center Bieden Details Ophalen Gebruikt Center speaker Overige merken Tannoy mercury mc b/eye – center luidspreker – goede staat te koop aangeboden: een mooie tannoy mercury mc b/eye centerluidspreker. Deze tanno",
     "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2479658270-tannoy-mercury-mc-b-eye-center",
     "asking_price": null,
     "previous_asking_price": null,
@@ -760,12 +853,12 @@
   {
     "id": "marktplaats-html:m2479669531",
     "found_at": "2026-12-22T15:45:15.759784+00:00",
-    "last_seen_at": "2026-12-24T20:04:03.517960+00:00",
+    "last_seen_at": "2026-12-25T00:04:02.723582+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
     "title": "Unieke KEF Cresta MKII Vintage Speakers (Augustus 1972)",
-    "description": "Bewaren in Mijn Favorieten Unieke KEF Cresta MKII Vintage Speakers (Augustus 1972) Klassieke set kef cresta mkii luidsprekers, geproduceerd in augustus 1972 in maidstone, engeland (specificatie no. 1020) Deze vintage hifi-speakers verkeren in gebruikte staat en zijn voorzien van de Gebruikt Ophalen € 245,00 Eergisteren Kringloop Malden Malden Bewaren in Mijn Favorieten Unieke KEF Cresta MKII Vintage Speakers (Augustus 1972) € 245,00 Klassieke set kef cresta mkii luidsprekers, geproduceerd in augustus 1972 in maidstone, engeland (specificatie no. 1020) Deze vintage hifi-speakers verkeren in gebruikte staat en zijn voorzien van de Gebruikt Ophalen Kringloop Malden Malden Eergisteren Bewaren in Mijn Favorieten Unieke KEF Cresta MKII Vintage Speakers (Augustus 1972) € 245,00 Details Ophalen Gebruikt KEF Klassieke set kef cresta mkii luidsprekers, geproduceerd in augustus 1972 in maidstone, e",
+    "description": "Bewaren in Mijn Favorieten Unieke KEF Cresta MKII Vintage Speakers (Augustus 1972) Klassieke set kef cresta mkii luidsprekers, geproduceerd in augustus 1972 in maidstone, engeland (specificatie no. 1020) Deze vintage hifi-speakers verkeren in gebruikte staat en zijn voorzien van de Gebruikt Ophalen € 245,00 22 dec 26 Kringloop Malden Malden Bewaren in Mijn Favorieten Unieke KEF Cresta MKII Vintage Speakers (Augustus 1972) € 245,00 Klassieke set kef cresta mkii luidsprekers, geproduceerd in augustus 1972 in maidstone, engeland (specificatie no. 1020) Deze vintage hifi-speakers verkeren in gebruikte staat en zijn voorzien van de Gebruikt Ophalen Kringloop Malden Malden 22 dec 26 Bewaren in Mijn Favorieten Unieke KEF Cresta MKII Vintage Speakers (Augustus 1972) € 245,00 Details Ophalen Gebruikt KEF Klassieke set kef cresta mkii luidsprekers, geproduceerd in augustus 1972 in maidstone, engel",
     "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2479669531-unieke-kef-cresta-mkii-vintage-speakers-augustus-1972",
     "asking_price": 245.0,
     "previous_asking_price": null,
@@ -812,12 +905,12 @@
   {
     "id": "marktplaats-html:m2479769940",
     "found_at": "2026-12-22T15:45:01.949925+00:00",
-    "last_seen_at": "2026-12-24T20:03:49.340438+00:00",
+    "last_seen_at": "2026-12-25T00:03:47.931123+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
     "title": "Tektronix 475 Oscilloscoop Professioneel VintageMeetapparaat",
-    "description": "Bewaren in Mijn Favorieten Tektronix 475 Oscilloscoop Professioneel VintageMeetapparaat Te koop aangeboden: originele tektronix 475 oscilloscoop. Professioneel analoog meetapparaat, vroeger veel gebruikt in elektronica- en technische werkplaatsen. Het apparaat beschikt over: tektronix mo Zo goed als nieuw Ophalen of Verzenden Bieden Eergisteren Ywan Maldegem Heerenveen Bewaren in Mijn Favorieten Tektronix 475 Oscilloscoop Professioneel VintageMeetapparaat Bieden Te koop aangeboden: originele tektronix 475 oscilloscoop. Professioneel analoog meetapparaat, vroeger veel gebruikt in elektronica- en technische werkplaatsen. Het apparaat beschikt over: tektronix mo Zo goed als nieuw Ophalen of Verzenden Ywan Maldegem Heerenveen Eergisteren Bewaren in Mijn Favorieten Tektronix 475 Oscilloscoop Professioneel VintageMeetapparaat Bieden Details Ophalen of Verzenden Zo goed als nieuw Te koop aangeb",
+    "description": "Bewaren in Mijn Favorieten Tektronix 475 Oscilloscoop Professioneel VintageMeetapparaat Te koop aangeboden: originele tektronix 475 oscilloscoop. Professioneel analoog meetapparaat, vroeger veel gebruikt in elektronica- en technische werkplaatsen. Het apparaat beschikt over: tektronix mo Zo goed als nieuw Ophalen of Verzenden Bieden 22 dec 26 Ywan Maldegem Heerenveen Bewaren in Mijn Favorieten Tektronix 475 Oscilloscoop Professioneel VintageMeetapparaat Bieden Te koop aangeboden: originele tektronix 475 oscilloscoop. Professioneel analoog meetapparaat, vroeger veel gebruikt in elektronica- en technische werkplaatsen. Het apparaat beschikt over: tektronix mo Zo goed als nieuw Ophalen of Verzenden Ywan Maldegem Heerenveen 22 dec 26 Bewaren in Mijn Favorieten Tektronix 475 Oscilloscoop Professioneel VintageMeetapparaat Bieden Details Ophalen of Verzenden Zo goed als nieuw Te koop aangeboden",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/meetapparatuur/m2479769940-tektronix-475-oscilloscoop-professioneel-vintagemeetapparaat",
     "asking_price": null,
     "previous_asking_price": null,
@@ -985,7 +1078,7 @@
   {
     "id": "marktplaats-html:m2479509490",
     "found_at": "2026-12-22T01:45:18.966351+00:00",
-    "last_seen_at": "2026-12-24T20:03:58.177831+00:00",
+    "last_seen_at": "2026-12-25T00:03:56.414236+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -1067,12 +1160,12 @@
   {
     "id": "marktplaats-html:m2479360984",
     "found_at": "2026-12-21T19:29:02.348032+00:00",
-    "last_seen_at": "2026-12-24T20:04:03.518852+00:00",
+    "last_seen_at": "2026-12-25T00:04:02.724986+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
     "title": "KEF C85 Vintage Vloerstaande Luidsprekers - Uni-Q Techniek",
-    "description": "Bewaren in Mijn Favorieten KEF C85 Vintage Vloerstaande Luidsprekers - Uni-Q Techniek Te koop aangeboden: een prachtige set vintage kef c85 vloerstaande luidsprekers voorzien van de befaamde uni-q technologie. De luidsprekers klinken absoluut fantastisch en de conussen en uni-q drivers Gebruikt Ophalen Bieden Vandaag Boy Megens Eindhoven Bewaren in Mijn Favorieten KEF C85 Vintage Vloerstaande Luidsprekers - Uni-Q Techniek Bieden Te koop aangeboden: een prachtige set vintage kef c85 vloerstaande luidsprekers voorzien van de befaamde uni-q technologie. De luidsprekers klinken absoluut fantastisch en de conussen en uni-q drivers Gebruikt Ophalen Boy Megens Eindhoven Vandaag Bewaren in Mijn Favorieten KEF C85 Vintage Vloerstaande Luidsprekers - Uni-Q Techniek Bieden Details Vloerstaande luidspreker Gebruikt KEF Ophalen Te koop aangeboden: een prachtige set vintage kef c85 vloerstaande luidsp",
+    "description": "Bewaren in Mijn Favorieten KEF C85 Vintage Vloerstaande Luidsprekers - Uni-Q Techniek Te koop aangeboden: een prachtige set vintage kef c85 vloerstaande luidsprekers voorzien van de befaamde uni-q technologie. De luidsprekers klinken absoluut fantastisch en de conussen en uni-q drivers Gebruikt Ophalen Bieden Gisteren Boy Megens Eindhoven Bewaren in Mijn Favorieten KEF C85 Vintage Vloerstaande Luidsprekers - Uni-Q Techniek Bieden Te koop aangeboden: een prachtige set vintage kef c85 vloerstaande luidsprekers voorzien van de befaamde uni-q technologie. De luidsprekers klinken absoluut fantastisch en de conussen en uni-q drivers Gebruikt Ophalen Boy Megens Eindhoven Gisteren Bewaren in Mijn Favorieten KEF C85 Vintage Vloerstaande Luidsprekers - Uni-Q Techniek Bieden Details Vloerstaande luidspreker Gebruikt KEF Ophalen Te koop aangeboden: een prachtige set vintage kef c85 vloerstaande luid",
     "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2479360984-kef-c85-vintage-vloerstaande-luidsprekers-uni-q-techniek",
     "asking_price": null,
     "previous_asking_price": null,
@@ -1093,7 +1186,7 @@
   {
     "id": "marktplaats-html:m2479277391",
     "found_at": "2026-12-21T19:29:02.346597+00:00",
-    "last_seen_at": "2026-12-24T20:04:03.518631+00:00",
+    "last_seen_at": "2026-12-25T00:04:02.724644+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -1204,7 +1297,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -1462,7 +1555,7 @@
   {
     "id": "marktplaats-html:m2479252975",
     "found_at": "2026-12-21T09:43:04.137915+00:00",
-    "last_seen_at": "2026-12-24T20:03:31.939881+00:00",
+    "last_seen_at": "2026-12-25T00:03:30.369596+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -1529,7 +1622,7 @@
   {
     "id": "marktplaats-html:a1535399152",
     "found_at": "2026-12-21T09:43:04.137553+00:00",
-    "last_seen_at": "2026-12-24T20:03:31.939515+00:00",
+    "last_seen_at": "2026-12-25T00:03:30.368942+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -1804,7 +1897,7 @@
   {
     "id": "marktplaats-html:m2478851390",
     "found_at": "2026-12-20T12:52:42.087759+00:00",
-    "last_seen_at": "2026-12-24T20:03:58.178228+00:00",
+    "last_seen_at": "2026-12-25T00:03:56.414911+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -2124,7 +2217,7 @@
   {
     "id": "marktplaats-html:m2467353347",
     "found_at": "2026-12-19T19:44:07.037385+00:00",
-    "last_seen_at": "2026-12-24T20:04:00.805426+00:00",
+    "last_seen_at": "2026-12-25T00:03:59.818584+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
@@ -2472,7 +2565,7 @@
   {
     "id": "marktplaats-html:m2478566151",
     "found_at": "2026-12-19T11:40:27.973473+00:00",
-    "last_seen_at": "2026-12-24T20:04:03.518244+00:00",
+    "last_seen_at": "2026-12-25T00:04:02.723973+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -2593,7 +2686,7 @@
   {
     "id": "marktplaats-html:m2478469418",
     "found_at": "2026-12-19T05:58:53.862857+00:00",
-    "last_seen_at": "2026-12-24T20:03:55.426989+00:00",
+    "last_seen_at": "2026-12-25T00:03:53.196498+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -2880,7 +2973,7 @@
   {
     "id": "marktplaats-html:a1535332252",
     "found_at": "2026-12-18T18:01:36.908000+00:00",
-    "last_seen_at": "2026-12-24T20:03:29.249890+00:00",
+    "last_seen_at": "2026-12-25T00:03:27.468463+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -3089,7 +3182,7 @@
   {
     "id": "marktplaats-html:a1529222601",
     "found_at": "2026-12-18T13:01:34.532070+00:00",
-    "last_seen_at": "2026-12-24T20:03:34.628728+00:00",
+    "last_seen_at": "2026-12-25T00:03:33.578881+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -3422,7 +3515,7 @@
   {
     "id": "marktplaats-html:a1535499259",
     "found_at": "2026-12-17T17:46:36.009319+00:00",
-    "last_seen_at": "2026-12-24T20:03:29.249513+00:00",
+    "last_seen_at": "2026-12-25T00:03:27.467846+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -3474,7 +3567,7 @@
   {
     "id": "marktplaats-html:m2477483767",
     "found_at": "2026-12-17T11:56:03.446907+00:00",
-    "last_seen_at": "2026-12-24T20:03:52.516547+00:00",
+    "last_seen_at": "2026-12-25T00:03:50.714075+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
@@ -3533,7 +3626,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -3752,12 +3845,12 @@
   {
     "id": "marktplaats-html:m2472310273",
     "found_at": "2026-12-17T00:06:51.313649+00:00",
-    "last_seen_at": "2026-12-24T20:04:14.156107+00:00",
+    "last_seen_at": "2026-12-25T00:04:14.134259+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
     "title": "fluke t5-1000 benning duspol",
-    "description": "Bewaren in Mijn Favorieten fluke t5-1000 benning duspol, elektrische tester Let op ! Sommige met markeringen of graveringen en gebruiksporen!! Op volgorde fotos -t5-1000 goedwerkend 135,- -t5-1000 met breuk in snoer (ohm meting heeft kuren) als defect verkocht 50,- -benning d Gebruikt Ophalen of Verzenden Zie omschrijving Eergisteren Tme Ho Goor Bewaren in Mijn Favorieten fluke t5-1000 benning duspol, elektrische tester Zie omschrijving Let op ! Sommige met markeringen of graveringen en gebruiksporen!! Op volgorde fotos -t5-1000 goedwerkend 135,- -t5-1000 met breuk in snoer (ohm meting heeft kuren) als defect verkocht 50,- -benning d Gebruikt Ophalen of Verzenden Tme Ho Goor Eergisteren Bewaren in Mijn Favorieten fluke t5-1000 benning duspol, elektrische tester Zie omschrijving Details Gebruikt Ophalen of Verzenden Let op ! Sommige met markeringen of graveringen en gebruiksporen!! Op vol",
+    "description": "Bewaren in Mijn Favorieten fluke t5-1000 benning duspol, elektrische tester Let op ! Sommige met markeringen of graveringen en gebruiksporen!! Op volgorde fotos -t5-1000 goedwerkend 135,- -t5-1000 met breuk in snoer (ohm meting heeft kuren) als defect verkocht 50,- -benning d Gebruikt Ophalen of Verzenden Zie omschrijving 22 dec 26 Tme Ho Goor Bewaren in Mijn Favorieten fluke t5-1000 benning duspol, elektrische tester Zie omschrijving Let op ! Sommige met markeringen of graveringen en gebruiksporen!! Op volgorde fotos -t5-1000 goedwerkend 135,- -t5-1000 met breuk in snoer (ohm meting heeft kuren) als defect verkocht 50,- -benning d Gebruikt Ophalen of Verzenden Tme Ho Goor 22 dec 26 Bewaren in Mijn Favorieten fluke t5-1000 benning duspol, elektrische tester Zie omschrijving Details Gebruikt Ophalen of Verzenden Let op ! Sommige met markeringen of graveringen en gebruiksporen!! Op volgord",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/meetapparatuur/m2472310273-fluke-t5-1000-benning-duspol-elektrische-tester",
     "asking_price": null,
     "previous_asking_price": null,
@@ -3792,7 +3885,7 @@
   {
     "id": "marktplaats-html:m2477770288",
     "found_at": "2026-12-17T00:06:40.550721+00:00",
-    "last_seen_at": "2026-12-24T20:04:03.518440+00:00",
+    "last_seen_at": "2026-12-25T00:04:02.724299+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -4160,7 +4253,7 @@
   {
     "id": "marktplaats-html:a1527672640",
     "found_at": "2026-12-16T18:14:08.488365+00:00",
-    "last_seen_at": "2026-12-24T20:03:43.498313+00:00",
+    "last_seen_at": "2026-12-25T00:03:42.477328+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -4186,7 +4279,7 @@
   {
     "id": "marktplaats-html:a1535336402",
     "found_at": "2026-12-16T18:14:08.487459+00:00",
-    "last_seen_at": "2026-12-24T14:24:22.609329+00:00",
+    "last_seen_at": "2026-12-25T00:03:42.476401+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -4290,7 +4383,7 @@
   {
     "id": "marktplaats-html:a1535536404",
     "found_at": "2026-12-16T18:14:02.128942+00:00",
-    "last_seen_at": "2026-12-24T14:24:16.319551+00:00",
+    "last_seen_at": "2026-12-25T00:03:36.371761+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -4450,7 +4543,7 @@
   {
     "id": "marktplaats-html:a1535297395",
     "found_at": "2026-12-16T18:13:58.501049+00:00",
-    "last_seen_at": "2026-12-24T20:03:34.628282+00:00",
+    "last_seen_at": "2026-12-25T00:03:33.578068+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -4621,7 +4714,7 @@
   {
     "id": "marktplaats-html:a1534238912",
     "found_at": "2026-12-16T18:13:51.938180+00:00",
-    "last_seen_at": "2026-12-24T20:03:29.248686+00:00",
+    "last_seen_at": "2026-12-25T00:03:27.465013+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -4798,7 +4891,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -4855,7 +4948,7 @@
   {
     "id": "marktplaats-html:m2474386511",
     "found_at": "2026-12-15T15:41:55.493752+00:00",
-    "last_seen_at": "2026-12-24T20:03:34.629580+00:00",
+    "last_seen_at": "2026-12-25T00:03:33.580387+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -4907,7 +5000,7 @@
   {
     "id": "marktplaats-html:m2476093413",
     "found_at": "2026-12-14T21:36:04.611867+00:00",
-    "last_seen_at": "2026-12-24T20:04:17.244874+00:00",
+    "last_seen_at": "2026-12-25T00:04:16.815952+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
@@ -4949,12 +5042,12 @@
   {
     "id": "marktplaats-html:a1535256709",
     "found_at": "2026-12-14T21:36:04.611557+00:00",
-    "last_seen_at": "2026-12-24T20:04:17.244698+00:00",
+    "last_seen_at": "2026-12-25T00:04:16.815645+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
     "title": "JBL Grip Squad Bluetooth Luidspreker | Nette Staat",
-    "description": "Bewaren in Mijn Favorieten JBL Grip Squad Bluetooth Luidspreker | Nette Staat Jbl grip squad bluetooth luidspreker | nette staat - nette staat - bluetooth - incl. Laadkabel usb c - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en Nieuw Ophalen of Verzenden € 44,99 Eergisteren Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten JBL Grip Squad Bluetooth Luidspreker | Nette Staat € 44,99 Jbl grip squad bluetooth luidspreker | nette staat - nette staat - bluetooth - incl. Laadkabel usb c - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen Eergisteren Topadvertentie Bewaren in Mijn Favorieten JBL Grip Squad Bluetooth Luidspreker | Nette Staat € 44,99 Details Ophalen of Verzenden Nieuw Jbl grip squad bluetooth luidspre",
+    "description": "Bewaren in Mijn Favorieten JBL Grip Squad Bluetooth Luidspreker | Nette Staat Jbl grip squad bluetooth luidspreker | nette staat - nette staat - bluetooth - incl. Laadkabel usb c - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en Nieuw Ophalen of Verzenden € 44,99 22 dec 26 Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten JBL Grip Squad Bluetooth Luidspreker | Nette Staat € 44,99 Jbl grip squad bluetooth luidspreker | nette staat - nette staat - bluetooth - incl. Laadkabel usb c - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen 22 dec 26 Topadvertentie Bewaren in Mijn Favorieten JBL Grip Squad Bluetooth Luidspreker | Nette Staat € 44,99 Details Ophalen of Verzenden Nieuw Jbl grip squad bluetooth luidspreker ",
     "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/a1535256709-jbl-grip-squad-bluetooth-luidspreker-nette-staat",
     "asking_price": 44.99,
     "previous_asking_price": null,
@@ -4975,12 +5068,12 @@
   {
     "id": "marktplaats-html:a1535256620",
     "found_at": "2026-12-14T21:35:59.053173+00:00",
-    "last_seen_at": "2026-12-24T20:04:11.418044+00:00",
+    "last_seen_at": "2026-12-25T00:04:11.565872+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
     "title": "Festool  ETS 125 EQ plus Excenterschuurmachine | Nette Staat",
-    "description": "Bewaren in Mijn Favorieten Festool  ETS 125 EQ plus Excenterschuurmachine | Nette Staat Festool ets 125 eq plus excenterschuurmachine | nette staat - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie op al onze producten geven wij 3 maanden gar Nieuw Ophalen of Verzenden € 349,99 Vandaag Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Festool  ETS 125 EQ plus Excenterschuurmachine | Nette Staat € 349,99 Festool ets 125 eq plus excenterschuurmachine | nette staat - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie op al onze producten geven wij 3 maanden gar Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen Vandaag Topadvertentie Bewaren in Mijn Favorieten Festool  ETS 125 EQ plus Excenterschuurmachine | Nette Staat € 349,99 Details Ophalen of Verzenden Nieuw Festool ",
+    "description": "Bewaren in Mijn Favorieten Festool  ETS 125 EQ plus Excenterschuurmachine | Nette Staat Festool ets 125 eq plus excenterschuurmachine | nette staat - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie op al onze producten geven wij 3 maanden gar Nieuw Ophalen of Verzenden € 349,99 Gisteren Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Festool  ETS 125 EQ plus Excenterschuurmachine | Nette Staat € 349,99 Festool ets 125 eq plus excenterschuurmachine | nette staat - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie op al onze producten geven wij 3 maanden gar Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen Gisteren Topadvertentie Bewaren in Mijn Favorieten Festool  ETS 125 EQ plus Excenterschuurmachine | Nette Staat € 349,99 Details Ophalen of Verzenden Nieuw Festoo",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/gereedschap-schuurmachines/a1535256620-festool-ets-125-eq-plus-excenterschuurmachine-nette-staat",
     "asking_price": 349.99,
     "previous_asking_price": null,
@@ -5001,12 +5094,12 @@
   {
     "id": "marktplaats-html:a1535256526",
     "found_at": "2026-12-14T21:35:59.052845+00:00",
-    "last_seen_at": "2026-12-24T20:04:11.417872+00:00",
+    "last_seen_at": "2026-12-25T00:04:11.565574+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
     "title": "Festool OFK 500 Q plus Kantenfrees | Nette Staat",
-    "description": "Bewaren in Mijn Favorieten Festool OFK 500 Q plus Kantenfrees | Nette Staat Festool ofk 500 q plus kantenfrees | nette staat - nette staat- 450w- incl. Koffer - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie Nieuw Ophalen of Verzenden € 289,99 Vandaag Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Festool OFK 500 Q plus Kantenfrees | Nette Staat € 289,99 Festool ofk 500 q plus kantenfrees | nette staat - nette staat- 450w- incl. Koffer - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen Vandaag Topadvertentie Bewaren in Mijn Favorieten Festool OFK 500 Q plus Kantenfrees | Nette Staat € 289,99 Details Ophalen of Verzenden Nieuw Festool ofk 500 q plus kantenfrees | nette sta",
+    "description": "Bewaren in Mijn Favorieten Festool OFK 500 Q plus Kantenfrees | Nette Staat Festool ofk 500 q plus kantenfrees | nette staat - nette staat- 450w- incl. Koffer - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie Nieuw Ophalen of Verzenden € 289,99 Gisteren Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Festool OFK 500 Q plus Kantenfrees | Nette Staat € 289,99 Festool ofk 500 q plus kantenfrees | nette staat - nette staat- 450w- incl. Koffer - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen Gisteren Topadvertentie Bewaren in Mijn Favorieten Festool OFK 500 Q plus Kantenfrees | Nette Staat € 289,99 Details Ophalen of Verzenden Nieuw Festool ofk 500 q plus kantenfrees | nette s",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/gereedschap-freesmachines/a1535256526-festool-ofk-500-q-plus-kantenfrees-nette-staat",
     "asking_price": 289.99,
     "previous_asking_price": 299.99,
@@ -5190,7 +5283,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -5600,7 +5693,7 @@
   {
     "id": "marktplaats-html:m2476608585",
     "found_at": "2026-12-13T13:36:57.548268+00:00",
-    "last_seen_at": "2026-12-24T20:03:55.427154+00:00",
+    "last_seen_at": "2026-12-25T00:03:53.196771+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -5690,7 +5783,7 @@
   {
     "id": "marktplaats-html:a1533737914",
     "found_at": "2026-12-13T13:36:43.377988+00:00",
-    "last_seen_at": "2026-12-24T20:03:40.392312+00:00",
+    "last_seen_at": "2026-12-25T00:03:39.044186+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -5820,12 +5913,12 @@
   {
     "id": "marktplaats-html:m2462659362",
     "found_at": "2026-12-12T08:23:35.779606+00:00",
-    "last_seen_at": "2026-12-24T20:04:06.113674+00:00",
+    "last_seen_at": "2026-12-25T00:04:05.675597+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
     "title": "Tannoy Sensys 2 Luidsprekers in super staat",
-    "description": "Bewaren in Mijn Favorieten Tannoy Sensys 2 Luidsprekers in super staat Zuil speakers van tannoy aangeboden. Krachtige speakers met gedetailleerd geluidsweergave zoals we gewend zijn van tannoy. Spelen makkelijk alle soorten muziek netjes af. Zien er nog keurig uit en wer Ophalen € 250,00 Vandaag Danny Delfgauw Bewaren in Mijn Favorieten Tannoy Sensys 2 Luidsprekers in super staat € 250,00 Zuil speakers van tannoy aangeboden. Krachtige speakers met gedetailleerd geluidsweergave zoals we gewend zijn van tannoy. Spelen makkelijk alle soorten muziek netjes af. Zien er nog keurig uit en wer Ophalen Danny Delfgauw Vandaag Bewaren in Mijn Favorieten Tannoy Sensys 2 Luidsprekers in super staat € 250,00 Details Ophalen er nog keurig uit en werken helemaal perfect. Testen is mogelijk op een goeie versterker. Voor meer audio, versterker, luidsprekers, subwoofers, cd spelers etc, kijk bij al mijn ad",
+    "description": "Bewaren in Mijn Favorieten Tannoy Sensys 2 Luidsprekers in super staat Zuil speakers van tannoy aangeboden. Krachtige speakers met gedetailleerd geluidsweergave zoals we gewend zijn van tannoy. Spelen makkelijk alle soorten muziek netjes af. Zien er nog keurig uit en wer Ophalen € 250,00 Gisteren Danny Delfgauw Bewaren in Mijn Favorieten Tannoy Sensys 2 Luidsprekers in super staat € 250,00 Zuil speakers van tannoy aangeboden. Krachtige speakers met gedetailleerd geluidsweergave zoals we gewend zijn van tannoy. Spelen makkelijk alle soorten muziek netjes af. Zien er nog keurig uit en wer Ophalen Danny Delfgauw Gisteren Bewaren in Mijn Favorieten Tannoy Sensys 2 Luidsprekers in super staat € 250,00 Details Ophalen er nog keurig uit en werken helemaal perfect. Testen is mogelijk op een goeie versterker. Voor meer audio, versterker, luidsprekers, subwoofers, cd spelers etc, kijk bij al mijn ",
     "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2462659362-tannoy-sensys-2-luidsprekers-in-super-staat",
     "asking_price": 250.0,
     "previous_asking_price": null,
@@ -6268,12 +6361,12 @@
   {
     "id": "marktplaats-html:a1535256539",
     "found_at": "2026-12-08T20:36:02.661928+00:00",
-    "last_seen_at": "2026-12-24T20:04:17.244507+00:00",
+    "last_seen_at": "2026-12-25T00:04:16.815311+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
     "title": "JBL Flip 7 Bluetooth Luidspreker | Nette Staat",
-    "description": "Bewaren in Mijn Favorieten JBL Flip 7 Bluetooth Luidspreker | Nette Staat Jbl flip 7 bluetooth luidspreker | nette staat - nette staat - bluetooth - incl. Laadkabel - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) g Nieuw Ophalen of Verzenden € 69,99 Eergisteren Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten JBL Flip 7 Bluetooth Luidspreker | Nette Staat € 69,99 Jbl flip 7 bluetooth luidspreker | nette staat - nette staat - bluetooth - incl. Laadkabel - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) g Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen Eergisteren Topadvertentie Bewaren in Mijn Favorieten JBL Flip 7 Bluetooth Luidspreker | Nette Staat € 69,99 Details Ophalen of Verzenden Nieuw Jbl flip 7 bluetooth luidspreker | nette staa",
+    "description": "Bewaren in Mijn Favorieten JBL Flip 7 Bluetooth Luidspreker | Nette Staat Jbl flip 7 bluetooth luidspreker | nette staat - nette staat - bluetooth - incl. Laadkabel - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) g Nieuw Ophalen of Verzenden € 69,99 22 dec 26 Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten JBL Flip 7 Bluetooth Luidspreker | Nette Staat € 69,99 Jbl flip 7 bluetooth luidspreker | nette staat - nette staat - bluetooth - incl. Laadkabel - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) g Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen 22 dec 26 Topadvertentie Bewaren in Mijn Favorieten JBL Flip 7 Bluetooth Luidspreker | Nette Staat € 69,99 Details Ophalen of Verzenden Nieuw Jbl flip 7 bluetooth luidspreker | nette staat - ",
     "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/a1535256539-jbl-flip-7-bluetooth-luidspreker-nette-staat",
     "asking_price": 69.99,
     "previous_asking_price": null,
@@ -6294,12 +6387,12 @@
   {
     "id": "marktplaats-html:a1535256622",
     "found_at": "2026-12-08T20:36:02.661039+00:00",
-    "last_seen_at": "2026-12-24T20:04:17.244262+00:00",
+    "last_seen_at": "2026-12-25T00:04:16.814950+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
     "title": "JBL Grip Zwart Bluetooth Speaker  | Nette Staat",
-    "description": "Bewaren in Mijn Favorieten JBL Grip Zwart Bluetooth Speaker  | Nette Staat Jbl grip zwart bluetooth speaker | nette staat - nette staat - bluetooth - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie op al onze Nieuw Ophalen of Verzenden € 44,99 Eergisteren Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten JBL Grip Zwart Bluetooth Speaker  | Nette Staat € 44,99 Jbl grip zwart bluetooth speaker | nette staat - nette staat - bluetooth - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie op al onze Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen Eergisteren Topadvertentie Bewaren in Mijn Favorieten JBL Grip Zwart Bluetooth Speaker  | Nette Staat € 44,99 Details Ophalen of Verzenden Nieuw Jbl grip zwart bluetooth speaker | nette s",
+    "description": "Bewaren in Mijn Favorieten JBL Grip Zwart Bluetooth Speaker  | Nette Staat Jbl grip zwart bluetooth speaker | nette staat - nette staat - bluetooth - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie op al onze Nieuw Ophalen of Verzenden € 44,99 22 dec 26 Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten JBL Grip Zwart Bluetooth Speaker  | Nette Staat € 44,99 Jbl grip zwart bluetooth speaker | nette staat - nette staat - bluetooth - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie op al onze Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen 22 dec 26 Topadvertentie Bewaren in Mijn Favorieten JBL Grip Zwart Bluetooth Speaker  | Nette Staat € 44,99 Details Ophalen of Verzenden Nieuw Jbl grip zwart bluetooth speaker | nette staat",
     "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/a1535256622-jbl-grip-zwart-bluetooth-speaker-nette-staat",
     "asking_price": 44.99,
     "previous_asking_price": null,
@@ -6346,12 +6439,12 @@
   {
     "id": "marktplaats-html:a1535256515",
     "found_at": "2026-12-08T20:35:59.754658+00:00",
-    "last_seen_at": "2026-12-24T20:04:14.155946+00:00",
+    "last_seen_at": "2026-12-25T00:04:14.133983+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
     "title": "Fluke 28IIEX TRMS EX Multimeter met Meetsnoeren |Nette Staat",
-    "description": "Bewaren in Mijn Favorieten Fluke 28IIEX TRMS EX Multimeter met Meetsnoeren |Nette Staat Fluke 28iiex ex multimeter met meetsnoeren |nette staat - nette staat - incl. Meetsnoeren - incl. Hoes - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland Nieuw Ophalen of Verzenden € 949,99 Eergisteren Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Fluke 28IIEX TRMS EX Multimeter met Meetsnoeren |Nette Staat € 949,99 Fluke 28iiex ex multimeter met meetsnoeren |nette staat - nette staat - incl. Meetsnoeren - incl. Hoes - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen Eergisteren Topadvertentie Bewaren in Mijn Favorieten Fluke 28IIEX TRMS EX Multimeter met Meetsnoeren |Nette Staat € 949,99 Details Ophalen of Verzenden Nieuw Fl",
+    "description": "Bewaren in Mijn Favorieten Fluke 28IIEX TRMS EX Multimeter met Meetsnoeren |Nette Staat Fluke 28iiex ex multimeter met meetsnoeren |nette staat - nette staat - incl. Meetsnoeren - incl. Hoes - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland Nieuw Ophalen of Verzenden € 949,99 22 dec 26 Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Fluke 28IIEX TRMS EX Multimeter met Meetsnoeren |Nette Staat € 949,99 Fluke 28iiex ex multimeter met meetsnoeren |nette staat - nette staat - incl. Meetsnoeren - incl. Hoes - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen 22 dec 26 Topadvertentie Bewaren in Mijn Favorieten Fluke 28IIEX TRMS EX Multimeter met Meetsnoeren |Nette Staat € 949,99 Details Ophalen of Verzenden Nieuw Fluke ",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/meetapparatuur/a1535256515-fluke-28iiex-trms-ex-multimeter-met-meetsnoeren-nette-staat",
     "asking_price": 949.99,
     "previous_asking_price": null,
@@ -6372,12 +6465,12 @@
   {
     "id": "marktplaats-html:a1535256492",
     "found_at": "2026-12-08T20:35:59.754370+00:00",
-    "last_seen_at": "2026-12-24T20:04:14.155784+00:00",
+    "last_seen_at": "2026-12-25T00:04:14.133704+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
     "title": "Digitale Thermometer PCE-T312N + Fluke 80PK-22 Dompelsensor",
-    "description": "Bewaren in Mijn Favorieten Digitale Thermometer PCE-T312N + Fluke 80PK-22 Dompelsensor Digitale thermometer pce-t312n + fluke 80pk-22 dompelsensor - nette gebruikte staat - incl. Opbergtas - -40 tot +1090 °c sensortype k - dual input - 3 maanden garantie - let op! Achteraf betalen via r Nieuw Ophalen of Verzenden € 149,99 Eergisteren Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Digitale Thermometer PCE-T312N + Fluke 80PK-22 Dompelsensor € 149,99 Digitale thermometer pce-t312n + fluke 80pk-22 dompelsensor - nette gebruikte staat - incl. Opbergtas - -40 tot +1090 °c sensortype k - dual input - 3 maanden garantie - let op! Achteraf betalen via r Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen Eergisteren Topadvertentie Bewaren in Mijn Favorieten Digitale Thermometer PCE-T312N + Fluke 80PK-22 Dompelsensor € 149,99 Details Ophalen of Verzenden Nieuw Dig",
+    "description": "Bewaren in Mijn Favorieten Digitale Thermometer PCE-T312N + Fluke 80PK-22 Dompelsensor Digitale thermometer pce-t312n + fluke 80pk-22 dompelsensor - nette gebruikte staat - incl. Opbergtas - -40 tot +1090 °c sensortype k - dual input - 3 maanden garantie - let op! Achteraf betalen via r Nieuw Ophalen of Verzenden € 149,99 22 dec 26 Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Digitale Thermometer PCE-T312N + Fluke 80PK-22 Dompelsensor € 149,99 Digitale thermometer pce-t312n + fluke 80pk-22 dompelsensor - nette gebruikte staat - incl. Opbergtas - -40 tot +1090 °c sensortype k - dual input - 3 maanden garantie - let op! Achteraf betalen via r Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen 22 dec 26 Topadvertentie Bewaren in Mijn Favorieten Digitale Thermometer PCE-T312N + Fluke 80PK-22 Dompelsensor € 149,99 Details Ophalen of Verzenden Nieuw Digital",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/meetapparatuur/a1535256492-digitale-thermometer-pce-t312n-fluke-80pk-22-dompelsensor",
     "asking_price": 149.99,
     "previous_asking_price": null,
@@ -6398,12 +6491,12 @@
   {
     "id": "marktplaats-html:a1535256516",
     "found_at": "2026-12-08T20:35:56.326258+00:00",
-    "last_seen_at": "2026-12-24T20:04:11.417690+00:00",
+    "last_seen_at": "2026-12-25T00:04:11.565248+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
     "title": "Festool Kantenfrees OFK 700 EQ-Plus | Nette Staat",
-    "description": "Bewaren in Mijn Favorieten Festool Kantenfrees OFK 700 EQ-Plus | Nette Staat Festool kantenfrees ofk 700 eq-plus | nette staat festool ofk 700 eq-plus kantenfrees- 720w - compleet in koffer- 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (N Nieuw Ophalen of Verzenden € 389,99 Vandaag Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Festool Kantenfrees OFK 700 EQ-Plus | Nette Staat € 389,99 Festool kantenfrees ofk 700 eq-plus | nette staat festool ofk 700 eq-plus kantenfrees- 720w - compleet in koffer- 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (N Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen Vandaag Topadvertentie Bewaren in Mijn Favorieten Festool Kantenfrees OFK 700 EQ-Plus | Nette Staat € 389,99 Details Ophalen of Verzenden Nieuw Festool kantenfrees ofk 700 eq-plus | net",
+    "description": "Bewaren in Mijn Favorieten Festool Kantenfrees OFK 700 EQ-Plus | Nette Staat Festool kantenfrees ofk 700 eq-plus | nette staat festool ofk 700 eq-plus kantenfrees- 720w - compleet in koffer- 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (N Nieuw Ophalen of Verzenden € 389,99 Gisteren Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Festool Kantenfrees OFK 700 EQ-Plus | Nette Staat € 389,99 Festool kantenfrees ofk 700 eq-plus | nette staat festool ofk 700 eq-plus kantenfrees- 720w - compleet in koffer- 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (N Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen Gisteren Topadvertentie Bewaren in Mijn Favorieten Festool Kantenfrees OFK 700 EQ-Plus | Nette Staat € 389,99 Details Ophalen of Verzenden Nieuw Festool kantenfrees ofk 700 eq-plus | n",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/gereedschap-freesmachines/a1535256516-festool-kantenfrees-ofk-700-eq-plus-nette-staat",
     "asking_price": 389.99,
     "previous_asking_price": 499.99,
@@ -6424,12 +6517,12 @@
   {
     "id": "marktplaats-html:a1535256294",
     "found_at": "2026-12-08T20:35:29.699834+00:00",
-    "last_seen_at": "2026-12-24T20:04:14.155613+00:00",
+    "last_seen_at": "2026-12-25T00:04:14.133395+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
     "title": "Fluke 805FC Vibration Meter with Fluke Connect | Nieuw in...",
-    "description": "Bewaren in Mijn Favorieten Fluke 805FC Vibration Meter with Fluke Connect | Nieuw in... Fluke 805fc vibration meter with fluke connect | nieuw in doos - nieuw in originele doos - metingen van trillingen 10 tot 1.000 Hz - ean: 0095969726863 - incl. Batterijen - incl. Usb kabel - incl. Opb Nieuw Ophalen of Verzenden € 1.599,99 Eergisteren Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Fluke 805FC Vibration Meter with Fluke Connect | Nieuw in... € 1.599,99 Fluke 805fc vibration meter with fluke connect | nieuw in doos - nieuw in originele doos - metingen van trillingen 10 tot 1.000 Hz - ean: 0095969726863 - incl. Batterijen - incl. Usb kabel - incl. Opb Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen Eergisteren Topadvertentie Bewaren in Mijn Favorieten Fluke 805FC Vibration Meter with Fluke Connect | Nieuw in... € 1.599,99 Details Ophalen of Verzenden ",
+    "description": "Bewaren in Mijn Favorieten Fluke 805FC Vibration Meter with Fluke Connect | Nieuw in... Fluke 805fc vibration meter with fluke connect | nieuw in doos - nieuw in originele doos - metingen van trillingen 10 tot 1.000 Hz - ean: 0095969726863 - incl. Batterijen - incl. Usb kabel - incl. Opb Nieuw Ophalen of Verzenden € 1.599,99 22 dec 26 Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Fluke 805FC Vibration Meter with Fluke Connect | Nieuw in... € 1.599,99 Fluke 805fc vibration meter with fluke connect | nieuw in doos - nieuw in originele doos - metingen van trillingen 10 tot 1.000 Hz - ean: 0095969726863 - incl. Batterijen - incl. Usb kabel - incl. Opb Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen 22 dec 26 Topadvertentie Bewaren in Mijn Favorieten Fluke 805FC Vibration Meter with Fluke Connect | Nieuw in... € 1.599,99 Details Ophalen of Verzenden Nieu",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/meetapparatuur/a1535256294-fluke-805fc-vibration-meter-with-fluke-connect-nieuw-in",
     "asking_price": 1599.99,
     "previous_asking_price": null,
@@ -6450,7 +6543,7 @@
   {
     "id": "marktplaats-html:a1535230262",
     "found_at": "2026-12-08T20:35:26.335687+00:00",
-    "last_seen_at": "2026-12-24T20:03:43.498513+00:00",
+    "last_seen_at": "2026-12-25T00:03:42.477684+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -6502,12 +6595,12 @@
   {
     "id": "marktplaats-html:a1535256421",
     "found_at": "2026-12-08T20:35:23.294103+00:00",
-    "last_seen_at": "2026-12-24T20:04:11.417220+00:00",
+    "last_seen_at": "2026-12-25T00:04:11.564537+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
     "title": "Festool Decoupeerzaagmachine PS 200 E 500W | Nette Staat",
-    "description": "Bewaren in Mijn Favorieten Festool Decoupeerzaagmachine PS 200 E 500W | Nette Staat Festool decoupeerzaagmachine ps 200 e 500w | nette staat - nette staat - 500w - 1999 - excl. Koffer - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en Nieuw Ophalen of Verzenden € 119,99 Vandaag Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Festool Decoupeerzaagmachine PS 200 E 500W | Nette Staat € 119,99 Festool decoupeerzaagmachine ps 200 e 500w | nette staat - nette staat - 500w - 1999 - excl. Koffer - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen Vandaag Topadvertentie Bewaren in Mijn Favorieten Festool Decoupeerzaagmachine PS 200 E 500W | Nette Staat € 119,99 Details Ophalen of Verzenden Nieuw Festool decoupeerzaagm",
+    "description": "Bewaren in Mijn Favorieten Festool Decoupeerzaagmachine PS 200 E 500W | Nette Staat Festool decoupeerzaagmachine ps 200 e 500w | nette staat - nette staat - 500w - 1999 - excl. Koffer - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en Nieuw Ophalen of Verzenden € 119,99 Gisteren Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Festool Decoupeerzaagmachine PS 200 E 500W | Nette Staat € 119,99 Festool decoupeerzaagmachine ps 200 e 500w | nette staat - nette staat - 500w - 1999 - excl. Koffer - 3 maanden garantie - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen Gisteren Topadvertentie Bewaren in Mijn Favorieten Festool Decoupeerzaagmachine PS 200 E 500W | Nette Staat € 119,99 Details Ophalen of Verzenden Nieuw Festool decoupeerzaa",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/gereedschap-zaagmachines/a1535256421-festool-decoupeerzaagmachine-ps-200-e-500w-nette-staat",
     "asking_price": 119.99,
     "previous_asking_price": null,
@@ -7552,7 +7645,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -8248,7 +8341,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -8780,7 +8873,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -9536,7 +9629,7 @@
   {
     "id": "marktplaats-html:a1522759373",
     "found_at": "2026-12-03T11:05:12.056518+00:00",
-    "last_seen_at": "2026-12-24T20:04:06.113324+00:00",
+    "last_seen_at": "2026-12-25T00:04:05.674991+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
@@ -9654,7 +9747,7 @@
   {
     "id": "marktplaats-html:a1535022770",
     "found_at": "2026-12-03T11:05:03.515324+00:00",
-    "last_seen_at": "2026-12-24T20:03:58.177564+00:00",
+    "last_seen_at": "2026-12-25T00:03:56.413850+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -10177,12 +10270,12 @@
   {
     "id": "marktplaats-html:a1534952117",
     "found_at": "2026-12-02T08:56:07.044140+00:00",
-    "last_seen_at": "2026-12-24T20:04:14.155364+00:00",
+    "last_seen_at": "2026-12-25T00:04:14.133042+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
     "title": "Fluke 27 II TRMS Multimeter | Nette Staat",
-    "description": "Bewaren in Mijn Favorieten Fluke 27 II TRMS Multimeter | Nette Staat Fluke 27 ii trms multimeter | nette staat - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie op al onze producten geven wij 3 maanden garantie, tenzij ande Nieuw Ophalen of Verzenden € 399,99 Eergisteren Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Fluke 27 II TRMS Multimeter | Nette Staat € 399,99 Fluke 27 ii trms multimeter | nette staat - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie op al onze producten geven wij 3 maanden garantie, tenzij ande Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen Eergisteren Topadvertentie Bewaren in Mijn Favorieten Fluke 27 II TRMS Multimeter | Nette Staat € 399,99 Details Ophalen of Verzenden Nieuw Fluke 27 ii trms multimeter | nette staat - let op! Achte",
+    "description": "Bewaren in Mijn Favorieten Fluke 27 II TRMS Multimeter | Nette Staat Fluke 27 ii trms multimeter | nette staat - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie op al onze producten geven wij 3 maanden garantie, tenzij ande Nieuw Ophalen of Verzenden € 399,99 22 dec 26 Topadvertentie Used Products Nijmegen Nijmegen Bewaren in Mijn Favorieten Fluke 27 II TRMS Multimeter | Nette Staat € 399,99 Fluke 27 ii trms multimeter | nette staat - let op! Achteraf betalen via riverty en klarna ook mogelijk!!! (Nederland en belgië) garantie op al onze producten geven wij 3 maanden garantie, tenzij ande Nieuw Ophalen of Verzenden Used Products Nijmegen Nijmegen 22 dec 26 Topadvertentie Bewaren in Mijn Favorieten Fluke 27 II TRMS Multimeter | Nette Staat € 399,99 Details Ophalen of Verzenden Nieuw Fluke 27 ii trms multimeter | nette staat - let op! Achteraf ",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/meetapparatuur/a1534952117-fluke-27-ii-trms-multimeter-nette-staat",
     "asking_price": 399.99,
     "previous_asking_price": null,
@@ -11066,7 +11159,7 @@
   {
     "id": "marktplaats-html:a1534633259",
     "found_at": "2026-12-01T11:06:43.496453+00:00",
-    "last_seen_at": "2026-12-24T20:03:34.627755+00:00",
+    "last_seen_at": "2026-12-25T00:03:33.577249+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -11289,7 +11382,7 @@
   {
     "id": "marktplaats-html:m2472069198",
     "found_at": "2026-11-30T22:27:54.523359+00:00",
-    "last_seen_at": "2026-12-24T20:03:55.426742+00:00",
+    "last_seen_at": "2026-12-25T00:03:53.196136+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -11395,7 +11488,7 @@
   {
     "id": "marktplaats-html:m2472071891",
     "found_at": "2026-11-30T22:27:54.522886+00:00",
-    "last_seen_at": "2026-12-24T20:03:55.427482+00:00",
+    "last_seen_at": "2026-12-25T00:03:53.197295+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -11480,7 +11573,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -13055,7 +13148,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -13558,7 +13651,7 @@
   {
     "id": "marktplaats-html:a1484860967",
     "found_at": "2026-11-28T04:20:54.770865+00:00",
-    "last_seen_at": "2026-12-24T20:03:31.938722+00:00",
+    "last_seen_at": "2026-12-25T00:03:30.367662+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -13779,7 +13872,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -14533,7 +14626,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -16442,7 +16535,7 @@
   {
     "id": "marktplaats-html:a1526334100",
     "found_at": "2026-11-24T20:24:21.209118+00:00",
-    "last_seen_at": "2026-12-24T20:04:08.748363+00:00",
+    "last_seen_at": "2026-12-25T00:04:08.705349+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -16903,7 +16996,7 @@
   {
     "id": "marktplaats-html:a1513171378",
     "found_at": "2026-11-24T09:47:52.038413+00:00",
-    "last_seen_at": "2026-12-24T20:04:20.057843+00:00",
+    "last_seen_at": "2026-12-25T00:04:19.600227+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -16981,7 +17074,7 @@
   {
     "id": "marktplaats-html:a1534496164",
     "found_at": "2026-11-24T09:47:15.543934+00:00",
-    "last_seen_at": "2026-12-24T20:03:43.498071+00:00",
+    "last_seen_at": "2026-12-25T00:03:42.477037+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -17059,7 +17152,7 @@
   {
     "id": "marktplaats-html:a1045761226",
     "found_at": "2026-11-24T00:07:11.933662+00:00",
-    "last_seen_at": "2026-12-24T20:04:20.057676+00:00",
+    "last_seen_at": "2026-12-25T00:04:19.599917+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -17085,7 +17178,7 @@
   {
     "id": "marktplaats-html:a1512620259",
     "found_at": "2026-11-24T00:07:11.933429+00:00",
-    "last_seen_at": "2026-12-24T20:04:20.057501+00:00",
+    "last_seen_at": "2026-12-25T00:04:19.599591+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -17765,7 +17858,7 @@
   {
     "id": "marktplaats-html:a1512619081",
     "found_at": "2026-11-23T12:23:25.059395+00:00",
-    "last_seen_at": "2026-12-24T20:04:20.057092+00:00",
+    "last_seen_at": "2026-12-25T00:04:19.598921+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -17791,7 +17884,7 @@
   {
     "id": "marktplaats-html:a1512681175",
     "found_at": "2026-11-23T12:23:25.059140+00:00",
-    "last_seen_at": "2026-12-24T20:04:20.057340+00:00",
+    "last_seen_at": "2026-12-25T00:04:19.599286+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -17817,7 +17910,7 @@
   {
     "id": "marktplaats-html:a1519149645",
     "found_at": "2026-11-23T12:23:22.346942+00:00",
-    "last_seen_at": "2026-12-24T20:04:17.245043+00:00",
+    "last_seen_at": "2026-12-25T00:04:16.816233+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
@@ -18230,12 +18323,12 @@
   {
     "id": "marktplaats-html:a1514475919",
     "found_at": "2026-11-23T03:07:05.862100+00:00",
-    "last_seen_at": "2026-12-24T20:04:11.417488+00:00",
+    "last_seen_at": "2026-12-25T00:04:11.564901+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
     "title": "Festool 14.4V Ni-MH accu 4000mAh – vervangt 494832",
-    "description": "Bewaren in Mijn Favorieten Festool 14.4V Ni-MH accu 4000mAh – vervangt 494832, 498340, Festool 14.4V ni-mh upgrade – 4.0Ah high performance maximale runtime voor uw klassieke festool tdd 14.4 En c12/15 serie. 4000Mah (4.0Ah) capaciteit de hoogst beschikbare capaciteit voor dit platform. Nieuw Ophalen of Verzenden € 51,95 Vandaag Topadvertentie Accu-Machine.nl Loenen Bewaren in Mijn Favorieten Festool 14.4V Ni-MH accu 4000mAh – vervangt 494832, 498340, € 51,95 Festool 14.4V ni-mh upgrade – 4.0Ah high performance maximale runtime voor uw klassieke festool tdd 14.4 En c12/15 serie. 4000Mah (4.0Ah) capaciteit de hoogst beschikbare capaciteit voor dit platform. Nieuw Ophalen of Verzenden Accu-Machine.nl Loenen Vandaag Topadvertentie Bewaren in Mijn Favorieten Festool 14.4V Ni-MH accu 4000mAh – vervangt 494832, 498340, € 51,95 Details Ophalen of Verzenden Nieuw Festool 14.4V ni-mh upgrade – 4.",
+    "description": "Bewaren in Mijn Favorieten Festool 14.4V Ni-MH accu 4000mAh – vervangt 494832, 498340, Festool 14.4V ni-mh upgrade – 4.0Ah high performance maximale runtime voor uw klassieke festool tdd 14.4 En c12/15 serie. 4000Mah (4.0Ah) capaciteit de hoogst beschikbare capaciteit voor dit platform. Nieuw Ophalen of Verzenden € 51,95 Gisteren Topadvertentie Accu-Machine.nl Loenen Bewaren in Mijn Favorieten Festool 14.4V Ni-MH accu 4000mAh – vervangt 494832, 498340, € 51,95 Festool 14.4V ni-mh upgrade – 4.0Ah high performance maximale runtime voor uw klassieke festool tdd 14.4 En c12/15 serie. 4000Mah (4.0Ah) capaciteit de hoogst beschikbare capaciteit voor dit platform. Nieuw Ophalen of Verzenden Accu-Machine.nl Loenen Gisteren Topadvertentie Bewaren in Mijn Favorieten Festool 14.4V Ni-MH accu 4000mAh – vervangt 494832, 498340, € 51,95 Details Ophalen of Verzenden Nieuw Festool 14.4V ni-mh upgrade – ",
     "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/gereedschap-overige-machines/a1514475919-festool-14-4v-ni-mh-accu-4000mah-vervangt-494832-498340",
     "asking_price": 51.95,
     "previous_asking_price": null,
@@ -18334,7 +18427,7 @@
   {
     "id": "marktplaats-html:a1511948604",
     "found_at": "2026-11-23T03:06:35.912215+00:00",
-    "last_seen_at": "2026-12-24T14:24:22.609564+00:00",
+    "last_seen_at": "2026-12-25T00:03:42.476737+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -19223,7 +19316,7 @@
   {
     "id": "marktplaats-html:a1506930546",
     "found_at": "2026-11-22T09:41:57.513404+00:00",
-    "last_seen_at": "2026-12-24T14:24:07.657487+00:00",
+    "last_seen_at": "2026-12-25T00:03:27.467237+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -19327,7 +19420,7 @@
   {
     "id": "marktplaats-html:m2468570875",
     "found_at": "2026-11-21T22:04:42.651479+00:00",
-    "last_seen_at": "2026-12-24T20:03:55.427324+00:00",
+    "last_seen_at": "2026-12-25T00:03:53.197025+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -19476,7 +19569,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -19948,7 +20041,7 @@
   {
     "id": "marktplaats-html:a1215170017",
     "found_at": "2026-11-21T16:57:46.328822+00:00",
-    "last_seen_at": "2026-12-24T20:04:00.804637+00:00",
+    "last_seen_at": "2026-12-25T00:03:59.817317+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
@@ -20327,7 +20420,7 @@
   {
     "id": "marktplaats-html:a1534323885",
     "found_at": "2026-11-21T09:42:13.007641+00:00",
-    "last_seen_at": "2026-12-24T20:03:37.615657+00:00",
+    "last_seen_at": "2026-12-25T00:03:36.372404+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -21543,7 +21636,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -22102,7 +22195,7 @@
   {
     "id": "marktplaats-html:a1493395450",
     "found_at": "2026-11-19T17:13:31.517170+00:00",
-    "last_seen_at": "2026-12-24T20:03:52.516356+00:00",
+    "last_seen_at": "2026-12-25T00:03:50.713766+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
@@ -22253,7 +22346,7 @@
   {
     "id": "marktplaats-html:a1430080515",
     "found_at": "2026-11-19T08:00:31.847453+00:00",
-    "last_seen_at": "2026-12-24T20:03:52.516164+00:00",
+    "last_seen_at": "2026-12-25T00:03:50.713493+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
@@ -22312,7 +22405,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -22343,7 +22436,7 @@
   {
     "id": "marktplaats-html:a1527566053",
     "found_at": "2026-11-19T08:00:31.846880+00:00",
-    "last_seen_at": "2026-12-24T14:24:31.158040+00:00",
+    "last_seen_at": "2026-12-25T00:03:50.712908+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
@@ -22402,7 +22495,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -22433,7 +22526,7 @@
   {
     "id": "marktplaats-html:a1528677250",
     "found_at": "2026-11-19T08:00:31.846561+00:00",
-    "last_seen_at": "2026-12-24T20:03:52.515930+00:00",
+    "last_seen_at": "2026-12-25T00:03:50.713214+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
@@ -22492,7 +22585,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -22653,16 +22746,16 @@
   {
     "id": "marktplaats-html:a1530197773",
     "found_at": "2026-11-19T00:50:36.993514+00:00",
-    "last_seen_at": "2026-12-24T14:24:25.770055+00:00",
+    "last_seen_at": "2026-12-25T00:03:45.140035+00:00",
     "source": "marktplaats-html",
     "query": "fluke",
     "category_hint": "Meetapparatuur",
     "title": "Fluke Networks 0411-SM",
-    "description": "Bewaren in Mijn Favorieten 6mnd Garantie Fluke Networks 0411-SM Condition: refurbished fluke networks 0411-sm the fluke networks 0411-sm ethernet ase appliance/module is designed to provide advanced ethernet testing and monitoring capabilities. It enables detailed Nieuw Ophalen of Verzenden € 125,78 Vandaag Topadvertentie Planet Refurbished Almere Bewaren in Mijn Favorieten 6mnd Garantie Fluke Networks 0411-SM € 125,78 Condition: refurbished fluke networks 0411-sm the fluke networks 0411-sm ethernet ase appliance/module is designed to provide advanced ethernet testing and monitoring capabilities. It enables detailed Nieuw Ophalen of Verzenden Planet Refurbished Almere Vandaag Topadvertentie Bewaren in Mijn Favorieten 6mnd Garantie Fluke Networks 0411-SM € 125,78 Details Ophalen of Verzenden Nieuw Condition: refurbished fluke networks 0411-sm the fluke networks 0411-sm ethernet ase applia",
+    "description": "Bewaren in Mijn Favorieten 6mnd Garantie Fluke Networks 0411-SM Condition: refurbished fluke networks 0411-sm the fluke networks 0411-sm ethernet ase appliance/module is designed to provide advanced ethernet testing and monitoring capabilities. It enables detailed Nieuw Ophalen of Verzenden € 124,57 Vandaag Topadvertentie Planet Refurbished Almere Bewaren in Mijn Favorieten 6mnd Garantie Fluke Networks 0411-SM € 124,57 Condition: refurbished fluke networks 0411-sm the fluke networks 0411-sm ethernet ase appliance/module is designed to provide advanced ethernet testing and monitoring capabilities. It enables detailed Nieuw Ophalen of Verzenden Planet Refurbished Almere Vandaag Topadvertentie Bewaren in Mijn Favorieten 6mnd Garantie Fluke Networks 0411-SM € 124,57 Details Ophalen of Verzenden Nieuw Condition: refurbished fluke networks 0411-sm the fluke networks 0411-sm ethernet ase applia",
     "url": "https://www.marktplaats.nl/v/computers-en-software/netwerk-switches/a1530197773-fluke-networks-0411-sm",
-    "asking_price": 125.78,
-    "previous_asking_price": 124.57,
-    "price_drop_percent": 0.0,
+    "asking_price": 124.57,
+    "previous_asking_price": 125.78,
+    "price_drop_percent": 1.0,
     "promoted": true,
     "matched_product": "Fluke Networks 0411 SM",
     "recognition_confidence": 88,
@@ -23295,7 +23388,7 @@
   {
     "id": "marktplaats-html:a1484746591",
     "found_at": "2026-11-18T02:19:55.227449+00:00",
-    "last_seen_at": "2026-12-24T20:03:37.615202+00:00",
+    "last_seen_at": "2026-12-25T00:03:36.371018+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -25084,7 +25177,7 @@
   {
     "id": "marktplaats-html:a1500542653",
     "found_at": "2026-11-15T23:34:03.758191+00:00",
-    "last_seen_at": "2026-12-24T20:03:40.392489+00:00",
+    "last_seen_at": "2026-12-25T00:03:39.044513+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -25269,7 +25362,7 @@
   {
     "id": "marktplaats-html:m2466211752",
     "found_at": "2026-11-15T19:45:32.211375+00:00",
-    "last_seen_at": "2026-12-24T20:03:58.178029+00:00",
+    "last_seen_at": "2026-12-25T00:03:56.414586+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -25898,7 +25991,7 @@
   {
     "id": "marktplaats-html:a1527264976",
     "found_at": "2026-11-14T20:30:21.127718+00:00",
-    "last_seen_at": "2026-12-24T20:04:00.804879+00:00",
+    "last_seen_at": "2026-12-25T00:03:59.817679+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
@@ -26445,7 +26538,7 @@
   {
     "id": "marktplaats-html:a1528541880",
     "found_at": "2026-11-14T09:26:22.734193+00:00",
-    "last_seen_at": "2026-12-24T20:03:40.392134+00:00",
+    "last_seen_at": "2026-12-25T00:03:39.043903+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -27442,7 +27535,7 @@
   {
     "id": "marktplaats-html:a1523967553",
     "found_at": "2026-11-13T09:59:49.363836+00:00",
-    "last_seen_at": "2026-12-24T20:04:08.748773+00:00",
+    "last_seen_at": "2026-12-25T00:04:08.706074+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -28600,7 +28693,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -30732,7 +30825,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -31143,7 +31236,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -35492,7 +35585,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -35790,7 +35883,7 @@
   {
     "id": "marktplaats-html:a1532449644",
     "found_at": "2026-11-03T09:54:30.252745+00:00",
-    "last_seen_at": "2026-12-24T20:04:08.747059+00:00",
+    "last_seen_at": "2026-12-25T00:04:08.703218+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -39127,7 +39220,7 @@
   {
     "id": "marktplaats-html:a1533320513",
     "found_at": "2026-10-31T00:12:03.005623+00:00",
-    "last_seen_at": "2026-12-24T20:04:08.747536+00:00",
+    "last_seen_at": "2026-12-25T00:04:08.703967+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -39794,7 +39887,7 @@
   {
     "id": "marktplaats-html:a1532348672",
     "found_at": "2026-10-30T19:21:48.229972+00:00",
-    "last_seen_at": "2026-12-24T20:04:08.747975+00:00",
+    "last_seen_at": "2026-12-25T00:04:08.704720+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -40557,7 +40650,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -40647,7 +40740,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -40737,7 +40830,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -41796,7 +41889,7 @@
   {
     "id": "marktplaats-html:a1532645511",
     "found_at": "2026-10-30T19:21:09.402994+00:00",
-    "last_seen_at": "2026-12-24T20:03:29.248037+00:00",
+    "last_seen_at": "2026-12-25T00:03:27.466579+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -43348,7 +43441,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -45262,7 +45355,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -46449,7 +46542,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -54596,7 +54689,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -55203,7 +55296,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -56346,7 +56439,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -57487,7 +57580,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -58602,7 +58695,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -59172,7 +59265,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -59262,7 +59355,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -59808,7 +59901,7 @@
   {
     "id": "marktplaats-html:a1524074867",
     "found_at": "2026-09-19T06:51:28.444080+00:00",
-    "last_seen_at": "2026-12-24T20:03:40.392669+00:00",
+    "last_seen_at": "2026-12-25T00:03:39.044831+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -60235,7 +60328,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -61771,7 +61864,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -62473,7 +62566,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -63524,7 +63617,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -64841,7 +64934,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -65485,7 +65578,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -67392,7 +67485,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -69916,7 +70009,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -71049,7 +71142,7 @@
         {
           "source": "Marktplaats",
           "value": 266.11,
-          "low": 178.0,
+          "low": 177.99,
           "high": 310.61,
           "samples": 35,
           "kind": "actieve vraagprijzen"
@@ -72708,58 +72801,6 @@
     "result_status": "excluded",
     "is_deal": false,
     "exclusion_reason": "Accessoire/dienst gedetecteerd: kabel",
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
-    "id": "marktplaats-html:m2441590591",
-    "found_at": "2026-09-11T21:13:11.267474+00:00",
-    "last_seen_at": "2026-09-12T17:32:07.689749+00:00",
-    "source": "marktplaats-html",
-    "query": "tektronix",
-    "category_hint": "Meetapparatuur",
-    "title": "Tektronix P6109B 100 MHz 10x Passive Probe",
-    "description": "Bewaren in Mijn Favorieten Tektronix P6109B 100 MHz 10x Passive Probe Te koop: een gebruikte oscilloscoop probe. Deze probe is ideaal voor het meten van elektrische signalen met een oscilloscoop. De probe is in goede staat en functioneert naar behoren, ondanks lichte ge Gebruikt Ophalen of Verzenden € 50,00 Gisteren Marcel Groet Bewaren in Mijn Favorieten Tektronix P6109B 100 MHz 10x Passive Probe € 50,00 Te koop: een gebruikte oscilloscoop probe. Deze probe is ideaal voor het meten van elektrische signalen met een oscilloscoop. De probe is in goede staat en functioneert naar behoren, ondanks lichte ge Gebruikt Ophalen of Verzenden Marcel Groet Gisteren Bewaren in Mijn Favorieten Tektronix P6109B 100 MHz 10x Passive Probe € 50,00 Details Ophalen of Verzenden Gebruikt Te koop: een gebruikte oscilloscoop probe. Deze probe is ideaal voor het meten van elektrische signalen met een oscillosco",
-    "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/elektronica-componenten/m2441590591-tektronix-p6109b-100-mhz-10x-passive-probe",
-    "asking_price": 50.0,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
-    "promoted": false,
-    "matched_product": "Tektronix P6109B 100 MHZ",
-    "recognition_confidence": 88,
-    "condition": "goed",
-    "analysis": null,
-    "result_status": "recognized_unvalued",
-    "is_deal": false,
-    "exclusion_reason": null,
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
-    "id": "marktplaats-html:m2441639911",
-    "found_at": "2026-09-11T19:12:20.033720+00:00",
-    "last_seen_at": "2026-09-12T12:16:29.267480+00:00",
-    "source": "marktplaats-html",
-    "query": "makita",
-    "category_hint": "Gereedschap",
-    "title": "Makita TW004G Accu Slagmoersleutel met Accu",
-    "description": "Bewaren in Mijn Favorieten Makita TW004G Accu Slagmoersleutel met Accu, Lader en Doppen Te koop aangeboden: een nieuwe makita tw004g accu slagmoersleutel. Deze krachtige machine wordt geleverd met een 40v 2,0ah accu, de bijbehorende snellader (dc40ra) en een complete set slagdoppen in ee Zo goed als nieuw Ophalen of Verzenden Bieden Vandaag Dagtopper Benjamin Mijdrecht Bewaren in Mijn Favorieten Makita TW004G Accu Slagmoersleutel met Accu, Lader en Doppen Bieden Te koop aangeboden: een nieuwe makita tw004g accu slagmoersleutel. Deze krachtige machine wordt geleverd met een 40v 2,0ah accu, de bijbehorende snellader (dc40ra) en een complete set slagdoppen in ee Zo goed als nieuw Ophalen of Verzenden Benjamin Mijdrecht Vandaag Dagtopper Bewaren in Mijn Favorieten Makita TW004G Accu Slagmoersleutel met Accu, Lader en Doppen Bieden Details 600 watt of meer Variabele snelheid Overige typen Oph",
-    "url": "https://www.marktplaats.nl/v/doe-het-zelf-en-verbouw/gereedschap-boormachines/m2441639911-makita-tw004g-accu-slagmoersleutel-met-accu-lader-en-doppen",
-    "asking_price": null,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
-    "promoted": true,
-    "matched_product": "Makita TW004G ACCU SLAGMOERSLEUTEL",
-    "recognition_confidence": 88,
-    "condition": "zo goed als nieuw",
-    "analysis": null,
-    "result_status": "unpriced",
-    "is_deal": false,
-    "exclusion_reason": null,
     "repair": {
       "detected": false
     },
