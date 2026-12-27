@@ -1,5 +1,31 @@
 [
   {
+    "id": "marktplaats-html:m2481045901",
+    "found_at": "2026-12-27T09:28:55.272210+00:00",
+    "last_seen_at": "2026-12-27T09:28:55.272210+00:00",
+    "source": "marktplaats-html",
+    "query": "tannoy speaker",
+    "category_hint": "Audio",
+    "title": "Tannoy Mercury mC B/Eye – Center",
+    "description": "Bewaren in Mijn Favorieten Tannoy Mercury mC B/Eye – Center Tannoy mercury mc b/eye – center luidspreker – goede staat te koop aangeboden: een mooie tannoy mercury mc b/eye centerluidspreker. Deze tannoy is een degelijke en kwalitatief goede centerluidspreker Gebruikt Ophalen of Verzenden Bieden Gisteren Avanti Roden Roden Bewaren in Mijn Favorieten Tannoy Mercury mC B/Eye – Center Bieden Tannoy mercury mc b/eye – center luidspreker – goede staat te koop aangeboden: een mooie tannoy mercury mc b/eye centerluidspreker. Deze tannoy is een degelijke en kwalitatief goede centerluidspreker Gebruikt Ophalen of Verzenden Avanti Roden Roden Gisteren Bewaren in Mijn Favorieten Tannoy Mercury mC B/Eye – Center Bieden Details Overige merken Gebruikt - Ophalen of Verzenden Tannoy mercury mc b/eye – center luidspreker – goede staat te koop aangeboden: een mooie tannoy mercury mc b/eye centerluidsprek",
+    "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2481045901-tannoy-mercury-mc-b-eye-center",
+    "asking_price": null,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": false,
+    "matched_product": "Tannoy MERCURY MC EYE",
+    "recognition_confidence": 78,
+    "condition": "goed",
+    "analysis": null,
+    "result_status": "unpriced",
+    "is_deal": false,
+    "exclusion_reason": null,
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
     "id": "marktplaats-html:a1528067875",
     "found_at": "2026-12-26T23:27:06.890725+00:00",
     "last_seen_at": "2026-12-26T23:27:06.890725+00:00",
@@ -28,7 +54,7 @@
   {
     "id": "marktplaats-html:m2481073006",
     "found_at": "2026-12-26T19:58:44.853403+00:00",
-    "last_seen_at": "2026-12-27T02:44:41.916601+00:00",
+    "last_seen_at": "2026-12-27T09:28:41.203814+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
@@ -37,7 +63,7 @@
     "url": "https://www.marktplaats.nl/v/muziek-en-instrumenten/microfoons/m2481073006-shure-sm7b-nieuw",
     "asking_price": 275.0,
     "previous_asking_price": 300.0,
-    "price_drop_percent": 8.3,
+    "price_drop_percent": 0.0,
     "promoted": false,
     "matched_product": "Shure SM7B",
     "recognition_confidence": 86,
@@ -118,7 +144,7 @@
   {
     "id": "marktplaats-html:m2480892975",
     "found_at": "2026-12-26T15:56:48.761239+00:00",
-    "last_seen_at": "2026-12-27T02:44:53.003382+00:00",
+    "last_seen_at": "2026-12-27T09:28:52.601074+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -144,7 +170,7 @@
   {
     "id": "marktplaats-html:m2480976282",
     "found_at": "2026-12-26T15:56:45.415020+00:00",
-    "last_seen_at": "2026-12-27T02:44:50.406644+00:00",
+    "last_seen_at": "2026-12-27T09:28:49.922488+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
@@ -196,7 +222,7 @@
   {
     "id": "marktplaats-html:m2480759565",
     "found_at": "2026-12-25T23:21:52.789886+00:00",
-    "last_seen_at": "2026-12-27T02:44:44.395664+00:00",
+    "last_seen_at": "2026-12-27T09:28:44.008812+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -558,7 +584,7 @@
   {
     "id": "marktplaats-html:m2480522705",
     "found_at": "2026-12-25T12:39:48.159501+00:00",
-    "last_seen_at": "2026-12-27T02:44:47.350621+00:00",
+    "last_seen_at": "2026-12-27T09:28:46.900985+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -640,7 +666,7 @@
   {
     "id": "marktplaats-html:m2480557998",
     "found_at": "2026-12-25T12:39:25.211194+00:00",
-    "last_seen_at": "2026-12-27T02:44:25.917740+00:00",
+    "last_seen_at": "2026-12-27T09:28:22.540999+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -666,7 +692,7 @@
   {
     "id": "marktplaats-html:m2479789280",
     "found_at": "2026-12-25T00:03:36.373695+00:00",
-    "last_seen_at": "2026-12-27T02:44:28.523612+00:00",
+    "last_seen_at": "2026-12-27T09:28:25.447117+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -759,7 +785,7 @@
   {
     "id": "marktplaats-html:m2479471185",
     "found_at": "2026-12-24T20:04:06.113050+00:00",
-    "last_seen_at": "2026-12-27T02:44:55.637596+00:00",
+    "last_seen_at": "2026-12-27T09:28:55.271160+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
@@ -811,7 +837,7 @@
   {
     "id": "marktplaats-html:m2478808345",
     "found_at": "2026-12-24T20:03:37.616859+00:00",
-    "last_seen_at": "2026-12-27T02:44:28.524247+00:00",
+    "last_seen_at": "2026-12-27T09:28:25.447586+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -867,7 +893,7 @@
   {
     "id": "marktplaats-html:m2480428820",
     "found_at": "2026-12-24T20:03:31.940249+00:00",
-    "last_seen_at": "2026-12-27T02:44:23.099389+00:00",
+    "last_seen_at": "2026-12-27T09:28:19.821244+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -960,7 +986,7 @@
   {
     "id": "marktplaats-html:m2479841741",
     "found_at": "2026-12-24T14:24:36.548194+00:00",
-    "last_seen_at": "2026-12-27T02:44:47.351621+00:00",
+    "last_seen_at": "2026-12-27T09:28:46.901726+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -986,7 +1012,7 @@
   {
     "id": "marktplaats-html:m2480326699",
     "found_at": "2026-12-24T14:24:28.291955+00:00",
-    "last_seen_at": "2026-12-27T02:44:39.307993+00:00",
+    "last_seen_at": "2026-12-27T09:28:38.434128+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
@@ -1038,7 +1064,7 @@
   {
     "id": "marktplaats-html:m2480060211",
     "found_at": "2026-12-24T00:40:21.684237+00:00",
-    "last_seen_at": "2026-12-27T02:44:39.308236+00:00",
+    "last_seen_at": "2026-12-27T09:28:38.434534+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
@@ -1105,7 +1131,7 @@
   {
     "id": "marktplaats-html:m2480085264",
     "found_at": "2026-12-23T20:29:46.721461+00:00",
-    "last_seen_at": "2026-12-27T02:44:55.638237+00:00",
+    "last_seen_at": "2026-12-27T09:28:55.271706+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
@@ -1131,7 +1157,7 @@
   {
     "id": "marktplaats-html:m2479788249",
     "found_at": "2026-12-23T20:29:30.188221+00:00",
-    "last_seen_at": "2026-12-27T02:44:39.307719+00:00",
+    "last_seen_at": "2026-12-27T09:28:38.434331+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
@@ -1319,7 +1345,7 @@
   {
     "id": "marktplaats-html:a1504361788",
     "found_at": "2026-12-23T14:59:33.335843+00:00",
-    "last_seen_at": "2026-12-27T02:44:23.097538+00:00",
+    "last_seen_at": "2026-12-27T09:28:19.819687+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -1428,7 +1454,7 @@
   {
     "id": "marktplaats-html:m2479786758",
     "found_at": "2026-12-22T21:05:55.615927+00:00",
-    "last_seen_at": "2026-12-27T02:44:39.307451+00:00",
+    "last_seen_at": "2026-12-27T09:28:38.433931+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
@@ -1480,7 +1506,7 @@
   {
     "id": "marktplaats-html:m2479669531",
     "found_at": "2026-12-22T15:45:15.759784+00:00",
-    "last_seen_at": "2026-12-27T02:44:53.002988+00:00",
+    "last_seen_at": "2026-12-27T09:28:52.600737+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -1532,7 +1558,7 @@
   {
     "id": "marktplaats-html:m2479769940",
     "found_at": "2026-12-22T15:45:01.949925+00:00",
-    "last_seen_at": "2026-12-27T02:44:39.307156+00:00",
+    "last_seen_at": "2026-12-27T09:28:38.433678+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
@@ -1705,7 +1731,7 @@
   {
     "id": "marktplaats-html:m2479509490",
     "found_at": "2026-12-22T01:45:18.966351+00:00",
-    "last_seen_at": "2026-12-27T02:44:47.350969+00:00",
+    "last_seen_at": "2026-12-27T09:28:46.901239+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -1787,7 +1813,7 @@
   {
     "id": "marktplaats-html:m2479360984",
     "found_at": "2026-12-21T19:29:02.348032+00:00",
-    "last_seen_at": "2026-12-27T02:44:53.004037+00:00",
+    "last_seen_at": "2026-12-27T09:28:52.601548+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -1813,7 +1839,7 @@
   {
     "id": "marktplaats-html:m2479277391",
     "found_at": "2026-12-21T19:29:02.346597+00:00",
-    "last_seen_at": "2026-12-27T02:44:53.004322+00:00",
+    "last_seen_at": "2026-12-27T09:28:52.601778+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -1839,7 +1865,7 @@
   {
     "id": "marktplaats-html:m2479268811",
     "found_at": "2026-12-21T19:28:59.640717+00:00",
-    "last_seen_at": "2026-12-27T02:44:50.406955+00:00",
+    "last_seen_at": "2026-12-27T09:28:49.922714+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
@@ -2182,7 +2208,7 @@
   {
     "id": "marktplaats-html:m2479252975",
     "found_at": "2026-12-21T09:43:04.137915+00:00",
-    "last_seen_at": "2026-12-27T02:44:23.098771+00:00",
+    "last_seen_at": "2026-12-27T09:28:19.820743+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -3192,7 +3218,7 @@
   {
     "id": "marktplaats-html:m2478566151",
     "found_at": "2026-12-19T11:40:27.973473+00:00",
-    "last_seen_at": "2026-12-27T02:44:53.003673+00:00",
+    "last_seen_at": "2026-12-27T09:28:52.601301+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -3313,7 +3339,7 @@
   {
     "id": "marktplaats-html:m2478469418",
     "found_at": "2026-12-19T05:58:53.862857+00:00",
-    "last_seen_at": "2026-12-27T02:44:44.394862+00:00",
+    "last_seen_at": "2026-12-27T09:28:44.008191+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -3600,7 +3626,7 @@
   {
     "id": "marktplaats-html:a1535332252",
     "found_at": "2026-12-18T18:01:36.908000+00:00",
-    "last_seen_at": "2026-12-27T02:44:20.324936+00:00",
+    "last_seen_at": "2026-12-27T09:28:17.059037+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -3809,7 +3835,7 @@
   {
     "id": "marktplaats-html:a1529222601",
     "found_at": "2026-12-18T13:01:34.532070+00:00",
-    "last_seen_at": "2026-12-27T02:44:25.916169+00:00",
+    "last_seen_at": "2026-12-27T09:28:22.539783+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -4142,7 +4168,7 @@
   {
     "id": "marktplaats-html:a1535499259",
     "found_at": "2026-12-17T17:46:36.009319+00:00",
-    "last_seen_at": "2026-12-27T02:44:20.325601+00:00",
+    "last_seen_at": "2026-12-27T09:28:17.058551+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -4472,7 +4498,7 @@
   {
     "id": "marktplaats-html:m2472310273",
     "found_at": "2026-12-17T00:06:51.313649+00:00",
-    "last_seen_at": "2026-12-27T02:45:03.749743+00:00",
+    "last_seen_at": "2026-12-27T09:29:03.941322+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
@@ -4828,7 +4854,7 @@
   {
     "id": "marktplaats-html:a1535330822",
     "found_at": "2026-12-16T18:14:11.303076+00:00",
-    "last_seen_at": "2026-12-26T15:56:30.125213+00:00",
+    "last_seen_at": "2026-12-27T09:28:35.435499+00:00",
     "source": "marktplaats-html",
     "query": "fluke",
     "category_hint": "Meetapparatuur",
@@ -4880,7 +4906,7 @@
   {
     "id": "marktplaats-html:a1527672640",
     "found_at": "2026-12-16T18:14:08.488365+00:00",
-    "last_seen_at": "2026-12-27T02:44:34.292963+00:00",
+    "last_seen_at": "2026-12-27T09:28:32.319746+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -4906,7 +4932,7 @@
   {
     "id": "marktplaats-html:a1535336402",
     "found_at": "2026-12-16T18:14:08.487459+00:00",
-    "last_seen_at": "2026-12-27T02:44:34.292073+00:00",
+    "last_seen_at": "2026-12-27T09:28:32.319049+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -4958,7 +4984,7 @@
   {
     "id": "marktplaats-html:a1531736435",
     "found_at": "2026-12-16T18:14:05.063509+00:00",
-    "last_seen_at": "2026-12-26T15:56:23.572385+00:00",
+    "last_seen_at": "2026-12-27T09:28:29.367918+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -5010,7 +5036,7 @@
   {
     "id": "marktplaats-html:a1535536404",
     "found_at": "2026-12-16T18:14:02.128942+00:00",
-    "last_seen_at": "2026-12-27T02:44:28.522266+00:00",
+    "last_seen_at": "2026-12-27T09:28:25.446089+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -5170,7 +5196,7 @@
   {
     "id": "marktplaats-html:a1535297395",
     "found_at": "2026-12-16T18:13:58.501049+00:00",
-    "last_seen_at": "2026-12-27T02:44:25.915357+00:00",
+    "last_seen_at": "2026-12-27T09:28:22.539131+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -5341,7 +5367,7 @@
   {
     "id": "marktplaats-html:a1534238912",
     "found_at": "2026-12-16T18:13:51.938180+00:00",
-    "last_seen_at": "2026-12-27T02:44:20.322035+00:00",
+    "last_seen_at": "2026-12-27T09:28:17.057044+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -5627,7 +5653,7 @@
   {
     "id": "marktplaats-html:m2476093413",
     "found_at": "2026-12-14T21:36:04.611867+00:00",
-    "last_seen_at": "2026-12-27T02:45:06.583019+00:00",
+    "last_seen_at": "2026-12-27T09:29:07.342467+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
@@ -5669,7 +5695,7 @@
   {
     "id": "marktplaats-html:a1535256709",
     "found_at": "2026-12-14T21:36:04.611557+00:00",
-    "last_seen_at": "2026-12-27T02:45:06.582364+00:00",
+    "last_seen_at": "2026-12-27T09:29:07.341972+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
@@ -5695,7 +5721,7 @@
   {
     "id": "marktplaats-html:a1535256620",
     "found_at": "2026-12-14T21:35:59.053173+00:00",
-    "last_seen_at": "2026-12-27T02:45:01.260224+00:00",
+    "last_seen_at": "2026-12-27T09:29:01.279818+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
@@ -5721,7 +5747,7 @@
   {
     "id": "marktplaats-html:a1535256526",
     "found_at": "2026-12-14T21:35:59.052845+00:00",
-    "last_seen_at": "2026-12-27T02:45:01.259912+00:00",
+    "last_seen_at": "2026-12-27T09:29:01.279573+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
@@ -6320,7 +6346,7 @@
   {
     "id": "marktplaats-html:m2476608585",
     "found_at": "2026-12-13T13:36:57.548268+00:00",
-    "last_seen_at": "2026-12-27T02:44:44.395410+00:00",
+    "last_seen_at": "2026-12-27T09:28:44.008609+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -6410,7 +6436,7 @@
   {
     "id": "marktplaats-html:a1533737914",
     "found_at": "2026-12-13T13:36:43.377988+00:00",
-    "last_seen_at": "2026-12-27T02:44:31.522123+00:00",
+    "last_seen_at": "2026-12-27T09:28:29.368162+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -6540,7 +6566,7 @@
   {
     "id": "marktplaats-html:m2462659362",
     "found_at": "2026-12-12T08:23:35.779606+00:00",
-    "last_seen_at": "2026-12-27T02:44:55.638542+00:00",
+    "last_seen_at": "2026-12-27T09:28:55.271955+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
@@ -6988,7 +7014,7 @@
   {
     "id": "marktplaats-html:a1535256539",
     "found_at": "2026-12-08T20:36:02.661928+00:00",
-    "last_seen_at": "2026-12-27T02:45:06.582705+00:00",
+    "last_seen_at": "2026-12-27T09:29:07.342228+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
@@ -7014,7 +7040,7 @@
   {
     "id": "marktplaats-html:a1535256622",
     "found_at": "2026-12-08T20:36:02.661039+00:00",
-    "last_seen_at": "2026-12-27T02:45:06.581997+00:00",
+    "last_seen_at": "2026-12-27T09:29:07.341660+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
@@ -7066,7 +7092,7 @@
   {
     "id": "marktplaats-html:a1535256515",
     "found_at": "2026-12-08T20:35:59.754658+00:00",
-    "last_seen_at": "2026-12-27T02:45:03.749175+00:00",
+    "last_seen_at": "2026-12-27T09:29:03.941109+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
@@ -7092,7 +7118,7 @@
   {
     "id": "marktplaats-html:a1535256492",
     "found_at": "2026-12-08T20:35:59.754370+00:00",
-    "last_seen_at": "2026-12-27T02:45:03.749455+00:00",
+    "last_seen_at": "2026-12-27T09:29:03.940893+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
@@ -7118,7 +7144,7 @@
   {
     "id": "marktplaats-html:a1535256516",
     "found_at": "2026-12-08T20:35:56.326258+00:00",
-    "last_seen_at": "2026-12-27T02:45:01.259578+00:00",
+    "last_seen_at": "2026-12-27T09:29:01.279330+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
@@ -7144,7 +7170,7 @@
   {
     "id": "marktplaats-html:a1535256294",
     "found_at": "2026-12-08T20:35:29.699834+00:00",
-    "last_seen_at": "2026-12-27T02:45:03.748504+00:00",
+    "last_seen_at": "2026-12-27T09:29:03.940359+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
@@ -7170,7 +7196,7 @@
   {
     "id": "marktplaats-html:a1535230262",
     "found_at": "2026-12-08T20:35:26.335687+00:00",
-    "last_seen_at": "2026-12-26T23:27:09.530506+00:00",
+    "last_seen_at": "2026-12-27T09:28:32.320022+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -7222,7 +7248,7 @@
   {
     "id": "marktplaats-html:a1535256421",
     "found_at": "2026-12-08T20:35:23.294103+00:00",
-    "last_seen_at": "2026-12-27T02:45:01.258856+00:00",
+    "last_seen_at": "2026-12-27T09:29:01.278732+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
@@ -9077,7 +9103,7 @@
   {
     "id": "marktplaats-html:a1535127135",
     "found_at": "2026-12-05T21:25:57.572350+00:00",
-    "last_seen_at": "2026-12-26T23:26:58.767544+00:00",
+    "last_seen_at": "2026-12-27T09:28:19.820135+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -10256,12 +10282,12 @@
   {
     "id": "marktplaats-html:a1522759373",
     "found_at": "2026-12-03T11:05:12.056518+00:00",
-    "last_seen_at": "2026-12-27T02:44:55.637950+00:00",
+    "last_seen_at": "2026-12-27T09:28:55.271484+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
     "title": "Queen - The Miracle",
-    "description": "Bewaren in Mijn Favorieten Queen - The Miracle Interesse in dit artikel? Bezoek onze vintage music store webshop voor uitgebreide informatie over de staat, uitgave, eventuele bijzonderheden en actuele beschikbaarheid. Bestel eenvoudig en uitsluite Gebruikt Ophalen of Verzenden € 4,95 19 dec 26 Vintage Music Store Zoetermeer Bewaren in Mijn Favorieten Queen - The Miracle € 4,95 Interesse in dit artikel? Bezoek onze vintage music store webshop voor uitgebreide informatie over de staat, uitgave, eventuele bijzonderheden en actuele beschikbaarheid. Bestel eenvoudig en uitsluite Gebruikt Ophalen of Verzenden Vintage Music Store Zoetermeer 19 dec 26 Bewaren in Mijn Favorieten Queen - The Miracle € 4,95 Details Ophalen of Verzenden Gebruikt Interesse in dit artikel? Bezoek onze vintage music store webshop voor uitgebreide informatie over de staat, uitgave, eventuele bijzonderheden en actuele be",
+    "description": "Bewaren in Mijn Favorieten Queen - The Miracle Interesse in dit artikel? Bezoek onze vintage music store webshop voor uitgebreide informatie over de staat, uitgave, eventuele bijzonderheden en actuele beschikbaarheid. Bestel eenvoudig en uitsluite Gebruikt Ophalen of Verzenden € 4,95 20 dec 26 Vintage Music Store Zoetermeer Bewaren in Mijn Favorieten Queen - The Miracle € 4,95 Interesse in dit artikel? Bezoek onze vintage music store webshop voor uitgebreide informatie over de staat, uitgave, eventuele bijzonderheden en actuele beschikbaarheid. Bestel eenvoudig en uitsluite Gebruikt Ophalen of Verzenden Vintage Music Store Zoetermeer 20 dec 26 Bewaren in Mijn Favorieten Queen - The Miracle € 4,95 Details Ophalen of Verzenden Gebruikt Interesse in dit artikel? Bezoek onze vintage music store webshop voor uitgebreide informatie over de staat, uitgave, eventuele bijzonderheden en actuele be",
     "url": "https://www.marktplaats.nl/v/cd-s-en-dvd-s/cd-s-dance-en-house/a1522759373-queen-the-miracle",
     "asking_price": 4.95,
     "previous_asking_price": null,
@@ -10374,7 +10400,7 @@
   {
     "id": "marktplaats-html:a1535022770",
     "found_at": "2026-12-03T11:05:03.515324+00:00",
-    "last_seen_at": "2026-12-27T02:44:47.350239+00:00",
+    "last_seen_at": "2026-12-27T09:28:46.900658+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -10897,7 +10923,7 @@
   {
     "id": "marktplaats-html:a1534952117",
     "found_at": "2026-12-02T08:56:07.044140+00:00",
-    "last_seen_at": "2026-12-27T02:45:03.748874+00:00",
+    "last_seen_at": "2026-12-27T09:29:03.940651+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
@@ -11786,7 +11812,7 @@
   {
     "id": "marktplaats-html:a1534633259",
     "found_at": "2026-12-01T11:06:43.496453+00:00",
-    "last_seen_at": "2026-12-27T02:44:25.914541+00:00",
+    "last_seen_at": "2026-12-27T09:28:22.538463+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -12009,7 +12035,7 @@
   {
     "id": "marktplaats-html:m2472069198",
     "found_at": "2026-11-30T22:27:54.523359+00:00",
-    "last_seen_at": "2026-12-27T02:44:44.394496+00:00",
+    "last_seen_at": "2026-12-27T09:28:44.007895+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -14276,7 +14302,7 @@
   {
     "id": "marktplaats-html:a1484860967",
     "found_at": "2026-11-28T04:20:54.770865+00:00",
-    "last_seen_at": "2026-12-27T02:44:23.096827+00:00",
+    "last_seen_at": "2026-12-27T09:28:19.819127+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -17160,7 +17186,7 @@
   {
     "id": "marktplaats-html:a1526334100",
     "found_at": "2026-11-24T20:24:21.209118+00:00",
-    "last_seen_at": "2026-12-27T02:44:58.468833+00:00",
+    "last_seen_at": "2026-12-27T09:28:58.184902+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -17621,7 +17647,7 @@
   {
     "id": "marktplaats-html:a1513171378",
     "found_at": "2026-11-24T09:47:52.038413+00:00",
-    "last_seen_at": "2026-12-27T02:45:09.742131+00:00",
+    "last_seen_at": "2026-12-27T09:29:10.074992+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -17699,7 +17725,7 @@
   {
     "id": "marktplaats-html:a1534496164",
     "found_at": "2026-11-24T09:47:15.543934+00:00",
-    "last_seen_at": "2026-12-27T02:44:34.292656+00:00",
+    "last_seen_at": "2026-12-27T09:28:32.319527+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -17777,7 +17803,7 @@
   {
     "id": "marktplaats-html:a1045761226",
     "found_at": "2026-11-24T00:07:11.933662+00:00",
-    "last_seen_at": "2026-12-27T02:45:09.741819+00:00",
+    "last_seen_at": "2026-12-27T09:29:10.074744+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -17803,7 +17829,7 @@
   {
     "id": "marktplaats-html:a1512620259",
     "found_at": "2026-11-24T00:07:11.933429+00:00",
-    "last_seen_at": "2026-12-27T02:45:09.741464+00:00",
+    "last_seen_at": "2026-12-27T09:29:10.074495+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -18483,7 +18509,7 @@
   {
     "id": "marktplaats-html:a1512619081",
     "found_at": "2026-11-23T12:23:25.059395+00:00",
-    "last_seen_at": "2026-12-27T02:45:09.740802+00:00",
+    "last_seen_at": "2026-12-27T09:29:10.073977+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -18509,7 +18535,7 @@
   {
     "id": "marktplaats-html:a1512681175",
     "found_at": "2026-11-23T12:23:25.059140+00:00",
-    "last_seen_at": "2026-12-27T02:45:09.741173+00:00",
+    "last_seen_at": "2026-12-27T09:29:10.074272+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -18535,7 +18561,7 @@
   {
     "id": "marktplaats-html:a1519149645",
     "found_at": "2026-11-23T12:23:22.346942+00:00",
-    "last_seen_at": "2026-12-27T02:45:06.583313+00:00",
+    "last_seen_at": "2026-12-27T09:29:07.342690+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
@@ -18948,7 +18974,7 @@
   {
     "id": "marktplaats-html:a1514475919",
     "found_at": "2026-11-23T03:07:05.862100+00:00",
-    "last_seen_at": "2026-12-27T02:45:01.259236+00:00",
+    "last_seen_at": "2026-12-27T09:29:01.279066+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
@@ -19052,7 +19078,7 @@
   {
     "id": "marktplaats-html:a1511948604",
     "found_at": "2026-11-23T03:06:35.912215+00:00",
-    "last_seen_at": "2026-12-27T02:44:34.292367+00:00",
+    "last_seen_at": "2026-12-27T09:28:32.319300+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -19941,7 +19967,7 @@
   {
     "id": "marktplaats-html:a1506930546",
     "found_at": "2026-11-22T09:41:57.513404+00:00",
-    "last_seen_at": "2026-12-27T02:44:20.324339+00:00",
+    "last_seen_at": "2026-12-27T09:28:17.058086+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -20045,7 +20071,7 @@
   {
     "id": "marktplaats-html:m2468570875",
     "found_at": "2026-11-21T22:04:42.651479+00:00",
-    "last_seen_at": "2026-12-27T02:44:44.395136+00:00",
+    "last_seen_at": "2026-12-27T09:28:44.008398+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -20666,7 +20692,7 @@
   {
     "id": "marktplaats-html:a1215170017",
     "found_at": "2026-11-21T16:57:46.328822+00:00",
-    "last_seen_at": "2026-12-27T02:44:50.405702+00:00",
+    "last_seen_at": "2026-12-27T09:28:49.921735+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
@@ -21045,7 +21071,7 @@
   {
     "id": "marktplaats-html:a1534323885",
     "found_at": "2026-11-21T09:42:13.007641+00:00",
-    "last_seen_at": "2026-12-27T02:44:28.522936+00:00",
+    "last_seen_at": "2026-12-27T09:28:25.446597+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -22820,7 +22846,7 @@
   {
     "id": "marktplaats-html:a1493395450",
     "found_at": "2026-11-19T17:13:31.517170+00:00",
-    "last_seen_at": "2026-12-27T02:44:41.916280+00:00",
+    "last_seen_at": "2026-12-27T09:28:41.203565+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
@@ -22971,7 +22997,7 @@
   {
     "id": "marktplaats-html:a1430080515",
     "found_at": "2026-11-19T08:00:31.847453+00:00",
-    "last_seen_at": "2026-12-27T02:44:41.916006+00:00",
+    "last_seen_at": "2026-12-27T09:28:41.203355+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
@@ -23061,7 +23087,7 @@
   {
     "id": "marktplaats-html:a1527566053",
     "found_at": "2026-11-19T08:00:31.846880+00:00",
-    "last_seen_at": "2026-12-27T02:44:41.915404+00:00",
+    "last_seen_at": "2026-12-27T09:28:41.202892+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
@@ -23151,7 +23177,7 @@
   {
     "id": "marktplaats-html:a1528677250",
     "found_at": "2026-11-19T08:00:31.846561+00:00",
-    "last_seen_at": "2026-12-27T02:44:41.915737+00:00",
+    "last_seen_at": "2026-12-27T09:28:41.203154+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
@@ -23371,7 +23397,7 @@
   {
     "id": "marktplaats-html:a1530197773",
     "found_at": "2026-11-19T00:50:36.993514+00:00",
-    "last_seen_at": "2026-12-27T02:44:36.878807+00:00",
+    "last_seen_at": "2026-12-27T09:28:35.436031+00:00",
     "source": "marktplaats-html",
     "query": "fluke",
     "category_hint": "Meetapparatuur",
@@ -24013,7 +24039,7 @@
   {
     "id": "marktplaats-html:a1484746591",
     "found_at": "2026-11-18T02:19:55.227449+00:00",
-    "last_seen_at": "2026-12-27T02:44:28.521542+00:00",
+    "last_seen_at": "2026-12-27T09:28:25.445498+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -25802,7 +25828,7 @@
   {
     "id": "marktplaats-html:a1500542653",
     "found_at": "2026-11-15T23:34:03.758191+00:00",
-    "last_seen_at": "2026-12-27T02:44:31.522437+00:00",
+    "last_seen_at": "2026-12-27T09:28:29.368394+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -25987,7 +26013,7 @@
   {
     "id": "marktplaats-html:m2466211752",
     "found_at": "2026-11-15T19:45:32.211375+00:00",
-    "last_seen_at": "2026-12-27T02:44:47.351293+00:00",
+    "last_seen_at": "2026-12-27T09:28:46.901485+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -26616,7 +26642,7 @@
   {
     "id": "marktplaats-html:a1527264976",
     "found_at": "2026-11-14T20:30:21.127718+00:00",
-    "last_seen_at": "2026-12-27T02:44:50.406052+00:00",
+    "last_seen_at": "2026-12-27T09:28:49.922033+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
@@ -26999,7 +27025,7 @@
   {
     "id": "marktplaats-html:m2465738275",
     "found_at": "2026-11-14T15:57:44.088366+00:00",
-    "last_seen_at": "2026-12-27T02:44:25.916865+00:00",
+    "last_seen_at": "2026-12-27T09:28:22.540314+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -27163,7 +27189,7 @@
   {
     "id": "marktplaats-html:a1528541880",
     "found_at": "2026-11-14T09:26:22.734193+00:00",
-    "last_seen_at": "2026-12-27T02:44:31.521836+00:00",
+    "last_seen_at": "2026-12-27T09:28:29.367679+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -28160,7 +28186,7 @@
   {
     "id": "marktplaats-html:a1523967553",
     "found_at": "2026-11-13T09:59:49.363836+00:00",
-    "last_seen_at": "2026-12-27T02:44:58.469526+00:00",
+    "last_seen_at": "2026-12-27T09:28:58.185432+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -36508,7 +36534,7 @@
   {
     "id": "marktplaats-html:a1532449644",
     "found_at": "2026-11-03T09:54:30.252745+00:00",
-    "last_seen_at": "2026-12-27T02:44:58.466745+00:00",
+    "last_seen_at": "2026-12-27T09:28:58.183255+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -39845,7 +39871,7 @@
   {
     "id": "marktplaats-html:a1533320513",
     "found_at": "2026-10-31T00:12:03.005623+00:00",
-    "last_seen_at": "2026-12-27T02:44:58.467438+00:00",
+    "last_seen_at": "2026-12-27T09:28:58.183832+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -40512,7 +40538,7 @@
   {
     "id": "marktplaats-html:a1532348672",
     "found_at": "2026-10-30T19:21:48.229972+00:00",
-    "last_seen_at": "2026-12-27T02:44:58.468177+00:00",
+    "last_seen_at": "2026-12-27T09:28:58.184395+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -42514,7 +42540,7 @@
   {
     "id": "marktplaats-html:a1532645511",
     "found_at": "2026-10-30T19:21:09.402994+00:00",
-    "last_seen_at": "2026-12-27T02:44:20.323660+00:00",
+    "last_seen_at": "2026-12-27T09:28:17.056263+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -72683,32 +72709,6 @@
     "result_status": "excluded",
     "is_deal": false,
     "exclusion_reason": "Controller/accessoire in plaats van console",
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
-    "id": "marktplaats-html:m2441795526",
-    "found_at": "2026-09-12T10:13:02.161733+00:00",
-    "last_seen_at": "2026-09-13T14:13:12.971874+00:00",
-    "source": "marktplaats-html",
-    "query": "jbl vintage speaker",
-    "category_hint": "Audio",
-    "title": "Leuke complete JBL On Stage Micro te koop!",
-    "description": "Bewaren in Mijn Favorieten Leuke complete JBL On Stage Micro te koop! Mooie compacte jbl speaker/dock, speciaal voor de oudere generatie ipods en iphones met de 30-pins aansluiting. De set wordt compleet geleverd met: jbl on stage micro originele jbl afstandsbediening o Ophalen of Verzenden Bieden Gisteren l1w Sliedrecht Bewaren in Mijn Favorieten Leuke complete JBL On Stage Micro te koop! Bieden Mooie compacte jbl speaker/dock, speciaal voor de oudere generatie ipods en iphones met de 30-pins aansluiting. De set wordt compleet geleverd met: jbl on stage micro originele jbl afstandsbediening o Ophalen of Verzenden l1w Sliedrecht Gisteren Bewaren in Mijn Favorieten Leuke complete JBL On Stage Micro te koop! Bieden Details Ophalen of Verzenden Minder dan 60 watt Overige typen JBL Mooie compacte jbl speaker/dock, speciaal voor de oudere generatie ipods en iphones met de 30-pins aansluiting.",
-    "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2441795526-leuke-complete-jbl-on-stage-micro-te-koop",
-    "asking_price": null,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
-    "promoted": false,
-    "matched_product": "JBL ON STAGE MICRO",
-    "recognition_confidence": 78,
-    "condition": "goed",
-    "analysis": null,
-    "result_status": "unpriced",
-    "is_deal": false,
-    "exclusion_reason": null,
     "repair": {
       "detected": false
     },
