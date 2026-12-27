@@ -132450,5 +132450,15 @@
       "asking_low": 50.0,
       "asking_high": 50.0
     }
+  ],
+  "JBL CHARGE 6 IN": [
+    {
+      "at": "2026-12-27T16:30:04.368263+00:00",
+      "sample_count": 1,
+      "median_asking": 125.0,
+      "estimated_resale": 111.25,
+      "asking_low": 125.0,
+      "asking_high": 125.0
+    }
   ]
 }
