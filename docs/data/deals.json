@@ -2,7 +2,7 @@
   {
     "id": "marktplaats-html:a1535717426",
     "found_at": "2026-12-30T17:55:03.936563+00:00",
-    "last_seen_at": "2026-12-30T17:55:03.936563+00:00",
+    "last_seen_at": "2026-12-30T23:04:12.006249+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -71,7 +71,7 @@
   {
     "id": "marktplaats-html:a1535994509",
     "found_at": "2026-12-30T17:54:28.378068+00:00",
-    "last_seen_at": "2026-12-30T17:54:28.378068+00:00",
+    "last_seen_at": "2026-12-30T23:03:42.088840+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -88,9 +88,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 280.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -127,7 +127,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -155,9 +155,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 260.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -194,7 +194,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -222,9 +222,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 279.95,
       "expected_resale": 524.59,
       "market_low": 362.61,
@@ -261,7 +261,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -358,9 +358,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 121.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -399,7 +399,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -427,9 +427,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 280.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -466,7 +466,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -477,16 +477,16 @@
   {
     "id": "marktplaats-html:a1523296065",
     "found_at": "2026-12-08T20:35:13.890437+00:00",
-    "last_seen_at": "2026-12-13T13:36:34.624606+00:00",
+    "last_seen_at": "2026-12-30T23:03:36.517912+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
     "title": "MarioSwitch.nl: Nintendo Switch OLED Joy-Con Grip - iDEAL!",
-    "description": "Bewaren in Mijn Favorieten MarioSwitch.nl: Nintendo Switch OLED Joy-Con Grip - iDEAL! Marioswitch.nl: morgen in huis! Nintendo switch oled joy-con grip - een subtiel redesign van de joy-con grip! Bestel ook op marioswitch.nl: - 6 maanden garantie! - Gemakkelijk bestellen via de website Zo goed als nieuw Ophalen of Verzenden € 2,99 Vandaag Topadvertentie MarioSwitch.nl Weesp Bewaren in Mijn Favorieten MarioSwitch.nl: Nintendo Switch OLED Joy-Con Grip - iDEAL! € 2,99 Marioswitch.nl: morgen in huis! Nintendo switch oled joy-con grip - een subtiel redesign van de joy-con grip! Bestel ook op marioswitch.nl: - 6 maanden garantie! - Gemakkelijk bestellen via de website Zo goed als nieuw Ophalen of Verzenden MarioSwitch.nl Weesp Vandaag Topadvertentie Bewaren in Mijn Favorieten MarioSwitch.nl: Nintendo Switch OLED Joy-Con Grip - iDEAL! € 2,99 Details Ophalen of Verzenden Zo goed als nieuw Marios",
+    "description": "Bewaren in Mijn Favorieten MarioSwitch.nl: Nintendo Switch OLED Joy-Con Grip - iDEAL! Marioswitch.nl: morgen in huis! Nintendo switch oled joy-con grip - een subtiel redesign van de joy-con grip! Bestel ook op marioswitch.nl: - 6 maanden garantie! - Gemakkelijk bestellen via de website Zo goed als nieuw Ophalen of Verzenden € 2,49 Vandaag Topadvertentie MarioSwitch.nl Weesp Bewaren in Mijn Favorieten MarioSwitch.nl: Nintendo Switch OLED Joy-Con Grip - iDEAL! € 2,49 Marioswitch.nl: morgen in huis! Nintendo switch oled joy-con grip - een subtiel redesign van de joy-con grip! Bestel ook op marioswitch.nl: - 6 maanden garantie! - Gemakkelijk bestellen via de website Zo goed als nieuw Ophalen of Verzenden MarioSwitch.nl Weesp Vandaag Topadvertentie Bewaren in Mijn Favorieten MarioSwitch.nl: Nintendo Switch OLED Joy-Con Grip - iDEAL! € 2,49 Details Ophalen of Verzenden Zo goed als nieuw Marios",
     "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-nintendo-switch/a1523296065-marioswitch-nl-nintendo-switch-oled-joy-con-grip-ideal",
-    "asking_price": 2.99,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
+    "asking_price": 2.49,
+    "previous_asking_price": 2.99,
+    "price_drop_percent": 16.7,
     "promoted": true,
     "matched_product": "Nintendo Switch OLED",
     "recognition_confidence": 93,
@@ -497,18 +497,18 @@
       "source": "Marktplaats profiel (3 niet-gepromote advertenties) + lokale referentiecatalogus",
       "valuation_basis": "Marktplaats profiel (3 niet-gepromote advertenties) + lokale referentiecatalogus",
       "valuation_samples": 3,
-      "asking_price": 2.99,
+      "asking_price": 2.49,
       "expected_resale": 235.86,
       "market_low": 216.43,
       "market_high": 262.11,
       "fees": 0.0,
       "risk_reserve": 19.53,
       "travel_cost": 0.0,
-      "expected_profit": 213.35,
-      "roi_percent": 7135.3,
-      "discount_percent": 98.7,
-      "opening_bid": 2.75,
-      "target_buy_price": 2.99,
+      "expected_profit": 213.85,
+      "roi_percent": 8588.2,
+      "discount_percent": 98.9,
+      "opening_bid": 2.29,
+      "target_buy_price": 2.49,
       "max_buy_price": 156.34,
       "deal_score": 100,
       "risk_score": 24,
@@ -632,9 +632,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 260.0,
       "expected_resale": 524.59,
       "market_low": 362.61,
@@ -671,7 +671,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -699,9 +699,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 44.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -740,7 +740,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -906,9 +906,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 280.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -945,7 +945,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -956,7 +956,7 @@
   {
     "id": "marktplaats-html:m2472069198",
     "found_at": "2026-11-30T22:27:54.523359+00:00",
-    "last_seen_at": "2026-12-30T17:54:48.371318+00:00",
+    "last_seen_at": "2026-12-30T23:03:58.470168+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -1146,9 +1146,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 225.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -1187,7 +1187,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -1284,9 +1284,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 77.0,
       "expected_resale": 524.59,
       "market_low": 362.61,
@@ -1325,7 +1325,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -1353,9 +1353,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 310.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -1392,7 +1392,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -1489,9 +1489,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 165.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -1530,7 +1530,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -1627,9 +1627,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 80.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -1668,7 +1668,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -1696,9 +1696,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 280.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -1735,7 +1735,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -1763,9 +1763,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 250.0,
       "expected_resale": 524.59,
       "market_low": 362.61,
@@ -1802,7 +1802,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -2242,9 +2242,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 85.0,
       "expected_resale": 524.59,
       "market_low": 362.61,
@@ -2283,7 +2283,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -2380,9 +2380,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 9.95,
       "expected_resale": 478.3,
       "market_low": 330.62,
@@ -2421,7 +2421,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -2449,9 +2449,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 10.0,
       "expected_resale": 478.3,
       "market_low": 330.62,
@@ -2490,7 +2490,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -2587,9 +2587,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 50.0,
       "expected_resale": 478.3,
       "market_low": 330.62,
@@ -2632,7 +2632,7 @@
     },
     "is_repair_deal": false,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     }
   },
@@ -2863,9 +2863,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 50.0,
       "expected_resale": 550.3,
       "market_low": 380.39,
@@ -2904,7 +2904,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -2932,9 +2932,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 150.0,
       "expected_resale": 524.59,
       "market_low": 362.61,
@@ -2973,7 +2973,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -3001,9 +3001,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 20.0,
       "expected_resale": 524.59,
       "market_low": 362.61,
@@ -3042,7 +3042,7 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
     },
     "repair": {
@@ -3206,22 +3206,22 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (37 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (37 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 37,
+      "source": "Marktplaats profiel (36 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (36 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 36,
       "asking_price": 100.0,
-      "expected_resale": 244.28,
+      "expected_resale": 242.56,
       "market_low": 202.04,
       "market_high": 290.22,
       "fees": 0.0,
-      "risk_reserve": 19.69,
+      "risk_reserve": 19.66,
       "travel_cost": 0.0,
-      "expected_profit": 124.59,
-      "roi_percent": 124.6,
-      "discount_percent": 59.1,
+      "expected_profit": 122.91,
+      "roi_percent": 122.9,
+      "discount_percent": 58.8,
       "opening_bid": 92.0,
       "target_buy_price": 100.0,
-      "max_buy_price": 164.59,
+      "max_buy_price": 162.91,
       "deal_score": 96,
       "risk_score": 24,
       "liquidity_score": 88,
@@ -3235,7 +3235,7 @@
       ],
       "score_breakdown": {
         "discount": 28,
-        "profit": 12.0,
+        "profit": 11.8,
         "roi": 18,
         "liquidity": 10.6,
         "confidence": 14.6,
@@ -3243,16 +3243,16 @@
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
       "quick_sale_value": 202.04,
-      "realistic_market_value": 244.28,
+      "realistic_market_value": 242.56,
       "optimistic_value": 290.22,
       "source_agreement_percent": null,
       "valuation_sources": [
         {
           "source": "Marktplaats",
-          "value": 258.1,
+          "value": 255.88,
           "low": 177.99,
           "high": 310.61,
-          "samples": 37,
+          "samples": 36,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -3270,8 +3270,8 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 37,
-      "median_asking": 290.0
+      "sample_count": 36,
+      "median_asking": 287.5
     },
     "repair": {
       "detected": false
@@ -3432,22 +3432,22 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (37 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (37 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 37,
+      "source": "Marktplaats profiel (36 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (36 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 36,
       "asking_price": 164.99,
-      "expected_resale": 281.06,
+      "expected_resale": 279.08,
       "market_low": 232.46,
       "market_high": 333.9,
       "fees": 0.0,
-      "risk_reserve": 5.4,
+      "risk_reserve": 5.36,
       "travel_cost": 0.0,
-      "expected_profit": 110.67,
-      "roi_percent": 67.1,
-      "discount_percent": 41.3,
+      "expected_profit": 108.73,
+      "roi_percent": 65.9,
+      "discount_percent": 40.9,
       "opening_bid": 151.79,
       "target_buy_price": 164.99,
-      "max_buy_price": 215.66,
+      "max_buy_price": 213.72,
       "deal_score": 91,
       "risk_score": 16,
       "liquidity_score": 88,
@@ -3458,25 +3458,25 @@
       "recommendation": "ZEER INTERESSANT",
       "risk_reasons": [],
       "score_breakdown": {
-        "discount": 25.7,
-        "profit": 10.6,
-        "roi": 15.1,
+        "discount": 25.4,
+        "profit": 10.4,
+        "roi": 14.8,
         "liquidity": 10.6,
         "confidence": 14.6,
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
       "quick_sale_value": 232.46,
-      "realistic_market_value": 281.06,
+      "realistic_market_value": 279.08,
       "optimistic_value": 333.9,
       "source_agreement_percent": null,
       "valuation_sources": [
         {
           "source": "Marktplaats",
-          "value": 258.1,
+          "value": 255.88,
           "low": 177.99,
           "high": 310.61,
-          "samples": 37,
+          "samples": 36,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -3494,8 +3494,8 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 37,
-      "median_asking": 290.0
+      "sample_count": 36,
+      "median_asking": 287.5
     },
     "repair": {
       "detected": false
@@ -3637,96 +3637,6 @@
     "is_repair_deal": false
   },
   {
-    "id": "marktplaats-html:m2470443776",
-    "found_at": "2026-11-26T22:55:48.070131+00:00",
-    "last_seen_at": "2026-11-26T22:55:48.070131+00:00",
-    "source": "marktplaats-html",
-    "query": "shure sm7b",
-    "category_hint": "Audio",
-    "title": "Shure SM7B Studiomicrofoon - Nieuw in doos",
-    "description": "Bewaren in Mijn Favorieten Shure SM7B Studiomicrofoon - Nieuw in doos Te koop aangeboden: een splinternieuwe shure sm7b dynamische studiomicrofoon. De industriële standaard voor podcasts, uitzendingen en professionele zangopnames. Levert een warme, heldere en gedetaille Zo goed als nieuw Ophalen of Verzenden € 164,99 Vandaag Evelina van Rossem Almere Bewaren in Mijn Favorieten Shure SM7B Studiomicrofoon - Nieuw in doos € 164,99 Te koop aangeboden: een splinternieuwe shure sm7b dynamische studiomicrofoon. De industriële standaard voor podcasts, uitzendingen en professionele zangopnames. Levert een warme, heldere en gedetaille Zo goed als nieuw Ophalen of Verzenden Evelina van Rossem Almere Vandaag Bewaren in Mijn Favorieten Shure SM7B Studiomicrofoon - Nieuw in doos € 164,99 Details Ophalen of Verzenden Zo goed als nieuw Studiomicrofoon Te koop aangeboden: een splinternieuwe shure sm7b dy",
-    "url": "https://www.marktplaats.nl/v/muziek-en-instrumenten/microfoons/m2470443776-shure-sm7b-studiomicrofoon-nieuw-in-doos",
-    "asking_price": 164.99,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
-    "promoted": false,
-    "matched_product": "Shure SM7B",
-    "recognition_confidence": 86,
-    "condition": "zo goed als nieuw",
-    "analysis": {
-      "matched_product": "Shure SM7B",
-      "category": "Audio",
-      "source": "Marktplaats profiel (37 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (37 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 37,
-      "asking_price": 164.99,
-      "expected_resale": 267.92,
-      "market_low": 221.59,
-      "market_high": 318.3,
-      "fees": 0.0,
-      "risk_reserve": 5.14,
-      "travel_cost": 0.0,
-      "expected_profit": 97.79,
-      "roi_percent": 59.3,
-      "discount_percent": 38.4,
-      "opening_bid": 151.79,
-      "target_buy_price": 164.99,
-      "max_buy_price": 202.78,
-      "deal_score": 87,
-      "risk_score": 16,
-      "liquidity_score": 88,
-      "confidence_percent": 81,
-      "recognition_confidence_percent": 86,
-      "market_confidence_percent": 77,
-      "verdict": "INTERESSANT",
-      "recommendation": "INTERESSANT",
-      "risk_reasons": [],
-      "score_breakdown": {
-        "discount": 23.9,
-        "profit": 9.4,
-        "roi": 13.3,
-        "liquidity": 10.6,
-        "confidence": 14.6,
-        "risk_penalty": 3.2
-      },
-      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.59,
-      "realistic_market_value": 267.92,
-      "optimistic_value": 318.3,
-      "source_agreement_percent": null,
-      "valuation_sources": [
-        {
-          "source": "Marktplaats",
-          "value": 258.1,
-          "low": 177.99,
-          "high": 310.61,
-          "samples": 37,
-          "kind": "actieve vraagprijzen"
-        },
-        {
-          "source": "Referentiecatalogus",
-          "value": 285.0,
-          "low": 256.5,
-          "high": 313.5,
-          "samples": 0,
-          "kind": "lokale handmatige referentie"
-        }
-      ],
-      "multi_source": true
-    },
-    "result_status": "deal",
-    "is_deal": true,
-    "exclusion_reason": null,
-    "market_profile": {
-      "sample_count": 37,
-      "median_asking": 290.0
-    },
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
     "id": "marktplaats-html:a1534139446",
     "found_at": "2026-11-19T00:50:22.312163+00:00",
     "last_seen_at": "2026-11-19T00:50:22.312163+00:00",
@@ -3794,96 +3704,6 @@
     "is_repair_deal": false
   },
   {
-    "id": "marktplaats-html:m2463650170",
-    "found_at": "2026-11-12T00:36:13.890619+00:00",
-    "last_seen_at": "2026-11-15T23:34:15.788398+00:00",
-    "source": "marktplaats-html",
-    "query": "shure sm7b",
-    "category_hint": "Audio",
-    "title": "Shure SM7B Legendarische Dynamische Zangmicrofoon",
-    "description": "Bewaren in Mijn Favorieten Shure SM7B Legendarische Dynamische Zangmicrofoon De shure sm7b is een legendarische dynamische microfoon die bekend staat om zijn uitzonderlijke geluidskwaliteit en veelzijdigheid. Perfect voor professionele zangopnames, podcasts, voice-overs en ins Zo goed als nieuw Ophalen of Verzenden € 164,99 Vandaag Dagtopper Arabella van Loon Almere Bewaren in Mijn Favorieten Shure SM7B Legendarische Dynamische Zangmicrofoon € 164,99 De shure sm7b is een legendarische dynamische microfoon die bekend staat om zijn uitzonderlijke geluidskwaliteit en veelzijdigheid. Perfect voor professionele zangopnames, podcasts, voice-overs en ins Zo goed als nieuw Ophalen of Verzenden Arabella van Loon Almere Vandaag Dagtopper Bewaren in Mijn Favorieten Shure SM7B Legendarische Dynamische Zangmicrofoon € 164,99 Details Ophalen of Verzenden Zo goed als nieuw Studiomicrofoon De shure sm7b",
-    "url": "https://www.marktplaats.nl/v/muziek-en-instrumenten/microfoons/m2463650170-shure-sm7b-legendarische-dynamische-zangmicrofoon",
-    "asking_price": 164.99,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
-    "promoted": true,
-    "matched_product": "Shure SM7B",
-    "recognition_confidence": 86,
-    "condition": "zo goed als nieuw",
-    "analysis": {
-      "matched_product": "Shure SM7B",
-      "category": "Audio",
-      "source": "Marktplaats profiel (37 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (37 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 37,
-      "asking_price": 164.99,
-      "expected_resale": 267.92,
-      "market_low": 221.59,
-      "market_high": 318.3,
-      "fees": 0.0,
-      "risk_reserve": 5.14,
-      "travel_cost": 0.0,
-      "expected_profit": 97.79,
-      "roi_percent": 59.3,
-      "discount_percent": 38.4,
-      "opening_bid": 151.79,
-      "target_buy_price": 164.99,
-      "max_buy_price": 202.78,
-      "deal_score": 87,
-      "risk_score": 16,
-      "liquidity_score": 88,
-      "confidence_percent": 81,
-      "recognition_confidence_percent": 86,
-      "market_confidence_percent": 77,
-      "verdict": "INTERESSANT",
-      "recommendation": "INTERESSANT",
-      "risk_reasons": [],
-      "score_breakdown": {
-        "discount": 23.9,
-        "profit": 9.4,
-        "roi": 13.3,
-        "liquidity": 10.6,
-        "confidence": 14.6,
-        "risk_penalty": 3.2
-      },
-      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.59,
-      "realistic_market_value": 267.92,
-      "optimistic_value": 318.3,
-      "source_agreement_percent": null,
-      "valuation_sources": [
-        {
-          "source": "Marktplaats",
-          "value": 258.1,
-          "low": 177.99,
-          "high": 310.61,
-          "samples": 37,
-          "kind": "actieve vraagprijzen"
-        },
-        {
-          "source": "Referentiecatalogus",
-          "value": 285.0,
-          "low": 256.5,
-          "high": 313.5,
-          "samples": 0,
-          "kind": "lokale handmatige referentie"
-        }
-      ],
-      "multi_source": true
-    },
-    "result_status": "deal",
-    "is_deal": true,
-    "exclusion_reason": null,
-    "market_profile": {
-      "sample_count": 37,
-      "median_asking": 290.0
-    },
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
     "id": "marktplaats-html:m2443344364",
     "found_at": "2026-09-16T14:46:42.389274+00:00",
     "last_seen_at": "2026-09-16T18:35:41.613093+00:00",
@@ -3903,9 +3723,9 @@
     "analysis": {
       "matched_product": "Microsoft Xbox Series X 1TB",
       "category": "Spelcomputers",
-      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 35,
+      "source": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (33 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 33,
       "asking_price": 350.0,
       "expected_resale": 524.59,
       "market_low": 362.61,
@@ -3942,8 +3762,188 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 35,
+      "sample_count": 33,
       "median_asking": 600.0
+    },
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
+    "id": "marktplaats-html:m2470443776",
+    "found_at": "2026-11-26T22:55:48.070131+00:00",
+    "last_seen_at": "2026-11-26T22:55:48.070131+00:00",
+    "source": "marktplaats-html",
+    "query": "shure sm7b",
+    "category_hint": "Audio",
+    "title": "Shure SM7B Studiomicrofoon - Nieuw in doos",
+    "description": "Bewaren in Mijn Favorieten Shure SM7B Studiomicrofoon - Nieuw in doos Te koop aangeboden: een splinternieuwe shure sm7b dynamische studiomicrofoon. De industriële standaard voor podcasts, uitzendingen en professionele zangopnames. Levert een warme, heldere en gedetaille Zo goed als nieuw Ophalen of Verzenden € 164,99 Vandaag Evelina van Rossem Almere Bewaren in Mijn Favorieten Shure SM7B Studiomicrofoon - Nieuw in doos € 164,99 Te koop aangeboden: een splinternieuwe shure sm7b dynamische studiomicrofoon. De industriële standaard voor podcasts, uitzendingen en professionele zangopnames. Levert een warme, heldere en gedetaille Zo goed als nieuw Ophalen of Verzenden Evelina van Rossem Almere Vandaag Bewaren in Mijn Favorieten Shure SM7B Studiomicrofoon - Nieuw in doos € 164,99 Details Ophalen of Verzenden Zo goed als nieuw Studiomicrofoon Te koop aangeboden: een splinternieuwe shure sm7b dy",
+    "url": "https://www.marktplaats.nl/v/muziek-en-instrumenten/microfoons/m2470443776-shure-sm7b-studiomicrofoon-nieuw-in-doos",
+    "asking_price": 164.99,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": false,
+    "matched_product": "Shure SM7B",
+    "recognition_confidence": 86,
+    "condition": "zo goed als nieuw",
+    "analysis": {
+      "matched_product": "Shure SM7B",
+      "category": "Audio",
+      "source": "Marktplaats profiel (36 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (36 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 36,
+      "asking_price": 164.99,
+      "expected_resale": 266.04,
+      "market_low": 221.59,
+      "market_high": 318.3,
+      "fees": 0.0,
+      "risk_reserve": 5.11,
+      "travel_cost": 0.0,
+      "expected_profit": 95.94,
+      "roi_percent": 58.1,
+      "discount_percent": 38.0,
+      "opening_bid": 135.03,
+      "target_buy_price": 153.44,
+      "max_buy_price": 200.93,
+      "deal_score": 86,
+      "risk_score": 16,
+      "liquidity_score": 88,
+      "confidence_percent": 81,
+      "recognition_confidence_percent": 86,
+      "market_confidence_percent": 77,
+      "verdict": "INTERESSANT",
+      "recommendation": "INTERESSANT",
+      "risk_reasons": [],
+      "score_breakdown": {
+        "discount": 23.6,
+        "profit": 9.2,
+        "roi": 13.1,
+        "liquidity": 10.6,
+        "confidence": 14.6,
+        "risk_penalty": 3.2
+      },
+      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
+      "quick_sale_value": 221.59,
+      "realistic_market_value": 266.04,
+      "optimistic_value": 318.3,
+      "source_agreement_percent": null,
+      "valuation_sources": [
+        {
+          "source": "Marktplaats",
+          "value": 255.88,
+          "low": 177.99,
+          "high": 310.61,
+          "samples": 36,
+          "kind": "actieve vraagprijzen"
+        },
+        {
+          "source": "Referentiecatalogus",
+          "value": 285.0,
+          "low": 256.5,
+          "high": 313.5,
+          "samples": 0,
+          "kind": "lokale handmatige referentie"
+        }
+      ],
+      "multi_source": true
+    },
+    "result_status": "deal",
+    "is_deal": true,
+    "exclusion_reason": null,
+    "market_profile": {
+      "sample_count": 36,
+      "median_asking": 287.5
+    },
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
+    "id": "marktplaats-html:m2463650170",
+    "found_at": "2026-11-12T00:36:13.890619+00:00",
+    "last_seen_at": "2026-11-15T23:34:15.788398+00:00",
+    "source": "marktplaats-html",
+    "query": "shure sm7b",
+    "category_hint": "Audio",
+    "title": "Shure SM7B Legendarische Dynamische Zangmicrofoon",
+    "description": "Bewaren in Mijn Favorieten Shure SM7B Legendarische Dynamische Zangmicrofoon De shure sm7b is een legendarische dynamische microfoon die bekend staat om zijn uitzonderlijke geluidskwaliteit en veelzijdigheid. Perfect voor professionele zangopnames, podcasts, voice-overs en ins Zo goed als nieuw Ophalen of Verzenden € 164,99 Vandaag Dagtopper Arabella van Loon Almere Bewaren in Mijn Favorieten Shure SM7B Legendarische Dynamische Zangmicrofoon € 164,99 De shure sm7b is een legendarische dynamische microfoon die bekend staat om zijn uitzonderlijke geluidskwaliteit en veelzijdigheid. Perfect voor professionele zangopnames, podcasts, voice-overs en ins Zo goed als nieuw Ophalen of Verzenden Arabella van Loon Almere Vandaag Dagtopper Bewaren in Mijn Favorieten Shure SM7B Legendarische Dynamische Zangmicrofoon € 164,99 Details Ophalen of Verzenden Zo goed als nieuw Studiomicrofoon De shure sm7b",
+    "url": "https://www.marktplaats.nl/v/muziek-en-instrumenten/microfoons/m2463650170-shure-sm7b-legendarische-dynamische-zangmicrofoon",
+    "asking_price": 164.99,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": "Shure SM7B",
+    "recognition_confidence": 86,
+    "condition": "zo goed als nieuw",
+    "analysis": {
+      "matched_product": "Shure SM7B",
+      "category": "Audio",
+      "source": "Marktplaats profiel (36 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (36 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 36,
+      "asking_price": 164.99,
+      "expected_resale": 266.04,
+      "market_low": 221.59,
+      "market_high": 318.3,
+      "fees": 0.0,
+      "risk_reserve": 5.11,
+      "travel_cost": 0.0,
+      "expected_profit": 95.94,
+      "roi_percent": 58.1,
+      "discount_percent": 38.0,
+      "opening_bid": 135.03,
+      "target_buy_price": 153.44,
+      "max_buy_price": 200.93,
+      "deal_score": 86,
+      "risk_score": 16,
+      "liquidity_score": 88,
+      "confidence_percent": 81,
+      "recognition_confidence_percent": 86,
+      "market_confidence_percent": 77,
+      "verdict": "INTERESSANT",
+      "recommendation": "INTERESSANT",
+      "risk_reasons": [],
+      "score_breakdown": {
+        "discount": 23.6,
+        "profit": 9.2,
+        "roi": 13.1,
+        "liquidity": 10.6,
+        "confidence": 14.6,
+        "risk_penalty": 3.2
+      },
+      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
+      "quick_sale_value": 221.59,
+      "realistic_market_value": 266.04,
+      "optimistic_value": 318.3,
+      "source_agreement_percent": null,
+      "valuation_sources": [
+        {
+          "source": "Marktplaats",
+          "value": 255.88,
+          "low": 177.99,
+          "high": 310.61,
+          "samples": 36,
+          "kind": "actieve vraagprijzen"
+        },
+        {
+          "source": "Referentiecatalogus",
+          "value": 285.0,
+          "low": 256.5,
+          "high": 313.5,
+          "samples": 0,
+          "kind": "lokale handmatige referentie"
+        }
+      ],
+      "multi_source": true
+    },
+    "result_status": "deal",
+    "is_deal": true,
+    "exclusion_reason": null,
+    "market_profile": {
+      "sample_count": 36,
+      "median_asking": 287.5
     },
     "repair": {
       "detected": false
