@@ -1,5 +1,141 @@
 [
   {
+    "id": "marktplaats-html:a1535717426",
+    "found_at": "2026-12-30T17:55:03.936563+00:00",
+    "last_seen_at": "2026-12-30T17:55:03.936563+00:00",
+    "source": "marktplaats-html",
+    "query": "ps5 defect",
+    "category_hint": "Spelcomputers",
+    "title": "Ride 4 (PlayStation 4)",
+    "description": "Bewaren in Mijn Favorieten Ride 4 (PlayStation 4) Ride 4 (playstation 4) met de ps4 versie van ride 4 is het mogelijk gratis te upgraden naar de ps5 versie t/m 31/4/2021. Hiervoor is wel een ps5 met disc-drive benodigd. Ben je klaar voor de ultieme c Gebruikt Verzenden € 29,99 Vandaag Topadvertentie Nedgame.nl Heel Nederland Bewaren in Mijn Favorieten Ride 4 (PlayStation 4) € 29,99 Ride 4 (playstation 4) met de ps4 versie van ride 4 is het mogelijk gratis te upgraden naar de ps5 versie t/m 31/4/2021. Hiervoor is wel een ps5 met disc-drive benodigd. Ben je klaar voor de ultieme c Gebruikt Verzenden Nedgame.nl Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Ride 4 (PlayStation 4) € 29,99 Details Verzenden Gebruikt Ride 4 (playstation 4) met de ps4 versie van ride 4 is het mogelijk gratis te upgraden naar de ps5 versie t/m 31/4/2021. Hiervoor is wel een ps5 met disc-drive b",
+    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/games-sony-playstation-4/a1535717426-ride-4-playstation-4",
+    "asking_price": 29.99,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": "Sony PlayStation 5 Disc (original)",
+    "recognition_confidence": 66,
+    "condition": "goed",
+    "analysis": {
+      "matched_product": "Sony PlayStation 5 Disc (original)",
+      "category": "Spelcomputers",
+      "source": "lokale referentiecatalogus",
+      "valuation_basis": "lokale referentiecatalogus",
+      "valuation_samples": 0,
+      "asking_price": 29.99,
+      "expected_resale": 316.2,
+      "market_low": 284.58,
+      "market_high": 347.82,
+      "fees": 0.0,
+      "risk_reserve": 22.59,
+      "travel_cost": 0.0,
+      "expected_profit": 263.62,
+      "roi_percent": 879.0,
+      "discount_percent": 90.5,
+      "opening_bid": 27.59,
+      "target_buy_price": 29.99,
+      "max_buy_price": 233.61,
+      "deal_score": 100,
+      "risk_score": 28,
+      "liquidity_score": 96,
+      "confidence_percent": 66,
+      "recognition_confidence_percent": 75,
+      "market_confidence_percent": 58,
+      "verdict": "TOPDEAL",
+      "recommendation": "ZEER INTERESSANT",
+      "risk_reasons": [
+        "Vraagprijs is <45% van geschatte waarde: extra fraude-/defectcheck"
+      ],
+      "score_breakdown": {
+        "discount": 28,
+        "profit": 24,
+        "roi": 18,
+        "liquidity": 11.5,
+        "confidence": 11.9,
+        "risk_penalty": 5.6
+      },
+      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen."
+    },
+    "result_status": "deal",
+    "is_deal": true,
+    "exclusion_reason": null,
+    "market_profile": {
+      "sample_count": 0,
+      "median_asking": null
+    },
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
+    "id": "marktplaats-html:a1535994509",
+    "found_at": "2026-12-30T17:54:28.378068+00:00",
+    "last_seen_at": "2026-12-30T17:54:28.378068+00:00",
+    "source": "marktplaats-html",
+    "query": "xbox series x",
+    "category_hint": "Spelcomputers",
+    "title": "Microsoft - Xbox Series X - Assassins Creed Black Flag",
+    "description": "Bewaren in Mijn Favorieten Microsoft - Xbox Series X - Assassins Creed Black Flag Assassin's creed black flag resynced collector's edition is een nieuwe game-editie voor xbox series x in de verzegelde originele verpakking; de console is niet inbegrepen. Beschrijving ik verk Nieuw € 280,00 Vandaag Topadvertentie Catawiki Heel Nederland Bewaren in Mijn Favorieten Microsoft - Xbox Series X - Assassins Creed Black Flag € 280,00 Assassin's creed black flag resynced collector's edition is een nieuwe game-editie voor xbox series x in de verzegelde originele verpakking; de console is niet inbegrepen. Beschrijving ik verk Nieuw Catawiki Heel Nederland Vandaag Topadvertentie Bewaren in Mijn Favorieten Microsoft - Xbox Series X - Assassins Creed Black Flag € 280,00 Details Nieuw Assassin's creed black flag resynced collector's edition is een nieuwe game-editie voor xbox series x in de verzegelde or",
+    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-overige-accessoires/a1535994509-microsoft-xbox-series-x-assassins-creed-black-flag",
+    "asking_price": 280.0,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": "Microsoft Xbox Series X 1TB",
+    "recognition_confidence": 93,
+    "condition": "nieuw",
+    "analysis": {
+      "matched_product": "Microsoft Xbox Series X 1TB",
+      "category": "Spelcomputers",
+      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 35,
+      "asking_price": 280.0,
+      "expected_resale": 550.3,
+      "market_low": 380.39,
+      "market_high": 583.32,
+      "fees": 0.0,
+      "risk_reserve": 11.89,
+      "travel_cost": 0.0,
+      "expected_profit": 258.41,
+      "roi_percent": 92.3,
+      "discount_percent": 49.1,
+      "opening_bid": 257.6,
+      "target_buy_price": 280.0,
+      "max_buy_price": 439.36,
+      "deal_score": 100,
+      "risk_score": 18,
+      "liquidity_score": 87,
+      "confidence_percent": 85,
+      "recognition_confidence_percent": 93,
+      "market_confidence_percent": 77,
+      "verdict": "TOPDEAL",
+      "recommendation": "ZEER INTERESSANT",
+      "risk_reasons": [],
+      "score_breakdown": {
+        "discount": 28,
+        "profit": 24,
+        "roi": 18,
+        "liquidity": 10.4,
+        "confidence": 15.2,
+        "risk_penalty": 3.6
+      },
+      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen."
+    },
+    "result_status": "deal",
+    "is_deal": true,
+    "exclusion_reason": null,
+    "market_profile": {
+      "sample_count": 35,
+      "median_asking": 600.0
+    },
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
     "id": "marktplaats-html:a1535570321",
     "found_at": "2026-12-20T06:40:33.852848+00:00",
     "last_seen_at": "2026-12-22T01:44:57.392383+00:00",
@@ -820,7 +956,7 @@
   {
     "id": "marktplaats-html:m2472069198",
     "found_at": "2026-11-30T22:27:54.523359+00:00",
-    "last_seen_at": "2026-12-30T10:25:55.450099+00:00",
+    "last_seen_at": "2026-12-30T17:54:48.371318+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -3070,23 +3206,23 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (38 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (38 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 38,
+      "source": "Marktplaats profiel (37 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (37 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 37,
       "asking_price": 100.0,
-      "expected_resale": 245.99,
+      "expected_resale": 244.28,
       "market_low": 202.04,
       "market_high": 290.22,
       "fees": 0.0,
-      "risk_reserve": 19.72,
+      "risk_reserve": 19.69,
       "travel_cost": 0.0,
-      "expected_profit": 126.27,
-      "roi_percent": 126.3,
-      "discount_percent": 59.3,
+      "expected_profit": 124.59,
+      "roi_percent": 124.6,
+      "discount_percent": 59.1,
       "opening_bid": 92.0,
       "target_buy_price": 100.0,
-      "max_buy_price": 166.27,
-      "deal_score": 97,
+      "max_buy_price": 164.59,
+      "deal_score": 96,
       "risk_score": 24,
       "liquidity_score": 88,
       "confidence_percent": 81,
@@ -3099,7 +3235,7 @@
       ],
       "score_breakdown": {
         "discount": 28,
-        "profit": 12.1,
+        "profit": 12.0,
         "roi": 18,
         "liquidity": 10.6,
         "confidence": 14.6,
@@ -3107,16 +3243,16 @@
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
       "quick_sale_value": 202.04,
-      "realistic_market_value": 245.99,
+      "realistic_market_value": 244.28,
       "optimistic_value": 290.22,
       "source_agreement_percent": null,
       "valuation_sources": [
         {
           "source": "Marktplaats",
-          "value": 260.32,
+          "value": 258.1,
           "low": 177.99,
           "high": 310.61,
-          "samples": 38,
+          "samples": 37,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -3134,8 +3270,8 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 38,
-      "median_asking": 292.5
+      "sample_count": 37,
+      "median_asking": 290.0
     },
     "repair": {
       "detected": false
@@ -3210,96 +3346,6 @@
     "is_repair_deal": false
   },
   {
-    "id": "marktplaats-html:m2443793961",
-    "found_at": "2026-09-17T19:40:49.744172+00:00",
-    "last_seen_at": "2026-09-30T14:14:47.276966+00:00",
-    "source": "marktplaats-html",
-    "query": "shure sm7b",
-    "category_hint": "Audio",
-    "title": "Shure SM7B",
-    "description": "Bewaren in Mijn Favorieten Shure SM7B Shure sm7b • product: shure sm7b • staat: gloed nieuw • model: sm7b • garantie: verlopen • inclusief: aankoop bon • reden van verkoop: gekocht via een veiling, maar uiteindelijk niet nodig. • Ophalen Nieuw Ophalen of Verzenden € 164,99 Vandaag Dagtopper Fenna van Kessel Almere Bewaren in Mijn Favorieten Shure SM7B € 164,99 Shure sm7b • product: shure sm7b • staat: gloed nieuw • model: sm7b • garantie: verlopen • inclusief: aankoop bon • reden van verkoop: gekocht via een veiling, maar uiteindelijk niet nodig. • Ophalen Nieuw Ophalen of Verzenden Fenna van Kessel Almere Vandaag Dagtopper Bewaren in Mijn Favorieten Shure SM7B € 164,99 Details Ophalen of Verzenden Nieuw Studiomicrofoon Shure sm7b • product: shure sm7b • staat: gloed nieuw • model: sm7b • garantie: verlopen • inclusief: aankoop bon • reden van verkoop: gekocht via een veiling, maar uitei",
-    "url": "https://www.marktplaats.nl/v/muziek-en-instrumenten/microfoons/m2443793961-shure-sm7b",
-    "asking_price": 164.99,
-    "previous_asking_price": 174.99,
-    "price_drop_percent": 0.0,
-    "promoted": true,
-    "matched_product": "Shure SM7B",
-    "recognition_confidence": 86,
-    "condition": "nieuw",
-    "analysis": {
-      "matched_product": "Shure SM7B",
-      "category": "Audio",
-      "source": "Marktplaats profiel (38 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (38 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 38,
-      "asking_price": 164.99,
-      "expected_resale": 283.03,
-      "market_low": 232.46,
-      "market_high": 333.9,
-      "fees": 0.0,
-      "risk_reserve": 5.43,
-      "travel_cost": 0.0,
-      "expected_profit": 112.6,
-      "roi_percent": 68.2,
-      "discount_percent": 41.7,
-      "opening_bid": 151.79,
-      "target_buy_price": 164.99,
-      "max_buy_price": 217.59,
-      "deal_score": 92,
-      "risk_score": 16,
-      "liquidity_score": 88,
-      "confidence_percent": 81,
-      "recognition_confidence_percent": 86,
-      "market_confidence_percent": 77,
-      "verdict": "TOPDEAL",
-      "recommendation": "ZEER INTERESSANT",
-      "risk_reasons": [],
-      "score_breakdown": {
-        "discount": 25.9,
-        "profit": 10.8,
-        "roi": 15.4,
-        "liquidity": 10.6,
-        "confidence": 14.6,
-        "risk_penalty": 3.2
-      },
-      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 232.46,
-      "realistic_market_value": 283.03,
-      "optimistic_value": 333.9,
-      "source_agreement_percent": null,
-      "valuation_sources": [
-        {
-          "source": "Marktplaats",
-          "value": 260.32,
-          "low": 177.99,
-          "high": 310.61,
-          "samples": 38,
-          "kind": "actieve vraagprijzen"
-        },
-        {
-          "source": "Referentiecatalogus",
-          "value": 285.0,
-          "low": 256.5,
-          "high": 313.5,
-          "samples": 0,
-          "kind": "lokale handmatige referentie"
-        }
-      ],
-      "multi_source": true
-    },
-    "result_status": "deal",
-    "is_deal": true,
-    "exclusion_reason": null,
-    "market_profile": {
-      "sample_count": 38,
-      "median_asking": 292.5
-    },
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
     "id": "marktplaats-html:a1535397679",
     "found_at": "2026-12-16T18:13:55.043371+00:00",
     "last_seen_at": "2026-12-21T02:44:06.218383+00:00",
@@ -3360,6 +3406,96 @@
     "market_profile": {
       "sample_count": 3,
       "median_asking": 249.98
+    },
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
+    "id": "marktplaats-html:m2443793961",
+    "found_at": "2026-09-17T19:40:49.744172+00:00",
+    "last_seen_at": "2026-09-30T14:14:47.276966+00:00",
+    "source": "marktplaats-html",
+    "query": "shure sm7b",
+    "category_hint": "Audio",
+    "title": "Shure SM7B",
+    "description": "Bewaren in Mijn Favorieten Shure SM7B Shure sm7b • product: shure sm7b • staat: gloed nieuw • model: sm7b • garantie: verlopen • inclusief: aankoop bon • reden van verkoop: gekocht via een veiling, maar uiteindelijk niet nodig. • Ophalen Nieuw Ophalen of Verzenden € 164,99 Vandaag Dagtopper Fenna van Kessel Almere Bewaren in Mijn Favorieten Shure SM7B € 164,99 Shure sm7b • product: shure sm7b • staat: gloed nieuw • model: sm7b • garantie: verlopen • inclusief: aankoop bon • reden van verkoop: gekocht via een veiling, maar uiteindelijk niet nodig. • Ophalen Nieuw Ophalen of Verzenden Fenna van Kessel Almere Vandaag Dagtopper Bewaren in Mijn Favorieten Shure SM7B € 164,99 Details Ophalen of Verzenden Nieuw Studiomicrofoon Shure sm7b • product: shure sm7b • staat: gloed nieuw • model: sm7b • garantie: verlopen • inclusief: aankoop bon • reden van verkoop: gekocht via een veiling, maar uitei",
+    "url": "https://www.marktplaats.nl/v/muziek-en-instrumenten/microfoons/m2443793961-shure-sm7b",
+    "asking_price": 164.99,
+    "previous_asking_price": 174.99,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": "Shure SM7B",
+    "recognition_confidence": 86,
+    "condition": "nieuw",
+    "analysis": {
+      "matched_product": "Shure SM7B",
+      "category": "Audio",
+      "source": "Marktplaats profiel (37 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (37 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 37,
+      "asking_price": 164.99,
+      "expected_resale": 281.06,
+      "market_low": 232.46,
+      "market_high": 333.9,
+      "fees": 0.0,
+      "risk_reserve": 5.4,
+      "travel_cost": 0.0,
+      "expected_profit": 110.67,
+      "roi_percent": 67.1,
+      "discount_percent": 41.3,
+      "opening_bid": 151.79,
+      "target_buy_price": 164.99,
+      "max_buy_price": 215.66,
+      "deal_score": 91,
+      "risk_score": 16,
+      "liquidity_score": 88,
+      "confidence_percent": 81,
+      "recognition_confidence_percent": 86,
+      "market_confidence_percent": 77,
+      "verdict": "TOPDEAL",
+      "recommendation": "ZEER INTERESSANT",
+      "risk_reasons": [],
+      "score_breakdown": {
+        "discount": 25.7,
+        "profit": 10.6,
+        "roi": 15.1,
+        "liquidity": 10.6,
+        "confidence": 14.6,
+        "risk_penalty": 3.2
+      },
+      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
+      "quick_sale_value": 232.46,
+      "realistic_market_value": 281.06,
+      "optimistic_value": 333.9,
+      "source_agreement_percent": null,
+      "valuation_sources": [
+        {
+          "source": "Marktplaats",
+          "value": 258.1,
+          "low": 177.99,
+          "high": 310.61,
+          "samples": 37,
+          "kind": "actieve vraagprijzen"
+        },
+        {
+          "source": "Referentiecatalogus",
+          "value": 285.0,
+          "low": 256.5,
+          "high": 313.5,
+          "samples": 0,
+          "kind": "lokale handmatige referentie"
+        }
+      ],
+      "multi_source": true
+    },
+    "result_status": "deal",
+    "is_deal": true,
+    "exclusion_reason": null,
+    "market_profile": {
+      "sample_count": 37,
+      "median_asking": 290.0
     },
     "repair": {
       "detected": false
@@ -3520,22 +3656,22 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (38 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (38 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 38,
+      "source": "Marktplaats profiel (37 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (37 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 37,
       "asking_price": 164.99,
-      "expected_resale": 269.8,
+      "expected_resale": 267.92,
       "market_low": 221.59,
       "market_high": 318.3,
       "fees": 0.0,
-      "risk_reserve": 5.18,
+      "risk_reserve": 5.14,
       "travel_cost": 0.0,
-      "expected_profit": 99.63,
-      "roi_percent": 60.4,
-      "discount_percent": 38.8,
+      "expected_profit": 97.79,
+      "roi_percent": 59.3,
+      "discount_percent": 38.4,
       "opening_bid": 151.79,
       "target_buy_price": 164.99,
-      "max_buy_price": 204.62,
+      "max_buy_price": 202.78,
       "deal_score": 87,
       "risk_score": 16,
       "liquidity_score": 88,
@@ -3546,25 +3682,25 @@
       "recommendation": "INTERESSANT",
       "risk_reasons": [],
       "score_breakdown": {
-        "discount": 24.2,
-        "profit": 9.6,
-        "roi": 13.6,
+        "discount": 23.9,
+        "profit": 9.4,
+        "roi": 13.3,
         "liquidity": 10.6,
         "confidence": 14.6,
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
       "quick_sale_value": 221.59,
-      "realistic_market_value": 269.8,
+      "realistic_market_value": 267.92,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
       "valuation_sources": [
         {
           "source": "Marktplaats",
-          "value": 260.32,
+          "value": 258.1,
           "low": 177.99,
           "high": 310.61,
-          "samples": 38,
+          "samples": 37,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -3582,8 +3718,8 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 38,
-      "median_asking": 292.5
+      "sample_count": 37,
+      "median_asking": 290.0
     },
     "repair": {
       "detected": false
@@ -3677,22 +3813,22 @@
     "analysis": {
       "matched_product": "Shure SM7B",
       "category": "Audio",
-      "source": "Marktplaats profiel (38 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (38 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 38,
+      "source": "Marktplaats profiel (37 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (37 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 37,
       "asking_price": 164.99,
-      "expected_resale": 269.8,
+      "expected_resale": 267.92,
       "market_low": 221.59,
       "market_high": 318.3,
       "fees": 0.0,
-      "risk_reserve": 5.18,
+      "risk_reserve": 5.14,
       "travel_cost": 0.0,
-      "expected_profit": 99.63,
-      "roi_percent": 60.4,
-      "discount_percent": 38.8,
+      "expected_profit": 97.79,
+      "roi_percent": 59.3,
+      "discount_percent": 38.4,
       "opening_bid": 151.79,
       "target_buy_price": 164.99,
-      "max_buy_price": 204.62,
+      "max_buy_price": 202.78,
       "deal_score": 87,
       "risk_score": 16,
       "liquidity_score": 88,
@@ -3703,25 +3839,25 @@
       "recommendation": "INTERESSANT",
       "risk_reasons": [],
       "score_breakdown": {
-        "discount": 24.2,
-        "profit": 9.6,
-        "roi": 13.6,
+        "discount": 23.9,
+        "profit": 9.4,
+        "roi": 13.3,
         "liquidity": 10.6,
         "confidence": 14.6,
         "risk_penalty": 3.2
       },
       "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
       "quick_sale_value": 221.59,
-      "realistic_market_value": 269.8,
+      "realistic_market_value": 267.92,
       "optimistic_value": 318.3,
       "source_agreement_percent": null,
       "valuation_sources": [
         {
           "source": "Marktplaats",
-          "value": 260.32,
+          "value": 258.1,
           "low": 177.99,
           "high": 310.61,
-          "samples": 38,
+          "samples": 37,
           "kind": "actieve vraagprijzen"
         },
         {
@@ -3739,8 +3875,8 @@
     "is_deal": true,
     "exclusion_reason": null,
     "market_profile": {
-      "sample_count": 38,
-      "median_asking": 292.5
+      "sample_count": 37,
+      "median_asking": 290.0
     },
     "repair": {
       "detected": false
@@ -3875,96 +4011,6 @@
     "market_profile": {
       "sample_count": 3,
       "median_asking": 249.98
-    },
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
-    "id": "marktplaats-html:m2445258802",
-    "found_at": "2026-09-21T19:00:33.248705+00:00",
-    "last_seen_at": "2026-09-22T13:02:07.320075+00:00",
-    "source": "marktplaats-html",
-    "query": "shure sm7b",
-    "category_hint": "Audio",
-    "title": "Shure SM7B Microfoon - Ideaal voor zang en studio",
-    "description": "Bewaren in Mijn Favorieten Shure SM7B Microfoon - Ideaal voor zang en studio Te koop aangeboden: een shure sm7b microfoon. Deze dynamische microfoon staat bekend om zijn uitzonderlijke geluidskwaliteit en is een favoriet onder vocalisten, podcasters en studio-engineers. Perfec Zo goed als nieuw Ophalen of Verzenden € 175,00 Gisteren loos Oud-Beijerland Bewaren in Mijn Favorieten Shure SM7B Microfoon - Ideaal voor zang en studio € 175,00 Te koop aangeboden: een shure sm7b microfoon. Deze dynamische microfoon staat bekend om zijn uitzonderlijke geluidskwaliteit en is een favoriet onder vocalisten, podcasters en studio-engineers. Perfec Zo goed als nieuw Ophalen of Verzenden loos Oud-Beijerland Gisteren Bewaren in Mijn Favorieten Shure SM7B Microfoon - Ideaal voor zang en studio € 175,00 Details Ophalen of Verzenden Zo goed als nieuw Studiomicrofoon Te koop aangeboden: een shure sm7b microf",
-    "url": "https://www.marktplaats.nl/v/muziek-en-instrumenten/microfoons/m2445258802-shure-sm7b-microfoon-ideaal-voor-zang-en-studio",
-    "asking_price": 175.0,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
-    "promoted": false,
-    "matched_product": "Shure SM7B",
-    "recognition_confidence": 86,
-    "condition": "zo goed als nieuw",
-    "analysis": {
-      "matched_product": "Shure SM7B",
-      "category": "Audio",
-      "source": "Marktplaats profiel (38 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (38 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 38,
-      "asking_price": 175.0,
-      "expected_resale": 269.8,
-      "market_low": 221.59,
-      "market_high": 318.3,
-      "fees": 0.0,
-      "risk_reserve": 5.18,
-      "travel_cost": 0.0,
-      "expected_profit": 89.62,
-      "roi_percent": 51.2,
-      "discount_percent": 35.1,
-      "opening_bid": 143.22,
-      "target_buy_price": 162.75,
-      "max_buy_price": 204.62,
-      "deal_score": 82,
-      "risk_score": 16,
-      "liquidity_score": 88,
-      "confidence_percent": 81,
-      "recognition_confidence_percent": 86,
-      "market_confidence_percent": 77,
-      "verdict": "INTERESSANT",
-      "recommendation": "INTERESSANT",
-      "risk_reasons": [],
-      "score_breakdown": {
-        "discount": 21.9,
-        "profit": 8.6,
-        "roi": 11.5,
-        "liquidity": 10.6,
-        "confidence": 14.6,
-        "risk_penalty": 3.2
-      },
-      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.59,
-      "realistic_market_value": 269.8,
-      "optimistic_value": 318.3,
-      "source_agreement_percent": null,
-      "valuation_sources": [
-        {
-          "source": "Marktplaats",
-          "value": 260.32,
-          "low": 177.99,
-          "high": 310.61,
-          "samples": 38,
-          "kind": "actieve vraagprijzen"
-        },
-        {
-          "source": "Referentiecatalogus",
-          "value": 285.0,
-          "low": 256.5,
-          "high": 313.5,
-          "samples": 0,
-          "kind": "lokale handmatige referentie"
-        }
-      ],
-      "multi_source": true
-    },
-    "result_status": "deal",
-    "is_deal": true,
-    "exclusion_reason": null,
-    "market_profile": {
-      "sample_count": 38,
-      "median_asking": 292.5
     },
     "repair": {
       "detected": false

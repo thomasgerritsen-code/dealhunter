@@ -3867,10 +3867,10 @@
       "asking_high": 349.0
     },
     {
-      "at": "2026-12-30T02:55:58.376237+00:00",
-      "sample_count": 38,
-      "median_asking": 292.5,
-      "estimated_resale": 260.32,
+      "at": "2026-12-30T17:55:18.493647+00:00",
+      "sample_count": 37,
+      "median_asking": 290.0,
+      "estimated_resale": 258.1,
       "asking_low": 199.99,
       "asking_high": 349.0
     }
@@ -26540,6 +26540,14 @@
     },
     {
       "at": "2026-09-19T08:00:28.768068+00:00",
+      "sample_count": 1,
+      "median_asking": 119.99,
+      "estimated_resale": 106.79,
+      "asking_low": 119.99,
+      "asking_high": 119.99
+    },
+    {
+      "at": "2026-12-30T17:55:18.493647+00:00",
       "sample_count": 1,
       "median_asking": 119.99,
       "estimated_resale": 106.79,
@@ -134593,12 +134601,12 @@
       "asking_high": 275.0
     },
     {
-      "at": "2026-12-30T02:55:58.376237+00:00",
-      "sample_count": 1,
-      "median_asking": 275.0,
-      "estimated_resale": 244.75,
-      "asking_low": 275.0,
-      "asking_high": 275.0
+      "at": "2026-12-30T17:55:18.493647+00:00",
+      "sample_count": 2,
+      "median_asking": 262.5,
+      "estimated_resale": 233.62,
+      "asking_low": 255.0,
+      "asking_high": 270.0
     }
   ],
   "JBL LX800 175W": [
@@ -137327,6 +137335,26 @@
       "estimated_resale": 22.25,
       "asking_low": 25.0,
       "asking_high": 25.0
+    }
+  ],
+  "Festool CDD 12 SCHROEFBOORMACHINE": [
+    {
+      "at": "2026-12-30T17:55:18.493647+00:00",
+      "sample_count": 1,
+      "median_asking": 50.0,
+      "estimated_resale": 44.5,
+      "asking_low": 50.0,
+      "asking_high": 50.0
+    }
+  ],
+  "Festool BASIS PLUS": [
+    {
+      "at": "2026-12-30T17:55:18.493647+00:00",
+      "sample_count": 1,
+      "median_asking": 275.0,
+      "estimated_resale": 244.75,
+      "asking_low": 275.0,
+      "asking_high": 275.0
     }
   ]
 }
