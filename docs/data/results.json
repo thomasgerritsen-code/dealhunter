@@ -1,5 +1,138 @@
 [
   {
+    "id": "marktplaats-html:m2482333135",
+    "found_at": "2026-12-30T10:26:18.768478+00:00",
+    "last_seen_at": "2026-12-30T10:26:18.768478+00:00",
+    "source": "marktplaats-html",
+    "query": "jbl speaker defect",
+    "category_hint": "Audio",
+    "title": "JBL Charge 2",
+    "description": "Bewaren in Mijn Favorieten JBL Charge 2 , defect Deze jbl charge speaker laadt niet meer op. Waarschijnlijk is er een soldeerpuntje losgeraakt, waardoor de speaker niet meer functioneert. Ideaal voor iemand die handig is en de speaker kan repareren, Gebruikt Ophalen Bieden Vandaag karin Oud Gastel Bewaren in Mijn Favorieten JBL Charge 2 , defect Bieden Deze jbl charge speaker laadt niet meer op. Waarschijnlijk is er een soldeerpuntje losgeraakt, waardoor de speaker niet meer functioneert. Ideaal voor iemand die handig is en de speaker kan repareren, Gebruikt Ophalen karin Oud Gastel Vandaag Bewaren in Mijn Favorieten JBL Charge 2 , defect Bieden Details Ophalen Gebruikt Draagbare speaker JBL Deze jbl charge speaker laadt niet meer op. Waarschijnlijk is er een soldeerpuntje losgeraakt, waardoor de speaker niet meer functioneert. Ideaal voor iemand die handig is en de speaker kan repareren",
+    "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2482333135-jbl-charge-2-defect",
+    "asking_price": null,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": false,
+    "matched_product": "JBL CHARGE 2",
+    "recognition_confidence": 88,
+    "condition": "onderdelen/defect",
+    "analysis": null,
+    "result_status": "unpriced",
+    "is_deal": false,
+    "exclusion_reason": null,
+    "repair": {
+      "detected": true,
+      "repair_class": "onzeker",
+      "repairability_score": 38,
+      "repair_deal_score": 19,
+      "likely_issues": [],
+      "warnings": [],
+      "estimated_repair_cost_low": 30.0,
+      "estimated_repair_cost_high": 180.0,
+      "estimated_repair_cost_mid": 105.0,
+      "post_repair_value": null,
+      "estimated_repair_profit": null,
+      "estimated_repair_margin_percent": null,
+      "contingency_reserve": 20.0,
+      "is_repair_deal": false,
+      "note": "Heuristische voorselectie op advertentietekst; geen technische diagnose."
+    },
+    "is_repair_deal": false
+  },
+  {
+    "id": "marktplaats-html:m2476942111",
+    "found_at": "2026-12-30T10:25:35.144397+00:00",
+    "last_seen_at": "2026-12-30T10:25:35.144397+00:00",
+    "source": "marktplaats-html",
+    "query": "xbox series x",
+    "category_hint": "Spelcomputers",
+    "title": "Xbox Series X 1TB",
+    "description": "Bewaren in Mijn Favorieten Xbox Series X 1TB Te koop: xbox series x met 1 tb ssd-opslag en blu-ray-discdrive. Inbegrepen: xbox series x 1tb originele draadloze xbox-controller stroomkabel hdmi-kabel de console ondersteunt 4k-gaming, tot 120 fps, Zo goed als nieuw Ophalen of Verzenden € 620,00 Vandaag Dagtopper Marcin Heerlen Bewaren in Mijn Favorieten Xbox Series X 1TB € 620,00 Te koop: xbox series x met 1 tb ssd-opslag en blu-ray-discdrive. Inbegrepen: xbox series x 1tb originele draadloze xbox-controller stroomkabel hdmi-kabel de console ondersteunt 4k-gaming, tot 120 fps, Zo goed als nieuw Ophalen of Verzenden Marcin Heerlen Vandaag Dagtopper Bewaren in Mijn Favorieten Xbox Series X 1TB € 620,00 Details Ophalen of Verzenden Zo goed als nieuw Xbox Series X Te koop: xbox series x met 1 tb ssd-opslag en blu-ray-discdrive. Inbegrepen: xbox series x 1tb originele draadloze xbox-controller ",
+    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-xbox-series-x-en-s/m2476942111-xbox-series-x-1tb",
+    "asking_price": 620.0,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": "Microsoft Xbox Series X 1TB",
+    "recognition_confidence": 93,
+    "condition": "zo goed als nieuw",
+    "analysis": {
+      "matched_product": "Microsoft Xbox Series X 1TB",
+      "category": "Spelcomputers",
+      "source": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (35 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 35,
+      "asking_price": 620.0,
+      "expected_resale": 524.59,
+      "market_low": 362.61,
+      "market_high": 556.06,
+      "fees": 0.0,
+      "risk_reserve": 11.33,
+      "travel_cost": 0.0,
+      "expected_profit": -106.75,
+      "roi_percent": -17.2,
+      "discount_percent": -18.2,
+      "opening_bid": 339.08,
+      "target_buy_price": 385.32,
+      "max_buy_price": 418.83,
+      "deal_score": 40,
+      "risk_score": 18,
+      "liquidity_score": 87,
+      "confidence_percent": 85,
+      "recognition_confidence_percent": 93,
+      "market_confidence_percent": 77,
+      "verdict": "OVERSLAAN",
+      "recommendation": "NIET INTERESSANT",
+      "risk_reasons": [],
+      "score_breakdown": {
+        "discount": 0,
+        "profit": 0,
+        "roi": 0,
+        "liquidity": 10.4,
+        "confidence": 15.2,
+        "risk_penalty": 3.6
+      },
+      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen."
+    },
+    "result_status": "scored",
+    "is_deal": false,
+    "exclusion_reason": null,
+    "market_profile": {
+      "sample_count": 35,
+      "median_asking": 600.0
+    },
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
+    "id": "marktplaats-html:m2481568111",
+    "found_at": "2026-12-30T10:25:32.496790+00:00",
+    "last_seen_at": "2026-12-30T10:25:32.496790+00:00",
+    "source": "marktplaats-html",
+    "query": "steam deck",
+    "category_hint": "Spelcomputers",
+    "title": "Valve Steam Deck Handheld Console - Inclusief Case",
+    "description": "Bewaren in Mijn Favorieten Valve Steam Deck Handheld Console - Inclusief Case Te koop aangeboden: een in uitstekende staat verkeerende valve steam deck handheld console. Deze krachtige draagbare gaming pc is perfect voor het spelen van al je favoriete steam games onderweg. Het Zo goed als nieuw Ophalen € 375,00 Vandaag Dagtopper Tomas Besseling Tuitjenhorn Bewaren in Mijn Favorieten Valve Steam Deck Handheld Console - Inclusief Case € 375,00 Te koop aangeboden: een in uitstekende staat verkeerende valve steam deck handheld console. Deze krachtige draagbare gaming pc is perfect voor het spelen van al je favoriete steam games onderweg. Het Zo goed als nieuw Ophalen Tomas Besseling Tuitjenhorn Vandaag Dagtopper Bewaren in Mijn Favorieten Valve Steam Deck Handheld Console - Inclusief Case € 375,00 Details Ophalen Valve Zo goed als nieuw Te koop aangeboden: een in uitstekende staat verkeerend",
+    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-overige/m2481568111-valve-steam-deck-handheld-console-inclusief-case",
+    "asking_price": 375.0,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": "Valve Steam Deck",
+    "recognition_confidence": 92,
+    "condition": "zo goed als nieuw",
+    "analysis": null,
+    "result_status": "recognized_unvalued",
+    "is_deal": false,
+    "exclusion_reason": null,
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
     "id": "marktplaats-html:m2482223561",
     "found_at": "2026-12-29T22:26:33.814638+00:00",
     "last_seen_at": "2026-12-29T22:26:33.814638+00:00",
@@ -44,7 +177,7 @@
   {
     "id": "marktplaats-html:m2482260075",
     "found_at": "2026-12-29T22:26:10.740521+00:00",
-    "last_seen_at": "2026-12-30T02:55:33.169996+00:00",
+    "last_seen_at": "2026-12-30T10:25:55.450790+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -302,7 +435,7 @@
   {
     "id": "marktplaats-html:m2482077215",
     "found_at": "2026-12-29T16:43:45.460170+00:00",
-    "last_seen_at": "2026-12-30T02:55:35.773253+00:00",
+    "last_seen_at": "2026-12-30T10:25:58.106286+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -384,7 +517,7 @@
   {
     "id": "marktplaats-html:m2482022627",
     "found_at": "2026-12-29T16:43:36.248856+00:00",
-    "last_seen_at": "2026-12-30T02:55:28.028410+00:00",
+    "last_seen_at": "2026-12-30T10:25:46.535167+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
@@ -477,7 +610,7 @@
   {
     "id": "marktplaats-html:m2482146516",
     "found_at": "2026-12-29T16:43:17.869078+00:00",
-    "last_seen_at": "2026-12-30T02:55:11.965546+00:00",
+    "last_seen_at": "2026-12-30T10:25:29.787653+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -544,7 +677,7 @@
   {
     "id": "marktplaats-html:m2464256984",
     "found_at": "2026-12-29T16:43:17.868293+00:00",
-    "last_seen_at": "2026-12-30T02:55:11.965050+00:00",
+    "last_seen_at": "2026-12-30T10:25:29.787167+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -705,7 +838,7 @@
   {
     "id": "marktplaats-html:m2481690060",
     "found_at": "2026-12-28T17:36:24.162898+00:00",
-    "last_seen_at": "2026-12-30T02:55:28.028213+00:00",
+    "last_seen_at": "2026-12-30T10:25:46.534957+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
@@ -998,7 +1131,7 @@
   {
     "id": "marktplaats-html:m2481270070",
     "found_at": "2026-12-27T16:29:45.366198+00:00",
-    "last_seen_at": "2026-12-30T02:55:41.225149+00:00",
+    "last_seen_at": "2026-12-30T10:26:03.749710+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -1024,7 +1157,7 @@
   {
     "id": "marktplaats-html:m2476216294",
     "found_at": "2026-12-27T16:29:42.507780+00:00",
-    "last_seen_at": "2026-12-30T02:55:38.410042+00:00",
+    "last_seen_at": "2026-12-30T10:26:01.147208+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
@@ -1066,7 +1199,7 @@
   {
     "id": "marktplaats-html:m2480894865",
     "found_at": "2026-12-27T16:29:19.712353+00:00",
-    "last_seen_at": "2026-12-30T02:55:17.249711+00:00",
+    "last_seen_at": "2026-12-30T10:25:35.144875+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -1202,7 +1335,7 @@
   {
     "id": "marktplaats-html:m2481045901",
     "found_at": "2026-12-27T09:28:55.272210+00:00",
-    "last_seen_at": "2026-12-30T02:55:43.755069+00:00",
+    "last_seen_at": "2026-12-30T10:26:07.443533+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
@@ -1344,7 +1477,7 @@
   {
     "id": "marktplaats-html:m2480892975",
     "found_at": "2026-12-26T15:56:48.761239+00:00",
-    "last_seen_at": "2026-12-30T02:55:41.225623+00:00",
+    "last_seen_at": "2026-12-30T10:26:03.750052+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -1784,7 +1917,7 @@
   {
     "id": "marktplaats-html:m2480522705",
     "found_at": "2026-12-25T12:39:48.159501+00:00",
-    "last_seen_at": "2026-12-30T02:55:35.772999+00:00",
+    "last_seen_at": "2026-12-30T10:25:58.106020+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -1866,7 +1999,7 @@
   {
     "id": "marktplaats-html:m2480557998",
     "found_at": "2026-12-25T12:39:25.211194+00:00",
-    "last_seen_at": "2026-12-30T02:55:14.612634+00:00",
+    "last_seen_at": "2026-12-30T10:25:32.497432+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -2264,7 +2397,7 @@
   {
     "id": "marktplaats-html:m2480060211",
     "found_at": "2026-12-24T00:40:21.684237+00:00",
-    "last_seen_at": "2026-12-30T02:55:28.027973+00:00",
+    "last_seen_at": "2026-12-30T10:25:46.534726+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
@@ -2331,7 +2464,7 @@
   {
     "id": "marktplaats-html:m2480085264",
     "found_at": "2026-12-23T20:29:46.721461+00:00",
-    "last_seen_at": "2026-12-30T02:55:43.754247+00:00",
+    "last_seen_at": "2026-12-30T10:26:07.442739+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
@@ -2545,7 +2678,7 @@
   {
     "id": "marktplaats-html:a1504361788",
     "found_at": "2026-12-23T14:59:33.335843+00:00",
-    "last_seen_at": "2026-12-30T02:55:11.964007+00:00",
+    "last_seen_at": "2026-12-30T10:25:29.786138+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -2654,7 +2787,7 @@
   {
     "id": "marktplaats-html:m2479786758",
     "found_at": "2026-12-22T21:05:55.615927+00:00",
-    "last_seen_at": "2026-12-30T02:55:28.027781+00:00",
+    "last_seen_at": "2026-12-30T10:25:46.534535+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
@@ -2680,7 +2813,7 @@
   {
     "id": "marktplaats-html:m2479658270",
     "found_at": "2026-12-22T15:45:18.491247+00:00",
-    "last_seen_at": "2026-12-30T02:55:43.755315+00:00",
+    "last_seen_at": "2026-12-30T10:26:07.443765+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
@@ -2706,7 +2839,7 @@
   {
     "id": "marktplaats-html:m2479669531",
     "found_at": "2026-12-22T15:45:15.759784+00:00",
-    "last_seen_at": "2026-12-30T02:55:41.225962+00:00",
+    "last_seen_at": "2026-12-30T10:26:03.750291+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -2758,7 +2891,7 @@
   {
     "id": "marktplaats-html:m2479769940",
     "found_at": "2026-12-22T15:45:01.949925+00:00",
-    "last_seen_at": "2026-12-30T02:55:28.027541+00:00",
+    "last_seen_at": "2026-12-30T10:25:46.534298+00:00",
     "source": "marktplaats-html",
     "query": "tektronix",
     "category_hint": "Meetapparatuur",
@@ -2931,7 +3064,7 @@
   {
     "id": "marktplaats-html:m2479509490",
     "found_at": "2026-12-22T01:45:18.966351+00:00",
-    "last_seen_at": "2026-12-30T02:55:35.773493+00:00",
+    "last_seen_at": "2026-12-30T10:25:58.106518+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -3013,7 +3146,7 @@
   {
     "id": "marktplaats-html:m2479360984",
     "found_at": "2026-12-21T19:29:02.348032+00:00",
-    "last_seen_at": "2026-12-30T02:55:41.226605+00:00",
+    "last_seen_at": "2026-12-30T10:26:03.750783+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -4418,7 +4551,7 @@
   {
     "id": "marktplaats-html:m2478566151",
     "found_at": "2026-12-19T11:40:27.973473+00:00",
-    "last_seen_at": "2026-12-30T02:55:41.226285+00:00",
+    "last_seen_at": "2026-12-30T10:26:03.750544+00:00",
     "source": "marktplaats-html",
     "query": "kef vintage speaker",
     "category_hint": "Audio",
@@ -4539,7 +4672,7 @@
   {
     "id": "marktplaats-html:m2478469418",
     "found_at": "2026-12-19T05:58:53.862857+00:00",
-    "last_seen_at": "2026-12-30T02:55:33.169586+00:00",
+    "last_seen_at": "2026-12-30T10:25:55.450385+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -4826,7 +4959,7 @@
   {
     "id": "marktplaats-html:a1535332252",
     "found_at": "2026-12-18T18:01:36.908000+00:00",
-    "last_seen_at": "2026-12-30T02:55:09.314223+00:00",
+    "last_seen_at": "2026-12-30T10:25:27.062726+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -5035,7 +5168,7 @@
   {
     "id": "marktplaats-html:a1529222601",
     "found_at": "2026-12-18T13:01:34.532070+00:00",
-    "last_seen_at": "2026-12-30T02:55:14.611434+00:00",
+    "last_seen_at": "2026-12-30T10:25:32.496267+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -5368,7 +5501,7 @@
   {
     "id": "marktplaats-html:a1535499259",
     "found_at": "2026-12-17T17:46:36.009319+00:00",
-    "last_seen_at": "2026-12-30T02:55:09.313751+00:00",
+    "last_seen_at": "2026-12-30T10:25:27.062262+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -5698,7 +5831,7 @@
   {
     "id": "marktplaats-html:m2472310273",
     "found_at": "2026-12-17T00:06:51.313649+00:00",
-    "last_seen_at": "2026-12-30T02:55:52.035935+00:00",
+    "last_seen_at": "2026-12-30T10:26:15.526622+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
@@ -6054,7 +6187,7 @@
   {
     "id": "marktplaats-html:a1535330822",
     "found_at": "2026-12-16T18:14:11.303076+00:00",
-    "last_seen_at": "2026-12-29T16:43:33.576111+00:00",
+    "last_seen_at": "2026-12-30T10:25:43.964010+00:00",
     "source": "marktplaats-html",
     "query": "fluke",
     "category_hint": "Meetapparatuur",
@@ -6106,7 +6239,7 @@
   {
     "id": "marktplaats-html:a1527672640",
     "found_at": "2026-12-16T18:14:08.488365+00:00",
-    "last_seen_at": "2026-12-30T02:55:22.892945+00:00",
+    "last_seen_at": "2026-12-30T10:25:41.191892+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -6132,7 +6265,7 @@
   {
     "id": "marktplaats-html:a1535336402",
     "found_at": "2026-12-16T18:14:08.487459+00:00",
-    "last_seen_at": "2026-12-30T02:55:22.892245+00:00",
+    "last_seen_at": "2026-12-30T10:25:41.190938+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -6184,7 +6317,7 @@
   {
     "id": "marktplaats-html:a1531736435",
     "found_at": "2026-12-16T18:14:05.063509+00:00",
-    "last_seen_at": "2026-12-29T16:43:27.419879+00:00",
+    "last_seen_at": "2026-12-30T10:25:38.176433+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -6236,7 +6369,7 @@
   {
     "id": "marktplaats-html:a1535536404",
     "found_at": "2026-12-16T18:14:02.128942+00:00",
-    "last_seen_at": "2026-12-30T02:55:17.248654+00:00",
+    "last_seen_at": "2026-12-30T10:25:35.143384+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -6396,7 +6529,7 @@
   {
     "id": "marktplaats-html:a1535297395",
     "found_at": "2026-12-16T18:13:58.501049+00:00",
-    "last_seen_at": "2026-12-30T02:55:14.610817+00:00",
+    "last_seen_at": "2026-12-30T10:25:32.495650+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -6567,7 +6700,7 @@
   {
     "id": "marktplaats-html:a1534238912",
     "found_at": "2026-12-16T18:13:51.938180+00:00",
-    "last_seen_at": "2026-12-30T02:55:09.311567+00:00",
+    "last_seen_at": "2026-12-30T10:25:27.060273+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -6895,7 +7028,7 @@
   {
     "id": "marktplaats-html:a1535256709",
     "found_at": "2026-12-14T21:36:04.611557+00:00",
-    "last_seen_at": "2026-12-30T02:55:54.830112+00:00",
+    "last_seen_at": "2026-12-30T10:26:18.767982+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
@@ -6921,7 +7054,7 @@
   {
     "id": "marktplaats-html:a1535256620",
     "found_at": "2026-12-14T21:35:59.053173+00:00",
-    "last_seen_at": "2026-12-30T02:55:49.510100+00:00",
+    "last_seen_at": "2026-12-30T10:26:12.936155+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
@@ -6947,7 +7080,7 @@
   {
     "id": "marktplaats-html:a1535256526",
     "found_at": "2026-12-14T21:35:59.052845+00:00",
-    "last_seen_at": "2026-12-30T02:55:49.509862+00:00",
+    "last_seen_at": "2026-12-30T10:26:12.935915+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
@@ -7546,7 +7679,7 @@
   {
     "id": "marktplaats-html:m2476608585",
     "found_at": "2026-12-13T13:36:57.548268+00:00",
-    "last_seen_at": "2026-12-30T02:55:33.170202+00:00",
+    "last_seen_at": "2026-12-30T10:25:55.450992+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -7636,7 +7769,7 @@
   {
     "id": "marktplaats-html:a1533737914",
     "found_at": "2026-12-13T13:36:43.377988+00:00",
-    "last_seen_at": "2026-12-30T02:55:19.914846+00:00",
+    "last_seen_at": "2026-12-30T10:25:38.176665+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -7766,7 +7899,7 @@
   {
     "id": "marktplaats-html:m2462659362",
     "found_at": "2026-12-12T08:23:35.779606+00:00",
-    "last_seen_at": "2026-12-30T02:55:43.754805+00:00",
+    "last_seen_at": "2026-12-30T10:26:07.443275+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
@@ -7902,7 +8035,7 @@
   {
     "id": "marktplaats-html:a1262568438",
     "found_at": "2026-12-12T08:23:06.403573+00:00",
-    "last_seen_at": "2026-12-30T02:55:19.914080+00:00",
+    "last_seen_at": "2026-12-30T10:25:38.175660+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -8214,7 +8347,7 @@
   {
     "id": "marktplaats-html:a1535256539",
     "found_at": "2026-12-08T20:36:02.661928+00:00",
-    "last_seen_at": "2026-12-30T02:55:54.830359+00:00",
+    "last_seen_at": "2026-12-30T10:26:18.768244+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
@@ -8240,7 +8373,7 @@
   {
     "id": "marktplaats-html:a1535256622",
     "found_at": "2026-12-08T20:36:02.661039+00:00",
-    "last_seen_at": "2026-12-30T02:55:54.829812+00:00",
+    "last_seen_at": "2026-12-30T10:26:18.767692+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
@@ -8292,7 +8425,7 @@
   {
     "id": "marktplaats-html:a1535256515",
     "found_at": "2026-12-08T20:35:59.754658+00:00",
-    "last_seen_at": "2026-12-30T02:55:52.035721+00:00",
+    "last_seen_at": "2026-12-30T10:26:15.526411+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
@@ -8318,7 +8451,7 @@
   {
     "id": "marktplaats-html:a1535256492",
     "found_at": "2026-12-08T20:35:59.754370+00:00",
-    "last_seen_at": "2026-12-30T02:55:52.035501+00:00",
+    "last_seen_at": "2026-12-30T10:26:15.525963+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
@@ -8344,7 +8477,7 @@
   {
     "id": "marktplaats-html:a1535256516",
     "found_at": "2026-12-08T20:35:56.326258+00:00",
-    "last_seen_at": "2026-12-30T02:55:49.509625+00:00",
+    "last_seen_at": "2026-12-30T10:26:12.935681+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
@@ -8370,7 +8503,7 @@
   {
     "id": "marktplaats-html:a1535256294",
     "found_at": "2026-12-08T20:35:29.699834+00:00",
-    "last_seen_at": "2026-12-30T02:55:52.035263+00:00",
+    "last_seen_at": "2026-12-30T10:26:15.526195+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
@@ -8396,7 +8529,7 @@
   {
     "id": "marktplaats-html:a1535230262",
     "found_at": "2026-12-08T20:35:26.335687+00:00",
-    "last_seen_at": "2026-12-30T02:55:22.893199+00:00",
+    "last_seen_at": "2026-12-30T10:25:41.191645+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -8448,7 +8581,7 @@
   {
     "id": "marktplaats-html:a1535256421",
     "found_at": "2026-12-08T20:35:23.294103+00:00",
-    "last_seen_at": "2026-12-30T02:55:49.509047+00:00",
+    "last_seen_at": "2026-12-30T10:26:12.935110+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
@@ -10303,7 +10436,7 @@
   {
     "id": "marktplaats-html:a1535127135",
     "found_at": "2026-12-05T21:25:57.572350+00:00",
-    "last_seen_at": "2026-12-30T02:55:11.964439+00:00",
+    "last_seen_at": "2026-12-30T10:25:29.786557+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -11482,7 +11615,7 @@
   {
     "id": "marktplaats-html:a1522759373",
     "found_at": "2026-12-03T11:05:12.056518+00:00",
-    "last_seen_at": "2026-12-30T02:55:43.754572+00:00",
+    "last_seen_at": "2026-12-30T10:26:07.443036+00:00",
     "source": "marktplaats-html",
     "query": "tannoy speaker",
     "category_hint": "Audio",
@@ -11600,7 +11733,7 @@
   {
     "id": "marktplaats-html:a1535022770",
     "found_at": "2026-12-03T11:05:03.515324+00:00",
-    "last_seen_at": "2026-12-30T02:55:35.772683+00:00",
+    "last_seen_at": "2026-12-30T10:25:58.105707+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -12123,7 +12256,7 @@
   {
     "id": "marktplaats-html:a1534952117",
     "found_at": "2026-12-02T08:56:07.044140+00:00",
-    "last_seen_at": "2026-12-30T02:55:52.034964+00:00",
+    "last_seen_at": "2026-12-30T10:26:15.525662+00:00",
     "source": "marktplaats-html",
     "query": "fluke defect",
     "category_hint": "Meetapparatuur",
@@ -13012,7 +13145,7 @@
   {
     "id": "marktplaats-html:a1534633259",
     "found_at": "2026-12-01T11:06:43.496453+00:00",
-    "last_seen_at": "2026-12-30T02:55:14.610157+00:00",
+    "last_seen_at": "2026-12-30T10:25:32.495002+00:00",
     "source": "marktplaats-html",
     "query": "steam deck",
     "category_hint": "Spelcomputers",
@@ -13235,7 +13368,7 @@
   {
     "id": "marktplaats-html:m2472069198",
     "found_at": "2026-11-30T22:27:54.523359+00:00",
-    "last_seen_at": "2026-12-30T02:55:33.169281+00:00",
+    "last_seen_at": "2026-12-30T10:25:55.450099+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -15502,7 +15635,7 @@
   {
     "id": "marktplaats-html:a1484860967",
     "found_at": "2026-11-28T04:20:54.770865+00:00",
-    "last_seen_at": "2026-12-30T02:55:11.963442+00:00",
+    "last_seen_at": "2026-12-30T10:25:29.785570+00:00",
     "source": "marktplaats-html",
     "query": "nintendo switch oled",
     "category_hint": "Spelcomputers",
@@ -18386,7 +18519,7 @@
   {
     "id": "marktplaats-html:a1526334100",
     "found_at": "2026-11-24T20:24:21.209118+00:00",
-    "last_seen_at": "2026-12-30T02:55:46.483321+00:00",
+    "last_seen_at": "2026-12-30T10:26:10.176746+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -18847,7 +18980,7 @@
   {
     "id": "marktplaats-html:a1513171378",
     "found_at": "2026-11-24T09:47:52.038413+00:00",
-    "last_seen_at": "2026-12-30T02:55:57.734303+00:00",
+    "last_seen_at": "2026-12-30T10:26:21.881424+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -18925,7 +19058,7 @@
   {
     "id": "marktplaats-html:a1534496164",
     "found_at": "2026-11-24T09:47:15.543934+00:00",
-    "last_seen_at": "2026-12-30T02:55:22.892727+00:00",
+    "last_seen_at": "2026-12-30T10:25:41.191425+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -19003,7 +19136,7 @@
   {
     "id": "marktplaats-html:a1045761226",
     "found_at": "2026-11-24T00:07:11.933662+00:00",
-    "last_seen_at": "2026-12-30T02:55:57.734073+00:00",
+    "last_seen_at": "2026-12-30T10:26:21.881197+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -19029,7 +19162,7 @@
   {
     "id": "marktplaats-html:a1512620259",
     "found_at": "2026-11-24T00:07:11.933429+00:00",
-    "last_seen_at": "2026-12-30T02:55:57.733832+00:00",
+    "last_seen_at": "2026-12-30T10:26:21.880945+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -19709,7 +19842,7 @@
   {
     "id": "marktplaats-html:a1512619081",
     "found_at": "2026-11-23T12:23:25.059395+00:00",
-    "last_seen_at": "2026-12-30T02:55:57.733307+00:00",
+    "last_seen_at": "2026-12-30T10:26:21.880446+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -19735,7 +19868,7 @@
   {
     "id": "marktplaats-html:a1512681175",
     "found_at": "2026-11-23T12:23:25.059140+00:00",
-    "last_seen_at": "2026-12-30T02:55:57.733615+00:00",
+    "last_seen_at": "2026-12-30T10:26:21.880732+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen defect",
     "category_hint": "Audio",
@@ -19761,12 +19894,12 @@
   {
     "id": "marktplaats-html:a1519149645",
     "found_at": "2026-11-23T12:23:22.346942+00:00",
-    "last_seen_at": "2026-12-30T02:55:54.830822+00:00",
+    "last_seen_at": "2026-12-30T10:26:18.768680+00:00",
     "source": "marktplaats-html",
     "query": "jbl speaker defect",
     "category_hint": "Audio",
     "title": "JBL Partijhandel Retourgoederen Box met ORIGINELE A Merken",
-    "description": "Bewaren in Mijn Favorieten JBL Partijhandel Retourgoederen Box met ORIGINELE A Merken Jbl retourboxen – unieke mix van hoogwaardige retourproducten! Op zoek naar originele jbl-retourproducten voor wederverkoop? Jouwtech is de enige officiële aanbieder van jbl-retourboxen in noord-europ Verzenden € 756,25 22 dec 26 JouwTech Vierpolders Bewaren in Mijn Favorieten JBL Partijhandel Retourgoederen Box met ORIGINELE A Merken € 756,25 Jbl retourboxen – unieke mix van hoogwaardige retourproducten! Op zoek naar originele jbl-retourproducten voor wederverkoop? Jouwtech is de enige officiële aanbieder van jbl-retourboxen in noord-europ Verzenden JouwTech Vierpolders 22 dec 26 Bewaren in Mijn Favorieten JBL Partijhandel Retourgoederen Box met ORIGINELE A Merken € 756,25 Details Verzenden Overige categorieën Jbl retourboxen – unieke mix van hoogwaardige retourproducten! Op zoek naar originele jbl-ret",
+    "description": "Bewaren in Mijn Favorieten JBL Partijhandel Retourgoederen Box met ORIGINELE A Merken Jbl retourboxen – unieke mix van hoogwaardige retourproducten! Op zoek naar originele jbl-retourproducten voor wederverkoop? Jouwtech is de enige officiële aanbieder van jbl-retourboxen in noord-europ Verzenden € 756,25 Vandaag JouwTech Vierpolders Bewaren in Mijn Favorieten JBL Partijhandel Retourgoederen Box met ORIGINELE A Merken € 756,25 Jbl retourboxen – unieke mix van hoogwaardige retourproducten! Op zoek naar originele jbl-retourproducten voor wederverkoop? Jouwtech is de enige officiële aanbieder van jbl-retourboxen in noord-europ Verzenden JouwTech Vierpolders Vandaag Bewaren in Mijn Favorieten JBL Partijhandel Retourgoederen Box met ORIGINELE A Merken € 756,25 Details Verzenden Overige categorieën Jbl retourboxen – unieke mix van hoogwaardige retourproducten! Op zoek naar originele jbl-retourp",
     "url": "https://www.marktplaats.nl/v/zakelijke-goederen/partijgoederen-en-retail-partijgoederen/a1519149645-jbl-partijhandel-retourgoederen-box-met-originele-a-merken",
     "asking_price": 756.25,
     "previous_asking_price": null,
@@ -20174,7 +20307,7 @@
   {
     "id": "marktplaats-html:a1514475919",
     "found_at": "2026-11-23T03:07:05.862100+00:00",
-    "last_seen_at": "2026-12-30T02:55:49.509356+00:00",
+    "last_seen_at": "2026-12-30T10:26:12.935425+00:00",
     "source": "marktplaats-html",
     "query": "festool defect",
     "category_hint": "Gereedschap",
@@ -20278,7 +20411,7 @@
   {
     "id": "marktplaats-html:a1511948604",
     "found_at": "2026-11-23T03:06:35.912215+00:00",
-    "last_seen_at": "2026-12-30T02:55:22.892505+00:00",
+    "last_seen_at": "2026-12-30T10:25:41.191196+00:00",
     "source": "marktplaats-html",
     "query": "makita",
     "category_hint": "Gereedschap",
@@ -21167,7 +21300,7 @@
   {
     "id": "marktplaats-html:a1506930546",
     "found_at": "2026-11-22T09:41:57.513404+00:00",
-    "last_seen_at": "2026-12-30T02:55:09.313290+00:00",
+    "last_seen_at": "2026-12-30T10:25:27.061792+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -21271,7 +21404,7 @@
   {
     "id": "marktplaats-html:m2468570875",
     "found_at": "2026-11-21T22:04:42.651479+00:00",
-    "last_seen_at": "2026-12-30T02:55:33.169793+00:00",
+    "last_seen_at": "2026-12-30T10:25:55.450588+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -21892,7 +22025,7 @@
   {
     "id": "marktplaats-html:a1215170017",
     "found_at": "2026-11-21T16:57:46.328822+00:00",
-    "last_seen_at": "2026-12-30T02:55:38.409271+00:00",
+    "last_seen_at": "2026-12-30T10:26:01.146437+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
@@ -22271,7 +22404,7 @@
   {
     "id": "marktplaats-html:a1534323885",
     "found_at": "2026-11-21T09:42:13.007641+00:00",
-    "last_seen_at": "2026-12-30T02:55:17.249165+00:00",
+    "last_seen_at": "2026-12-30T10:25:35.143880+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -24046,12 +24179,12 @@
   {
     "id": "marktplaats-html:a1493395450",
     "found_at": "2026-11-19T17:13:31.517170+00:00",
-    "last_seen_at": "2026-12-30T02:55:30.717070+00:00",
+    "last_seen_at": "2026-12-30T10:25:52.611351+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
     "title": "Shure SM7dB Dynamische Vocal Microfoon met Voorversterker",
-    "description": "Bewaren in Mijn Favorieten Shure SM7dB Dynamische Vocal Microfoon met Voorversterker Shure sm 7 db / sm7db dynamische vocal microfoon met ingebouwde voorversterker nieuw model ! Een audio-icoon wordt opnieuw geboren: de shure sm7db heeft het geluid waar je al jaren dol op bent, maar m Nieuw Ophalen of Verzenden € 479,00 26 dec 26 Topadvertentie Muziek Meibergen Almelo Almelo Bewaren in Mijn Favorieten Shure SM7dB Dynamische Vocal Microfoon met Voorversterker € 479,00 Shure sm 7 db / sm7db dynamische vocal microfoon met ingebouwde voorversterker nieuw model ! Een audio-icoon wordt opnieuw geboren: de shure sm7db heeft het geluid waar je al jaren dol op bent, maar m Nieuw Ophalen of Verzenden Muziek Meibergen Almelo Almelo 26 dec 26 Topadvertentie Bewaren in Mijn Favorieten Shure SM7dB Dynamische Vocal Microfoon met Voorversterker € 479,00 Details Ophalen of Verzenden Nieuw Studiomicrofoon",
+    "description": "Bewaren in Mijn Favorieten Shure SM7dB Dynamische Vocal Microfoon met Voorversterker Shure sm 7 db / sm7db dynamische vocal microfoon met ingebouwde voorversterker nieuw model ! Een audio-icoon wordt opnieuw geboren: de shure sm7db heeft het geluid waar je al jaren dol op bent, maar m Nieuw Ophalen of Verzenden € 479,00 Vandaag Topadvertentie Muziek Meibergen Almelo Almelo Bewaren in Mijn Favorieten Shure SM7dB Dynamische Vocal Microfoon met Voorversterker € 479,00 Shure sm 7 db / sm7db dynamische vocal microfoon met ingebouwde voorversterker nieuw model ! Een audio-icoon wordt opnieuw geboren: de shure sm7db heeft het geluid waar je al jaren dol op bent, maar m Nieuw Ophalen of Verzenden Muziek Meibergen Almelo Almelo Vandaag Topadvertentie Bewaren in Mijn Favorieten Shure SM7dB Dynamische Vocal Microfoon met Voorversterker € 479,00 Details Ophalen of Verzenden Nieuw Studiomicrofoon Shu",
     "url": "https://www.marktplaats.nl/v/muziek-en-instrumenten/microfoons/a1493395450-shure-sm7db-dynamische-vocal-microfoon-met-voorversterker",
     "asking_price": 479.0,
     "previous_asking_price": null,
@@ -24197,12 +24330,12 @@
   {
     "id": "marktplaats-html:a1430080515",
     "found_at": "2026-11-19T08:00:31.847453+00:00",
-    "last_seen_at": "2026-12-30T02:55:30.716863+00:00",
+    "last_seen_at": "2026-12-30T10:25:52.611141+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
     "title": "Shure SM 7B / SM7B Studio Microfoon SUPERPRIJS NIEUW IN DOOS",
-    "description": "Bewaren in Mijn Favorieten Shure SM 7B / SM7B Studio Microfoon SUPERPRIJS NIEUW IN DOOS Nu direct leverbaar, laagste prijs van europa ! Selecteerbare frequency response cardioïde microfoon die een warme en egale audioweergave levert in close-proximity studio- en zangtoepassingen. De sm7b Nieuw Ophalen of Verzenden € 355,00 26 dec 26 Topadvertentie Muziek Meibergen Almelo Almelo Bewaren in Mijn Favorieten Shure SM 7B / SM7B Studio Microfoon SUPERPRIJS NIEUW IN DOOS € 355,00 Nu direct leverbaar, laagste prijs van europa ! Selecteerbare frequency response cardioïde microfoon die een warme en egale audioweergave levert in close-proximity studio- en zangtoepassingen. De sm7b Nieuw Ophalen of Verzenden Muziek Meibergen Almelo Almelo 26 dec 26 Topadvertentie Bewaren in Mijn Favorieten Shure SM 7B / SM7B Studio Microfoon SUPERPRIJS NIEUW IN DOOS € 355,00 Details Ophalen of Verzenden Nieuw Studio",
+    "description": "Bewaren in Mijn Favorieten Shure SM 7B / SM7B Studio Microfoon SUPERPRIJS NIEUW IN DOOS Nu direct leverbaar, laagste prijs van europa ! Selecteerbare frequency response cardioïde microfoon die een warme en egale audioweergave levert in close-proximity studio- en zangtoepassingen. De sm7b Nieuw Ophalen of Verzenden € 355,00 Vandaag Topadvertentie Muziek Meibergen Almelo Almelo Bewaren in Mijn Favorieten Shure SM 7B / SM7B Studio Microfoon SUPERPRIJS NIEUW IN DOOS € 355,00 Nu direct leverbaar, laagste prijs van europa ! Selecteerbare frequency response cardioïde microfoon die een warme en egale audioweergave levert in close-proximity studio- en zangtoepassingen. De sm7b Nieuw Ophalen of Verzenden Muziek Meibergen Almelo Almelo Vandaag Topadvertentie Bewaren in Mijn Favorieten Shure SM 7B / SM7B Studio Microfoon SUPERPRIJS NIEUW IN DOOS € 355,00 Details Ophalen of Verzenden Nieuw Studiomicr",
     "url": "https://www.marktplaats.nl/v/muziek-en-instrumenten/microfoons/a1430080515-shure-sm-7b-sm7b-studio-microfoon-superprijs-nieuw-in-doos",
     "asking_price": 355.0,
     "previous_asking_price": null,
@@ -24287,12 +24420,12 @@
   {
     "id": "marktplaats-html:a1527566053",
     "found_at": "2026-11-19T08:00:31.846880+00:00",
-    "last_seen_at": "2026-12-30T02:55:30.716382+00:00",
+    "last_seen_at": "2026-12-30T10:25:52.610659+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
     "title": "Shure SM7B Dynamische Broadcast- en Studiomicrofoon",
-    "description": "Bewaren in Mijn Favorieten Shure SM7B Dynamische Broadcast- en Studiomicrofoon De shure sm7b is een dynamische microfoon die veel wordt gebruikt voor podcasting, radio, streaming, voice-overs en professionele opnames. Dankzij de cardioïde richtingskarakteristiek wordt geluid rec Nieuw Ophalen of Verzenden € 479,00 26 dec 26 Topadvertentie VDS instrumenten Wolvega Bewaren in Mijn Favorieten Shure SM7B Dynamische Broadcast- en Studiomicrofoon € 479,00 De shure sm7b is een dynamische microfoon die veel wordt gebruikt voor podcasting, radio, streaming, voice-overs en professionele opnames. Dankzij de cardioïde richtingskarakteristiek wordt geluid rec Nieuw Ophalen of Verzenden VDS instrumenten Wolvega 26 dec 26 Topadvertentie Bewaren in Mijn Favorieten Shure SM7B Dynamische Broadcast- en Studiomicrofoon € 479,00 Details Ophalen of Verzenden Nieuw De shure sm7b is een dynamische microfoon die",
+    "description": "Bewaren in Mijn Favorieten Shure SM7B Dynamische Broadcast- en Studiomicrofoon De shure sm7b is een dynamische microfoon die veel wordt gebruikt voor podcasting, radio, streaming, voice-overs en professionele opnames. Dankzij de cardioïde richtingskarakteristiek wordt geluid rec Nieuw Ophalen of Verzenden € 479,00 Vandaag Topadvertentie VDS instrumenten Wolvega Bewaren in Mijn Favorieten Shure SM7B Dynamische Broadcast- en Studiomicrofoon € 479,00 De shure sm7b is een dynamische microfoon die veel wordt gebruikt voor podcasting, radio, streaming, voice-overs en professionele opnames. Dankzij de cardioïde richtingskarakteristiek wordt geluid rec Nieuw Ophalen of Verzenden VDS instrumenten Wolvega Vandaag Topadvertentie Bewaren in Mijn Favorieten Shure SM7B Dynamische Broadcast- en Studiomicrofoon € 479,00 Details Ophalen of Verzenden Nieuw De shure sm7b is een dynamische microfoon die vee",
     "url": "https://www.marktplaats.nl/v/muziek-en-instrumenten/microfoons/a1527566053-shure-sm7b-dynamische-broadcast-en-studiomicrofoon",
     "asking_price": 479.0,
     "previous_asking_price": null,
@@ -24377,12 +24510,12 @@
   {
     "id": "marktplaats-html:a1528677250",
     "found_at": "2026-11-19T08:00:31.846561+00:00",
-    "last_seen_at": "2026-12-30T02:55:30.716659+00:00",
+    "last_seen_at": "2026-12-30T10:25:52.610923+00:00",
     "source": "marktplaats-html",
     "query": "shure sm7b",
     "category_hint": "Audio",
     "title": "Shure SM7B Dynamic Studio Vocal Microphone",
-    "description": "Bewaren in Mijn Favorieten Shure SM7B Dynamic Studio Vocal Microphone Op werkdagen voor 17:00 uur besteld, morgen in huis | gratis verzending vanaf € 100,- shure sm7b dynamic studio vocal microphone type: overige typen bieden is niet mogelijk. Je kan onze producten Nieuw Ophalen of Verzenden € 479,00 26 dec 26 Topadvertentie Cameraland.nl Alkmaar Bewaren in Mijn Favorieten Shure SM7B Dynamic Studio Vocal Microphone € 479,00 Op werkdagen voor 17:00 uur besteld, morgen in huis | gratis verzending vanaf € 100,- shure sm7b dynamic studio vocal microphone type: overige typen bieden is niet mogelijk. Je kan onze producten Nieuw Ophalen of Verzenden Cameraland.nl Alkmaar 26 dec 26 Topadvertentie Bewaren in Mijn Favorieten Shure SM7B Dynamic Studio Vocal Microphone € 479,00 Details Ophalen of Verzenden Nieuw Overige typen Op werkdagen voor 17:00 uur besteld, morgen in huis | gratis verzending va",
+    "description": "Bewaren in Mijn Favorieten Shure SM7B Dynamic Studio Vocal Microphone Op werkdagen voor 17:00 uur besteld, morgen in huis | gratis verzending vanaf € 100,- shure sm7b dynamic studio vocal microphone type: overige typen bieden is niet mogelijk. Je kan onze producten Nieuw Ophalen of Verzenden € 479,00 Vandaag Topadvertentie Cameraland.nl Alkmaar Bewaren in Mijn Favorieten Shure SM7B Dynamic Studio Vocal Microphone € 479,00 Op werkdagen voor 17:00 uur besteld, morgen in huis | gratis verzending vanaf € 100,- shure sm7b dynamic studio vocal microphone type: overige typen bieden is niet mogelijk. Je kan onze producten Nieuw Ophalen of Verzenden Cameraland.nl Alkmaar Vandaag Topadvertentie Bewaren in Mijn Favorieten Shure SM7B Dynamic Studio Vocal Microphone € 479,00 Details Ophalen of Verzenden Nieuw Overige typen Op werkdagen voor 17:00 uur besteld, morgen in huis | gratis verzending vanaf ",
     "url": "https://www.marktplaats.nl/v/muziek-en-instrumenten/microfoons/a1528677250-shure-sm7b-dynamic-studio-vocal-microphone",
     "asking_price": 479.0,
     "previous_asking_price": null,
@@ -24597,7 +24730,7 @@
   {
     "id": "marktplaats-html:a1530197773",
     "found_at": "2026-11-19T00:50:36.993514+00:00",
-    "last_seen_at": "2026-12-30T02:55:25.610281+00:00",
+    "last_seen_at": "2026-12-30T10:25:43.964562+00:00",
     "source": "marktplaats-html",
     "query": "fluke",
     "category_hint": "Meetapparatuur",
@@ -25239,7 +25372,7 @@
   {
     "id": "marktplaats-html:a1484746591",
     "found_at": "2026-11-18T02:19:55.227449+00:00",
-    "last_seen_at": "2026-12-30T02:55:17.248063+00:00",
+    "last_seen_at": "2026-12-30T10:25:35.142799+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -26366,7 +26499,7 @@
   {
     "id": "marktplaats-html:m2466665194",
     "found_at": "2026-11-16T20:42:23.905009+00:00",
-    "last_seen_at": "2026-12-30T02:55:38.410251+00:00",
+    "last_seen_at": "2026-12-30T10:26:01.147419+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
@@ -27213,7 +27346,7 @@
   {
     "id": "marktplaats-html:m2466211752",
     "found_at": "2026-11-15T19:45:32.211375+00:00",
-    "last_seen_at": "2026-12-30T02:55:35.773731+00:00",
+    "last_seen_at": "2026-12-30T10:25:58.106761+00:00",
     "source": "marktplaats-html",
     "query": "jbl vintage speaker",
     "category_hint": "Audio",
@@ -27842,7 +27975,7 @@
   {
     "id": "marktplaats-html:a1527264976",
     "found_at": "2026-11-14T20:30:21.127718+00:00",
-    "last_seen_at": "2026-12-30T02:55:38.409588+00:00",
+    "last_seen_at": "2026-12-30T10:26:01.146734+00:00",
     "source": "marktplaats-html",
     "query": "bang olufsen speaker",
     "category_hint": "Audio",
@@ -28389,7 +28522,7 @@
   {
     "id": "marktplaats-html:a1528541880",
     "found_at": "2026-11-14T09:26:22.734193+00:00",
-    "last_seen_at": "2026-12-30T02:55:19.914634+00:00",
+    "last_seen_at": "2026-12-30T10:25:38.176223+00:00",
     "source": "marktplaats-html",
     "query": "festool",
     "category_hint": "Gereedschap",
@@ -29386,7 +29519,7 @@
   {
     "id": "marktplaats-html:a1523967553",
     "found_at": "2026-11-13T09:59:49.363836+00:00",
-    "last_seen_at": "2026-12-30T02:55:46.483854+00:00",
+    "last_seen_at": "2026-12-30T10:26:10.177267+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -37734,7 +37867,7 @@
   {
     "id": "marktplaats-html:a1532449644",
     "found_at": "2026-11-03T09:54:30.252745+00:00",
-    "last_seen_at": "2026-12-30T02:55:46.481699+00:00",
+    "last_seen_at": "2026-12-30T10:26:10.175161+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -41071,7 +41204,7 @@
   {
     "id": "marktplaats-html:a1533320513",
     "found_at": "2026-10-31T00:12:03.005623+00:00",
-    "last_seen_at": "2026-12-30T02:55:46.482264+00:00",
+    "last_seen_at": "2026-12-30T10:26:10.175707+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -41738,7 +41871,7 @@
   {
     "id": "marktplaats-html:a1532348672",
     "found_at": "2026-10-30T19:21:48.229972+00:00",
-    "last_seen_at": "2026-12-30T02:55:46.482835+00:00",
+    "last_seen_at": "2026-12-30T10:26:10.176266+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
@@ -43740,7 +43873,7 @@
   {
     "id": "marktplaats-html:a1532645511",
     "found_at": "2026-10-30T19:21:09.402994+00:00",
-    "last_seen_at": "2026-12-30T02:55:09.312773+00:00",
+    "last_seen_at": "2026-12-30T10:25:27.059513+00:00",
     "source": "marktplaats-html",
     "query": "ps5",
     "category_hint": "Spelcomputers",
@@ -72938,151 +73071,5 @@
       "sample_count": 3,
       "median_asking": 249.98
     }
-  },
-  {
-    "id": "marktplaats-html:m2441954798",
-    "found_at": "2026-09-12T16:13:43.736662+00:00",
-    "last_seen_at": "2026-11-29T18:35:23.547925+00:00",
-    "source": "marktplaats-html",
-    "query": "shure sm7b",
-    "category_hint": "Audio",
-    "title": "Shure SM7B + Triton Audio FetHead – complete set",
-    "description": "Bewaren in Mijn Favorieten Shure SM7B + Triton Audio FetHead – complete set Te koop: shure sm7b in combinatie met een triton audio fethead microfoonvoorversterker. De shure sm7b is een professionele dynamische studiomicrofoon, zeer geschikt voor vocals, podcasts, streaming, v Zo goed als nieuw Ophalen € 390,00 12 sep 26 Jolien Meppel Bewaren in Mijn Favorieten Shure SM7B + Triton Audio FetHead – complete set € 390,00 Te koop: shure sm7b in combinatie met een triton audio fethead microfoonvoorversterker. De shure sm7b is een professionele dynamische studiomicrofoon, zeer geschikt voor vocals, podcasts, streaming, v Zo goed als nieuw Ophalen Jolien Meppel 12 sep 26 Bewaren in Mijn Favorieten Shure SM7B + Triton Audio FetHead – complete set € 390,00 Details Ophalen Zo goed als nieuw Studiomicrofoon Te koop: shure sm7b in combinatie met een triton audio fethead microfoonvoorversterker. De sh",
-    "url": "https://www.marktplaats.nl/v/muziek-en-instrumenten/microfoons/m2441954798-shure-sm7b-triton-audio-fethead-complete-set",
-    "asking_price": 390.0,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
-    "promoted": false,
-    "matched_product": "Shure SM7B",
-    "recognition_confidence": 86,
-    "condition": "zo goed als nieuw",
-    "analysis": {
-      "matched_product": "Shure SM7B",
-      "category": "Audio",
-      "source": "Marktplaats profiel (38 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_basis": "Marktplaats profiel (38 niet-gepromote advertenties) + lokale referentiecatalogus",
-      "valuation_samples": 38,
-      "asking_price": 390.0,
-      "expected_resale": 269.8,
-      "market_low": 221.59,
-      "market_high": 318.3,
-      "fees": 0.0,
-      "risk_reserve": 5.18,
-      "travel_cost": 0.0,
-      "expected_profit": -125.38,
-      "roi_percent": -32.1,
-      "discount_percent": -44.6,
-      "opening_bid": 165.66,
-      "target_buy_price": 188.25,
-      "max_buy_price": 204.62,
-      "deal_score": 40,
-      "risk_score": 16,
-      "liquidity_score": 88,
-      "confidence_percent": 81,
-      "recognition_confidence_percent": 86,
-      "market_confidence_percent": 77,
-      "verdict": "OVERSLAAN",
-      "recommendation": "NIET INTERESSANT",
-      "risk_reasons": [],
-      "score_breakdown": {
-        "discount": 0,
-        "profit": 0,
-        "roi": 0,
-        "liquidity": 10.6,
-        "confidence": 14.6,
-        "risk_penalty": 3.2
-      },
-      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen.",
-      "quick_sale_value": 221.59,
-      "realistic_market_value": 269.8,
-      "optimistic_value": 318.3,
-      "source_agreement_percent": null,
-      "valuation_sources": [
-        {
-          "source": "Marktplaats",
-          "value": 260.32,
-          "low": 177.99,
-          "high": 310.61,
-          "samples": 38,
-          "kind": "actieve vraagprijzen"
-        },
-        {
-          "source": "Referentiecatalogus",
-          "value": 285.0,
-          "low": 256.5,
-          "high": 313.5,
-          "samples": 0,
-          "kind": "lokale handmatige referentie"
-        }
-      ],
-      "multi_source": true
-    },
-    "result_status": "scored",
-    "is_deal": false,
-    "exclusion_reason": null,
-    "market_profile": {
-      "sample_count": 38,
-      "median_asking": 292.5
-    },
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
-    "id": "marktplaats-html:m2441949346",
-    "found_at": "2026-09-12T16:13:27.220858+00:00",
-    "last_seen_at": "2026-09-12T16:13:27.220858+00:00",
-    "source": "marktplaats-html",
-    "query": "xbox series x",
-    "category_hint": "Spelcomputers",
-    "title": "Xbox Series X met 2 controllers",
-    "description": "Bewaren in Mijn Favorieten Xbox Series X met 2 controllers Te koop aangeboden: een xbox series x console in uitstekende staat. De set wordt geleverd met twee controllers: één originele xbox controller en één professionele controller (vermoedelijk een elite co Zo goed als nieuw Ophalen € 500,00 Vandaag Frances 's-Gravenhage Bewaren in Mijn Favorieten Xbox Series X met 2 controllers € 500,00 Te koop aangeboden: een xbox series x console in uitstekende staat. De set wordt geleverd met twee controllers: één originele xbox controller en één professionele controller (vermoedelijk een elite co Zo goed als nieuw Ophalen Frances 's-Gravenhage Vandaag Bewaren in Mijn Favorieten Xbox Series X met 2 controllers € 500,00 Details Ophalen Zo goed als nieuw Xbox Series X Te koop aangeboden: een xbox series x console in uitstekende staat. De set wordt geleverd met twee controllers: één originele xbox con",
-    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-xbox-series-x-en-s/m2441949346-xbox-series-x-met-2-controllers",
-    "asking_price": 500.0,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
-    "promoted": false,
-    "matched_product": "Microsoft Xbox Series X 1TB",
-    "recognition_confidence": 93,
-    "condition": "zo goed als nieuw",
-    "analysis": null,
-    "result_status": "excluded",
-    "is_deal": false,
-    "exclusion_reason": "Controller/accessoire in plaats van console",
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
-  },
-  {
-    "id": "marktplaats-html:m2441953084",
-    "found_at": "2026-09-12T16:13:24.213035+00:00",
-    "last_seen_at": "2026-09-13T15:56:56.458675+00:00",
-    "source": "marktplaats-html",
-    "query": "steam deck",
-    "category_hint": "Spelcomputers",
-    "title": "Steam Deck LCD 512GB met dock - VASTE PRIJS/OPHALEN",
-    "description": "Bewaren in Mijn Favorieten Steam Deck LCD 512GB met dock - VASTE PRIJS/OPHALEN Steam deck lcd 512gb (eerste generatie), compleet met case, lader, schoonmaakdoekje en jsaux dock. Dock heeft een gigabit ethernet interface aan de zijkant. Alles is bijna niet gebruikt, apparaat in z Zo goed als nieuw Ophalen € 270,00 Vandaag Dagtopper Danny van der Pluijm Rotterdam Bewaren in Mijn Favorieten Steam Deck LCD 512GB met dock - VASTE PRIJS/OPHALEN € 270,00 Steam deck lcd 512gb (eerste generatie), compleet met case, lader, schoonmaakdoekje en jsaux dock. Dock heeft een gigabit ethernet interface aan de zijkant. Alles is bijna niet gebruikt, apparaat in z Zo goed als nieuw Ophalen Danny van der Pluijm Rotterdam Vandaag Dagtopper Bewaren in Mijn Favorieten Steam Deck LCD 512GB met dock - VASTE PRIJS/OPHALEN € 270,00 Details Ophalen Valve Zo goed als nieuw Steam deck lcd 512gb (eerste generatie), com",
-    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-overige/m2441953084-steam-deck-lcd-512gb-met-dock-vaste-prijs-ophalen",
-    "asking_price": 270.0,
-    "previous_asking_price": null,
-    "price_drop_percent": 0.0,
-    "promoted": true,
-    "matched_product": "Valve Steam Deck LCD 512GB",
-    "recognition_confidence": 92,
-    "condition": "zo goed als nieuw",
-    "analysis": null,
-    "result_status": "recognized_unvalued",
-    "is_deal": false,
-    "exclusion_reason": null,
-    "market_profile": {
-      "sample_count": 3,
-      "median_asking": 450.0
-    },
-    "repair": {
-      "detected": false
-    },
-    "is_repair_deal": false
   }
 ]
