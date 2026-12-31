@@ -1189,12 +1189,12 @@
       "asking_high": 675.8
     },
     {
-      "at": "2026-12-31T03:37:30.550829+00:00",
-      "sample_count": 33,
-      "median_asking": 600.0,
-      "estimated_resale": 552.0,
+      "at": "2026-12-31T18:58:55.376583+00:00",
+      "sample_count": 32,
+      "median_asking": 590.0,
+      "estimated_resale": 542.8,
       "asking_low": 450.0,
-      "asking_high": 662.0
+      "asking_high": 650.0
     }
   ],
   "Festool DECOUPEERZAAG 18V CARVEX": [
@@ -3891,10 +3891,10 @@
       "asking_high": 349.0
     },
     {
-      "at": "2026-12-31T03:37:30.550829+00:00",
-      "sample_count": 36,
-      "median_asking": 287.5,
-      "estimated_resale": 255.88,
+      "at": "2026-12-31T18:58:55.376583+00:00",
+      "sample_count": 37,
+      "median_asking": 290.0,
+      "estimated_resale": 258.1,
       "asking_low": 199.99,
       "asking_high": 349.0
     }
@@ -138979,6 +138979,16 @@
       "estimated_resale": 244.75,
       "asking_low": 275.0,
       "asking_high": 275.0
+    }
+  ],
+  "KEF CONCORD A6243": [
+    {
+      "at": "2026-12-31T18:58:55.376583+00:00",
+      "sample_count": 1,
+      "median_asking": 500.0,
+      "estimated_resale": 445.0,
+      "asking_low": 500.0,
+      "asking_high": 500.0
     }
   ]
 }
