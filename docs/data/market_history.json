@@ -140614,5 +140614,15 @@
       "asking_low": 500.0,
       "asking_high": 500.0
     }
+  ],
+  "Tektronix TDS2002 60MHZ 1GS": [
+    {
+      "at": "2027-01-01T15:25:40.259227+00:00",
+      "sample_count": 1,
+      "median_asking": 395.0,
+      "estimated_resale": 355.5,
+      "asking_low": 395.0,
+      "asking_high": 395.0
+    }
   ]
 }
