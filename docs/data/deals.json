@@ -1,5 +1,74 @@
 [
   {
+    "id": "marktplaats-html:a1536197497",
+    "found_at": "2027-01-01T00:06:24.970801+00:00",
+    "last_seen_at": "2027-01-01T00:06:24.970801+00:00",
+    "source": "marktplaats-html",
+    "query": "ps5 defect",
+    "category_hint": "Spelcomputers",
+    "title": "Marvels Avengers (PlayStation 4)",
+    "description": "Bewaren in Mijn Favorieten Marvels Avengers (PlayStation 4) Marvel's avengers (playstation 4) upgrade zonder extra kosten naar de ps5-versie van de game. Spelers moeten een ps5-systeem met een disc-speler hebben om in aanmerking te komen en de ps4-discs te Gebruikt Verzenden € 14,99 Gisteren Topadvertentie Nedgame.nl Heel Nederland Bewaren in Mijn Favorieten Marvels Avengers (PlayStation 4) € 14,99 Marvel's avengers (playstation 4) upgrade zonder extra kosten naar de ps5-versie van de game. Spelers moeten een ps5-systeem met een disc-speler hebben om in aanmerking te komen en de ps4-discs te Gebruikt Verzenden Nedgame.nl Heel Nederland Gisteren Topadvertentie Bewaren in Mijn Favorieten Marvels Avengers (PlayStation 4) € 14,99 Details Verzenden Gebruikt Vanaf 12 jaar Marvel's avengers (playstation 4) upgrade zonder extra kosten naar de ps5-versie van de game. Spelers moeten een ps5-systee",
+    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/games-sony-playstation-4/a1536197497-marvels-avengers-playstation-4",
+    "asking_price": 14.99,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": "Sony PlayStation 5 Disc (original)",
+    "recognition_confidence": 66,
+    "condition": "goed",
+    "analysis": {
+      "matched_product": "Sony PlayStation 5 Disc (original)",
+      "category": "Spelcomputers",
+      "source": "lokale referentiecatalogus",
+      "valuation_basis": "lokale referentiecatalogus",
+      "valuation_samples": 0,
+      "asking_price": 14.99,
+      "expected_resale": 316.2,
+      "market_low": 284.58,
+      "market_high": 347.82,
+      "fees": 0.0,
+      "risk_reserve": 22.59,
+      "travel_cost": 0.0,
+      "expected_profit": 278.62,
+      "roi_percent": 1858.7,
+      "discount_percent": 95.3,
+      "opening_bid": 13.79,
+      "target_buy_price": 14.99,
+      "max_buy_price": 233.61,
+      "deal_score": 100,
+      "risk_score": 28,
+      "liquidity_score": 96,
+      "confidence_percent": 66,
+      "recognition_confidence_percent": 75,
+      "market_confidence_percent": 58,
+      "verdict": "TOPDEAL",
+      "recommendation": "ZEER INTERESSANT",
+      "risk_reasons": [
+        "Vraagprijs is <45% van geschatte waarde: extra fraude-/defectcheck"
+      ],
+      "score_breakdown": {
+        "discount": 28,
+        "profit": 24,
+        "roi": 18,
+        "liquidity": 11.5,
+        "confidence": 11.9,
+        "risk_penalty": 5.6
+      },
+      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen."
+    },
+    "result_status": "deal",
+    "is_deal": true,
+    "exclusion_reason": null,
+    "market_profile": {
+      "sample_count": 0,
+      "median_asking": null
+    },
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
     "id": "marktplaats-html:a1535717426",
     "found_at": "2026-12-30T17:55:03.936563+00:00",
     "last_seen_at": "2026-12-31T18:58:42.991606+00:00",
@@ -71,7 +140,7 @@
   {
     "id": "marktplaats-html:a1535994509",
     "found_at": "2026-12-30T17:54:28.378068+00:00",
-    "last_seen_at": "2026-12-31T18:58:11.687547+00:00",
+    "last_seen_at": "2027-01-01T00:05:52.549150+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -956,7 +1025,7 @@
   {
     "id": "marktplaats-html:m2472069198",
     "found_at": "2026-11-30T22:27:54.523359+00:00",
-    "last_seen_at": "2026-12-31T18:58:28.976782+00:00",
+    "last_seen_at": "2027-01-01T00:06:09.745370+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
