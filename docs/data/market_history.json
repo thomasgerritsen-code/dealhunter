@@ -6247,6 +6247,14 @@
       "estimated_resale": 552.0,
       "asking_low": 600.0,
       "asking_high": 600.0
+    },
+    {
+      "at": "2027-01-01T21:47:37.182475+00:00",
+      "sample_count": 1,
+      "median_asking": 600.0,
+      "estimated_resale": 552.0,
+      "asking_low": 600.0,
+      "asking_high": 600.0
     }
   ],
   "Nintendo Switch OLED": [
@@ -140617,12 +140625,32 @@
   ],
   "Tektronix TDS2002 60MHZ 1GS": [
     {
-      "at": "2027-01-01T15:25:40.259227+00:00",
+      "at": "2027-01-01T21:47:37.182475+00:00",
       "sample_count": 1,
-      "median_asking": 395.0,
-      "estimated_resale": 355.5,
-      "asking_low": 395.0,
-      "asking_high": 395.0
+      "median_asking": 250.0,
+      "estimated_resale": 225.0,
+      "asking_low": 250.0,
+      "asking_high": 250.0
+    }
+  ],
+  "KEF CRESTA LUIDSPREKERS 8": [
+    {
+      "at": "2027-01-01T21:47:37.182475+00:00",
+      "sample_count": 1,
+      "median_asking": 175.0,
+      "estimated_resale": 155.75,
+      "asking_low": 175.0,
+      "asking_high": 175.0
+    }
+  ],
+  "KEF Q3 BOEKENPLANK LUIDSPREKERS": [
+    {
+      "at": "2027-01-01T21:47:37.182475+00:00",
+      "sample_count": 1,
+      "median_asking": 175.0,
+      "estimated_resale": 155.75,
+      "asking_low": 175.0,
+      "asking_high": 175.0
     }
   ]
 }
