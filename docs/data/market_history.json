@@ -11213,12 +11213,12 @@
       "asking_high": 610.0
     },
     {
-      "at": "2027-01-02T02:17:05.173117+00:00",
-      "sample_count": 16,
-      "median_asking": 422.5,
-      "estimated_resale": 376.02,
-      "asking_low": 300.0,
-      "asking_high": 610.0
+      "at": "2027-01-02T09:20:56.835804+00:00",
+      "sample_count": 17,
+      "median_asking": 350.0,
+      "estimated_resale": 311.5,
+      "asking_low": 296.0,
+      "asking_high": 608.0
     }
   ],
   "JBL LANCER 77": [
@@ -26881,6 +26881,14 @@
       "estimated_resale": 106.79,
       "asking_low": 119.99,
       "asking_high": 119.99
+    },
+    {
+      "at": "2027-01-02T09:20:56.835804+00:00",
+      "sample_count": 1,
+      "median_asking": 119.99,
+      "estimated_resale": 106.79,
+      "asking_low": 119.99,
+      "asking_high": 119.99
     }
   ],
   "Festool C12 ACCU BOOR": [
@@ -28065,12 +28073,12 @@
       "asking_high": 89.99
     },
     {
-      "at": "2027-01-02T02:17:05.173117+00:00",
-      "sample_count": 1,
-      "median_asking": 89.99,
-      "estimated_resale": 80.09,
-      "asking_low": 89.99,
-      "asking_high": 89.99
+      "at": "2027-01-02T09:20:56.835804+00:00",
+      "sample_count": 2,
+      "median_asking": 79.99,
+      "estimated_resale": 71.19,
+      "asking_low": 73.99,
+      "asking_high": 85.99
     }
   ],
   "Makita DF457D 18V": [
