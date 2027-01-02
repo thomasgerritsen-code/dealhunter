@@ -2,12 +2,12 @@
   {
     "id": "marktplaats-html:a1536197497",
     "found_at": "2027-01-01T00:06:24.970801+00:00",
-    "last_seen_at": "2027-01-01T21:47:25.444425+00:00",
+    "last_seen_at": "2027-01-02T02:16:53.135754+00:00",
     "source": "marktplaats-html",
     "query": "ps5 defect",
     "category_hint": "Spelcomputers",
     "title": "Marvels Avengers (PlayStation 4)",
-    "description": "Bewaren in Mijn Favorieten Marvels Avengers (PlayStation 4) Marvel's avengers (playstation 4) upgrade zonder extra kosten naar de ps5-versie van de game. Spelers moeten een ps5-systeem met een disc-speler hebben om in aanmerking te komen en de ps4-discs te Gebruikt Verzenden € 14,99 Gisteren Topadvertentie Nedgame.nl Heel Nederland Bewaren in Mijn Favorieten Marvels Avengers (PlayStation 4) € 14,99 Marvel's avengers (playstation 4) upgrade zonder extra kosten naar de ps5-versie van de game. Spelers moeten een ps5-systeem met een disc-speler hebben om in aanmerking te komen en de ps4-discs te Gebruikt Verzenden Nedgame.nl Heel Nederland Gisteren Topadvertentie Bewaren in Mijn Favorieten Marvels Avengers (PlayStation 4) € 14,99 Details Verzenden Gebruikt Vanaf 12 jaar Marvel's avengers (playstation 4) upgrade zonder extra kosten naar de ps5-versie van de game. Spelers moeten een ps5-systee",
+    "description": "Bewaren in Mijn Favorieten Marvels Avengers (PlayStation 4) Marvel's avengers (playstation 4) upgrade zonder extra kosten naar de ps5-versie van de game. Spelers moeten een ps5-systeem met een disc-speler hebben om in aanmerking te komen en de ps4-discs te Gebruikt Verzenden € 14,99 Eergisteren Topadvertentie Nedgame.nl Heel Nederland Bewaren in Mijn Favorieten Marvels Avengers (PlayStation 4) € 14,99 Marvel's avengers (playstation 4) upgrade zonder extra kosten naar de ps5-versie van de game. Spelers moeten een ps5-systeem met een disc-speler hebben om in aanmerking te komen en de ps4-discs te Gebruikt Verzenden Nedgame.nl Heel Nederland Eergisteren Topadvertentie Bewaren in Mijn Favorieten Marvels Avengers (PlayStation 4) € 14,99 Details Verzenden Gebruikt Vanaf 12 jaar Marvel's avengers (playstation 4) upgrade zonder extra kosten naar de ps5-versie van de game. Spelers moeten een ps5-",
     "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/games-sony-playstation-4/a1536197497-marvels-avengers-playstation-4",
     "asking_price": 14.99,
     "previous_asking_price": null,
@@ -140,7 +140,7 @@
   {
     "id": "marktplaats-html:a1535994509",
     "found_at": "2026-12-30T17:54:28.378068+00:00",
-    "last_seen_at": "2027-01-01T21:46:55.598188+00:00",
+    "last_seen_at": "2027-01-02T02:16:23.520389+00:00",
     "source": "marktplaats-html",
     "query": "xbox series x",
     "category_hint": "Spelcomputers",
@@ -1025,7 +1025,7 @@
   {
     "id": "marktplaats-html:m2472069198",
     "found_at": "2026-11-30T22:27:54.523359+00:00",
-    "last_seen_at": "2027-01-01T21:47:12.349300+00:00",
+    "last_seen_at": "2027-01-02T02:16:39.554783+00:00",
     "source": "marktplaats-html",
     "query": "sennheiser mkh",
     "category_hint": "Audio",
@@ -3113,6 +3113,75 @@
     "market_profile": {
       "sample_count": 32,
       "median_asking": 590.0
+    },
+    "repair": {
+      "detected": false
+    },
+    "is_repair_deal": false
+  },
+  {
+    "id": "marktplaats-html:a1536214825",
+    "found_at": "2027-01-02T02:16:18.284133+00:00",
+    "last_seen_at": "2027-01-02T02:16:18.284133+00:00",
+    "source": "marktplaats-html",
+    "query": "nintendo switch oled",
+    "category_hint": "Spelcomputers",
+    "title": "Nintendo Switch OLED Dock Zwart Origineel",
+    "description": "Bewaren in Mijn Favorieten Nintendo Switch OLED Dock Zwart Origineel Nintendo switch oled dock zwart origineel www.justingames.nl koop al jouw games, accessoires en consoles veilig en snel via onze webshop met ideal of klarna achteraf betalen . Groot assortiment en all Zo goed als nieuw Ophalen of Verzenden € 59,98 Vandaag Topadvertentie JustinGames.nl Voorschoten Bewaren in Mijn Favorieten Nintendo Switch OLED Dock Zwart Origineel € 59,98 Nintendo switch oled dock zwart origineel www.justingames.nl koop al jouw games, accessoires en consoles veilig en snel via onze webshop met ideal of klarna achteraf betalen . Groot assortiment en all Zo goed als nieuw Ophalen of Verzenden JustinGames.nl Voorschoten Vandaag Topadvertentie Bewaren in Mijn Favorieten Nintendo Switch OLED Dock Zwart Origineel € 59,98 Details Ophalen of Verzenden Zo goed als nieuw Nintendo switch oled dock zwart origineel ",
+    "url": "https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-nintendo-switch/a1536214825-nintendo-switch-oled-dock-zwart-origineel",
+    "asking_price": 59.98,
+    "previous_asking_price": null,
+    "price_drop_percent": 0.0,
+    "promoted": true,
+    "matched_product": "Nintendo Switch OLED",
+    "recognition_confidence": 93,
+    "condition": "zo goed als nieuw",
+    "analysis": {
+      "matched_product": "Nintendo Switch OLED",
+      "category": "Spelcomputers",
+      "source": "Marktplaats profiel (3 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_basis": "Marktplaats profiel (3 niet-gepromote advertenties) + lokale referentiecatalogus",
+      "valuation_samples": 3,
+      "asking_price": 59.98,
+      "expected_resale": 235.86,
+      "market_low": 216.43,
+      "market_high": 262.11,
+      "fees": 0.0,
+      "risk_reserve": 19.53,
+      "travel_cost": 0.0,
+      "expected_profit": 156.36,
+      "roi_percent": 260.7,
+      "discount_percent": 74.6,
+      "opening_bid": 55.18,
+      "target_buy_price": 59.98,
+      "max_buy_price": 156.34,
+      "deal_score": 99,
+      "risk_score": 24,
+      "liquidity_score": 94,
+      "confidence_percent": 76,
+      "recognition_confidence_percent": 93,
+      "market_confidence_percent": 60,
+      "verdict": "TOPDEAL",
+      "recommendation": "ZEER INTERESSANT",
+      "risk_reasons": [
+        "Vraagprijs is <45% van geschatte waarde: extra fraude-/defectcheck"
+      ],
+      "score_breakdown": {
+        "discount": 28,
+        "profit": 15.0,
+        "roi": 18,
+        "liquidity": 11.3,
+        "confidence": 13.6,
+        "risk_penalty": 4.8
+      },
+      "note": "Marktwaardes op basis van vraagprijzen zijn schattingen, geen gegarandeerde gerealiseerde verkoopprijzen."
+    },
+    "result_status": "deal",
+    "is_deal": true,
+    "exclusion_reason": null,
+    "market_profile": {
+      "sample_count": 3,
+      "median_asking": 249.98
     },
     "repair": {
       "detected": false
